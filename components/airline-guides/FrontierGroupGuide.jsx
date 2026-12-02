@@ -3,11 +3,16 @@ import AirlineGuideLayout from './AirlineGuideLayout';
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(Frontier Airlines group (?:flight options|flight|travel|bookings|reservations))\b/gi;
 
-const facts = [
-  ['Main Hub & Crew Bases', 'Denver, Atlanta, Orlando'],
-  ['Alliance', 'None'],
-  ['Fleet', 'Operates an all-Airbus A320neo family with an all-economy configuration.'],
-];
+// Banner (page header) text: replaces the airline-data text for this page.
+const hero = {
+  title: 'Frontier Airlines Group Flights',
+  body: 'Known for its low-fare approach and extensive route network, Frontier Airlines connects more than 100 destinations across the United States, Mexico, the Caribbean and Central America. Headquartered in Denver, the airline serves a wide range of major cities and popular leisure destinations, offering groups convenient options for domestic and select international journeys.',
+  meta: [
+    ['Main Hub & Crew Bases', 'Denver, Atlanta, Orlando'],
+    ['Alliance', 'None'],
+    ['Fleet', 'Operates an all-Airbus A320neo family with an all-economy configuration.'],
+  ],
+};
 
 const benefits = [
   ['Special Group Fares', 'Scroll through the most exclusive Frontier Airlines group flight fares based on your itinerary, group size and destination.'],
@@ -23,7 +28,7 @@ const audiences = [
   ['Family & Friends Tours', 'Whether it’s a family reunion, holiday or special celebration, keep your Frontier Airlines group booking well-coordinated throughout the process.'],
   ['Wedding Groups', 'Destination weddings involve guests travelling from different cities, multiple schedules and plenty of arrangements. Travelogroup coordinates Frontier Airlines group flights for wedding guests, keeping flight bookings organised around the celebration dates.'],
   ['Tour Groups & Organizers', 'Planning a domestic tour or international group trip? Travelogroup provides Frontier Airlines group booking support for tour operators and travel organisers, helping coordinate flight arrangements with planned itineraries and travel schedules.'],
-  ['Cruise & Vacation Groups', 'Taking your group on a cruise or vacation? Explore Frontier Airlines group flight options at negotiated prices and enjoy flexible seating options as well.'],
+  ['Cruise & Vacation Groups', 'Taking your group on a cruise or vacation? Explore Frontier Airlines group vacation packages at negotiated prices and enjoy flexible seating options as well.'],
   ['Religious & Community Groups', 'For pilgrimages, religious conferences, retreats and community gatherings, Travelogroup coordinates Frontier Airlines group reservations around the group’s destination, travel dates and passenger requirements.'],
 ];
 
@@ -32,7 +37,7 @@ const faqs = [
   ['2. Can passenger names be changed after booking?', 'Yes. Travelogroup allows passenger name changes subject to applicable airline conditions. Changes requested more than 60 days before departure may be permitted without a fee, while requests within 60 days may involve a nominal charge, subject to approval.'],
   ['3. How much deposit is required for a Frontier Airlines group booking?', 'The deposit amount and deadlines rely on the booking requirements and applicable conditions. Our agent will share the payment details and deadlines before confirmation.'],
   ['4. Can I cancel part of my Frontier Airlines group booking?', 'Cancellation requests can be submitted through your Travelogroup consultant. Refunds may be available for cancellations within the permitted 10% group limit, subject to airline conditions.'],
-  ['5. How can I book Frontier Airlines group flights through Travelogroup?', 'Just fill out the form available on our website with your basic travel details or connect with our team through our helpline number +1-888-608-7453.'],
+  ['5. How can I book Frontier Airlines group flights through Travelogroup?', 'Just fill out the form available on our website with your basic travel details or connect with our travel agent to book Frontier Airlines on +1-888-608-7453.'],
 ];
 
 const payment = (
@@ -79,9 +84,7 @@ export default function FrontierGroupGuide() {
   return (
     <AirlineGuideLayout
       boldPattern={BOLD}
-      title="Frontier Airlines Group Flights"
-      intro="Known for its low-fare approach and extensive route network, Frontier Airlines connects more than 100 destinations across the United States, Mexico, the Caribbean and Central America. Headquartered in Denver, the airline serves a wide range of major cities and popular leisure destinations, offering groups convenient options for domestic and select international journeys."
-      facts={facts}
+      guideLabel
       why={{
         heading: 'Your Frontier Airlines Group Travel, Made Easier with Travelogroup!',
         intro:
@@ -99,6 +102,7 @@ export default function FrontierGroupGuide() {
       faqHeading="Frequently Asked Questions for Frontier Airlines Group Bookings"
       faqs={faqs}
       closing={{
+        actions: true,
         heading: 'Let’s Take Off Together with Frontier Airlines!',
         paragraphs: [
           'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
@@ -108,3 +112,7 @@ export default function FrontierGroupGuide() {
     />
   );
 }
+
+FrontierGroupGuide.hero = hero;
+FrontierGroupGuide.metaDescription =
+  'Make your booking for Frontier Airlines group travel easier. Explore multiple flight options, compare fares and get booking assistance from Travelogroup.';

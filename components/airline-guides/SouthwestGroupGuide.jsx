@@ -3,11 +3,16 @@ import AirlineGuideLayout from './AirlineGuideLayout';
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(Southwest Airlines group (?:flight|travel))\b/gi;
 
-const facts = [
-  ['Main Hubs & Focus Cities', 'Seattle, Anchorage, Portland, San Francisco, Los Angeles and Honolulu.'],
-  ['Alliance', 'None'],
-  ['Fleet', 'Operates an all-Boeing 737 fleet over a wide range of domestic routes.'],
-];
+// Banner (page header) text: replaces the airline-data text for this page.
+const hero = {
+  title: 'Southwest Airlines Group Flights',
+  body: 'Known for its extensive domestic route network, Southwest Airlines is one of the major carriers in the United States, connecting cities across the country. With a strong presence in major markets and budgeted fares, the airline offers convenient travel options for groups heading to different parts of the US, making it a practical choice for group travellers.',
+  meta: [
+    ['Main Hubs & Focus Cities', 'Seattle, Anchorage, Portland, San Francisco, Los Angeles and Honolulu.'],
+    ['Alliance', 'None'],
+    ['Fleet', 'Operates an all-Boeing 737 fleet over a wide range of domestic routes.'],
+  ],
+};
 
 const benefits = [
   ['No Flight Change Fees', 'Southwest does not charge a separate change fee when modifying a flight. Any difference in fare may still apply.'],
@@ -28,11 +33,11 @@ const audiences = [
 ];
 
 const faqs = [
-  ['Can I book domestic and international Southwest Airlines group flights through Travelogroup?', 'Yes. You can book both domestic and international group flights. Just share your destinations, dates, and travel requirements to explore available flight options.'],
+  ['Can I book domestic and international Southwest Airlines group flights through Travelogroup?', 'Yes. You can book both domestic and international group flights. Just fill our form with your destinations, dates, and travel requirements or reach our travel agent for Southwest Airlines on +1-888-608-7453 to explore available flight options.'],
   ['How much deposit is required for a Southwest Airlines group booking?', 'The deposit amount varies depending on the routes, fares and other applicable conditions. Our agent will disclose all amount and payment details before confirmation.'],
   ['Can passenger names be changed after booking?', 'Yes, passenger names can be changed; however, it is subject to the airline’s applicable rules, fees, and deadlines. Speak to our agent to understand the available options.'],
   ['How early should I enquire about group flights?', 'Planning in advance is advised to give you buffer time to compare fares and explore flight options. The ideal timeline may vary depending on your destination and travel dates.'],
-  ['Can I compare flight options before confirming?', 'Yes. You can go through the multiple flight options and, based on the itinerary of your group, you will receive a proposal.'],
+  ['Can I compare flight options before confirming?', 'Yes. You can go through the multiple flight options and fares after sharing your basic travel requirements with our team.'],
 ];
 
 const payment = (
@@ -70,9 +75,7 @@ export default function SouthwestGroupGuide() {
   return (
     <AirlineGuideLayout
       boldPattern={BOLD}
-      title="Southwest Airlines Group Flights"
-      intro="Known for its extensive domestic route network, Southwest Airlines is one of the major carriers in the United States, connecting cities across the country. With a strong presence in major markets and budgeted fares, the airline offers convenient travel options for groups heading to different parts of the US, making it a practical choice for group travellers."
-      facts={facts}
+      guideLabel
       why={{
         heading: 'Your Southwest Airlines Group Travel Sorted!',
         intro:
@@ -89,6 +92,7 @@ export default function SouthwestGroupGuide() {
       faqHeading="Frequently Asked Questions for Southwest Airlines Group Bookings"
       faqs={faqs}
       closing={{
+        actions: true,
         heading: 'Let’s Get Your Southwest Airlines Group Flights Planned!',
         paragraphs: [
           'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
@@ -98,3 +102,7 @@ export default function SouthwestGroupGuide() {
     />
   );
 }
+
+SouthwestGroupGuide.hero = hero;
+SouthwestGroupGuide.metaDescription =
+  'Discover exclusive fares, multiple flight options, and end to end professional guidance for Southwest Airlines group booking through Travelogroup.';

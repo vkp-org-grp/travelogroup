@@ -1,13 +1,8 @@
 import AirlineGuideLayout from './AirlineGuideLayout';
+import { site } from '@/data/site';
 
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(United Airlines (?:group (?:flights|flight|reservation|fares|travel|bookings)|flight bookings))\b/gi;
-
-const facts = [
-  ['Main Hubs', 'Chicago O’Hare, Denver, Houston, Newark and San Francisco'],
-  ['Alliance', 'Star Alliance'],
-  ['Fleet', 'Boeing 737 aircraft for domestic routes and 787 Dreamliners for longer routes.'],
-];
 
 const benefits = [
   ['Exclusive Fares', 'Get access to exclusive United Airlines group fares based on your destination and travel dates.'],
@@ -82,23 +77,32 @@ const terms = (
       <p>
         Baggage restrictions and allowances for <strong>United Airlines group bookings</strong> may differ as per the route, fare
         type, cabin, and airline policies. You are advised to check the baggage allowance associated with your
-        itinerary with the group travel agent.
+        itinerary by contacting our travel agent for United Airlines on <a href={site.phoneHref}>{site.phone}</a>.
       </p>
     </div>
   </>
 );
 
+// Banner (page header) text: replaces the airline-data text for this page.
+const hero = {
+  title: 'United Airlines Group Flights',
+  body: 'United Airlines is a strong choice offering a wide range of flight connections across the United States and beyond. Its wide network is supported by major US hubs, offering multiple routing options for domestic and international group travels.',
+  meta: [
+    ['Main Hubs', 'Chicago O’Hare, Denver, Houston, Newark and San Francisco'],
+    ['Alliance', 'Star Alliance'],
+    ['Fleet', 'Boeing 737 aircraft for domestic routes and 787 Dreamliners for longer routes.'],
+  ],
+};
+
 export default function UnitedGroupGuide() {
   return (
     <AirlineGuideLayout
       boldPattern={BOLD}
-      title="United Airlines Group Flights"
-      intro="United Airlines is a strong choice offering a wide range of flight connections across the United States and beyond. Its wide network is supported by major US hubs, offering multiple routing options for domestic and international group travels."
-      facts={facts}
+      guideLabel
       why={{
         heading: 'Why Choose Travelogroup for United Airlines Group Bookings?',
         intro:
-          'Booking United Airlines group flights for 10 or more passengers involves much more than just confirming the tickets. From comparing fares to coordinating flight schedules and passenger details, there are various aspects to consider. Travelogroup aims to simplify this process by providing dedicated booking assistance through each stage of your United Airlines group reservation.',
+          'Booking United Airlines group flights for 10 or more passengers involves much more than just confirming the tickets. From comparing fares to coordinating flight schedules and passenger details, there are various aspects to consider. Travelogroup aims to simplify this process by providing dedicated assistance with booking through each stage of your United Airlines group reservation.',
         benefits,
       }}
       processHeading="How to Book United Airlines Group Flights"
@@ -109,6 +113,7 @@ export default function UnitedGroupGuide() {
       faqHeading="Frequently Asked Questions About United Airlines Group Travel"
       faqs={faqs}
       closing={{
+        actions: true,
         heading: 'Group Travel? Let’s Fly United Airlines',
         paragraphs: [
           'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
@@ -118,3 +123,7 @@ export default function UnitedGroupGuide() {
     />
   );
 }
+
+UnitedGroupGuide.hero = hero;
+UnitedGroupGuide.metaDescription =
+  'Planning to book United Airlines group travel? Travelogroup helps you explore flight options, compare fares and coordinate your group’s travel arrangements.';

@@ -3,11 +3,16 @@ import AirlineGuideLayout from './AirlineGuideLayout';
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(American Airlines group (?:travel|booking|flight bookings))\b/gi;
 
-const facts = [
-  ['Main Hubs', 'Charlotte, Chicago, Dallas/Fort Worth, Los Angeles, Miami, New York and Phoenix'],
-  ['Alliance', 'Oneworld'],
-  ['Fleet', 'Airbus A320 and Boeing 737 aircraft for domestic routes, along with Boeing 787 Dreamliners for long-haul flights.'],
-];
+// Banner (page header) text: replaces the airline-data text for this page.
+const hero = {
+  title: 'American Airlines Group Flights',
+  body: 'American Airlines offers a broad range of domestic and international flight networks, connecting major cities across the United States with destinations around the world. Its well-connected network brings routing options convenient for group travel.',
+  meta: [
+    ['Main Hubs', 'Charlotte, Chicago, Dallas/Fort Worth, Los Angeles, Miami, New York and Phoenix'],
+    ['Alliance', 'Oneworld'],
+    ['Fleet', 'Airbus A320 and Boeing 737 aircraft for domestic routes, along with Boeing 787 Dreamliners for long-haul flights.'],
+  ],
+};
 
 const benefits = [
   [null, 'Get access to competitive fare options for your American Airlines group travel tailored to your travel dates, destination and itinerary.'],
@@ -29,7 +34,7 @@ const audiences = [
 
 const faqs = [
   ['1. Are American Airlines group fares cheaper than individual flight tickets?', 'Group fares may have different pricing and booking conditions compared with individual tickets. Travelogroup lets you explore the most competitive group fare options based on your passenger count, destination and travel dates.'],
-  ['2. Can I request a name change on an American Airlines group booking?', 'Yes. Travelogroup allows passenger name change requests for American Airlines group bookings. Contact our team with the details to get assistance with the process.'],
+  ['2. Can I request a name change on an American Airlines group booking?', 'Yes. Travelogroup allows passenger name change requests for American Airlines group bookings. Contact our travel agent for American Airlines on +1-888-608-7453 with the details to get assistance with the process.'],
   ['3. Can I cancel my American Airlines group booking made through Travelogroup?', 'Yes, you can request cancellation of your American Airlines group booking through Travelogroup. Our team will coordinate with the airline to update you regarding the refund, if applicable.'],
   ['4. Is the deposit for an American Airlines group booking refundable?', 'The initial deposit received to confirm your American Airlines group travel through Travelogroup is non-refundable and is subject to the applicable booking terms and conditions.'],
   ['5. Can I include connecting flights in my American Airlines group itinerary?', 'Yes. You can share your route preferences while submitting your enquiry. Our team will find suitable itinerary options based on flight availability and your group’s travel requirements.'],
@@ -108,9 +113,7 @@ export default function AmericanGroupGuide() {
   return (
     <AirlineGuideLayout
       boldPattern={BOLD}
-      title="American Airlines Group Flights"
-      intro="American Airlines offers a broad range of domestic and international flight networks, connecting major cities across the United States with destinations around the world. Its well-connected network brings routing options convenient for group travel."
-      facts={facts}
+      guideLabel
       why={{
         heading: 'Simplify Your American Airlines Group Flight Booking',
         intro:
@@ -125,6 +128,7 @@ export default function AmericanGroupGuide() {
       faqHeading="Frequently Asked Questions About American Airlines Group Booking"
       faqs={faqs}
       closing={{
+        actions: true,
         heading: 'Your American Airlines Group Journey Awaits!',
         paragraphs: [
           'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
@@ -134,3 +138,7 @@ export default function AmericanGroupGuide() {
     />
   );
 }
+
+AmericanGroupGuide.hero = hero;
+AmericanGroupGuide.metaDescription =
+  'Make your American Airlines group booking hassle-free. Explore multiple flight options, negotiated fares and dedicated booking assistance from Travelogroup.';

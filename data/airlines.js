@@ -292,6 +292,22 @@ export const airlines = [
     ],
     img: '/images/1503437313881-503a91226402.jpg',
   },
+  {
+    slug: 'japan-airlines-group-booking',
+    name: 'Japan Airlines',
+    short: 'Japan Airlines',
+    hub: 'Tokyo (Haneda and Narita), Osaka, Fukuoka, Sapporo, Okinawa',
+    alliance: 'Oneworld',
+    bestFor: 'Groups travelling within Japan or between Asia, Europe and North America',
+    fleet: 'Airbus A350 and Boeing 787 on long-haul routes, Boeing 737-800 on domestic routes',
+    perks: [
+      'Tokyo Haneda and Narita hubs connect groups across Asia, Europe and North America',
+      'First, Business, Premium Economy and Economy cabins on selected international routes',
+      'Oneworld network supports onward multi-city group itineraries',
+      'Group desk guides passengers through baggage and seat selection',
+    ],
+    img: '/images/1569154941061-e231b4725ef1.jpg',
+  },
 ];
 
 export function getAirline(slug) {

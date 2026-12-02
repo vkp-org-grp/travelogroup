@@ -3,11 +3,16 @@ import AirlineGuideLayout from './AirlineGuideLayout';
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(JetBlue Airlines (?:group travel|group flights|flight booking)|JetBlue group flight arrangements)\b/gi;
 
-const facts = [
-  ['Main Hubs & Focus Cities', 'New York (JFK), Boston, Fort Lauderdale, Orlando, Los Angeles and San Juan.'],
-  ['Alliance', 'Not a member of any major global airline alliance.'],
-  ['Fleet', 'Airbus A320 and A321 aircraft, including A321neo and A321LR variants for selected longer-haul routes.'],
-];
+// Banner (page header) text: replaces the airline-data text for this page.
+const hero = {
+  title: 'Jet Blue Airways Group Flights',
+  body: 'With a wide network, Jet Blue Airways connects key destinations across the United States with several cities across Caribbean, Latin America and Europe. With a strong presence in major domestic cities and growing international connectivity, the airline offers travellers various options for planning group journeys across the world.',
+  meta: [
+    ['Main Hubs & Focus Cities', 'New York (JFK), Boston, Fort Lauderdale, Orlando, Los Angeles and San Juan.'],
+    ['Alliance', 'Not a member of any major global airline alliance.'],
+    ['Fleet', 'Airbus A320 and A321 aircraft, including A321neo and A321LR variants for selected longer-haul routes.'],
+  ],
+};
 
 const benefits = [
   ['Negotiated Flight Fares', 'Get access to negotiated flight fares for JetBlue Airlines group travel based on your destination, travel dates, and itinerary.'],
@@ -91,9 +96,7 @@ export default function JetBlueGroupGuide() {
   return (
     <AirlineGuideLayout
       boldPattern={BOLD}
-      title="Jet Blue Airways Group Flights"
-      intro="With a wide network, Jet Blue Airways connects key destinations across the United States with several cities across the Caribbean, Latin America and Europe. With a strong presence in major domestic cities and growing international connectivity, the airline offers travellers various options for planning group journeys across the world."
-      facts={facts}
+      guideLabel
       why={{
         heading: 'JetBlue Airlines Group Bookings, Made Easier with Travelogroup',
         intro:
@@ -109,6 +112,7 @@ export default function JetBlueGroupGuide() {
       faqHeading="Frequently Asked Questions About JetBlue Airlines Group Booking"
       faqs={faqs}
       closing={{
+        actions: true,
         heading: 'Your JetBlue Group Travel Starts Here',
         paragraphs: [
           'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
@@ -118,3 +122,7 @@ export default function JetBlueGroupGuide() {
     />
   );
 }
+
+JetBlueGroupGuide.hero = hero;
+JetBlueGroupGuide.metaDescription =
+  'Explore multiple flights options, exclusive fares and end to end professional support for Jet Blue Airways group booking through Travelogroup.';

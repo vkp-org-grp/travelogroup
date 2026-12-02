@@ -16,11 +16,11 @@ export default function PageHero({ eyebrow, title, body, img, meta }) {
       <div className="wrap relative">
         {eyebrow && <p className="eyebrow-dark">{eyebrow}</p>}
         <h1 className="h-display mt-4 max-w-[26ch] text-[clamp(2.2rem,5.4vw,3.8rem)]">{title}</h1>
-        {body && <p className="mt-5 max-w-[60ch] text-[16px] leading-relaxed text-white/70">{body}</p>}
+        {body && <p className="mt-5 max-w-[960px] text-[16px] leading-relaxed text-white/70">{body}</p>}
         {meta && (
-          <dl className="mt-8 flex flex-wrap gap-x-8 gap-y-3 font-mono text-[11px] uppercase tracking-[0.16em] text-white/50">
+          <dl className="mt-8 flex max-w-[960px] flex-wrap gap-x-10 gap-y-4 font-mono text-[11px] uppercase tracking-[0.16em] text-white/50">
             {meta.map(([k, v]) => (
-              <div key={k}>
+              <div key={k} className="max-w-[420px]">
                 <dt className="text-white/35">{k}</dt>
                 <dd className="mt-1 text-white/75">{v}</dd>
               </div>

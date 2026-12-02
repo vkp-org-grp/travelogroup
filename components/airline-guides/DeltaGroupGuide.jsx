@@ -1,10 +1,15 @@
 import AirlineGuideLayout from './AirlineGuideLayout';
 
-const facts = [
-  ['Main Hubs', 'Atlanta, Detroit, Minneapolis–St. Paul, Salt Lake City and Seattle'],
-  ['Alliance', 'SkyTeam'],
-  ['Fleet', 'Airbus A320 for domestic routes and A330 and A350 for long-haul flights'],
-];
+// Banner (page header) text: replaces the airline-data text for this page.
+const hero = {
+  title: 'Delta Airlines Group Flights',
+  body: 'With its extensive domestic and international network, Delta Airlines connects major cities across the United States with destinations around the world making it an ideal choice for group travel across multiple destinations.',
+  meta: [
+    ['Main Hubs', 'Atlanta, Detroit, Minneapolis–St. Paul, Salt Lake City and Seattle'],
+    ['Alliance', 'SkyTeam'],
+    ['Fleet', 'Airbus A320 for domestic routes and A330 and A350 for long-haul flights'],
+  ],
+};
 
 const benefits = [
   ['Group Fare Assistance', 'Get access to exclusive Delta airline fares based on your destination, travel dates and itinerary.'],
@@ -20,8 +25,7 @@ const audiences = [
   ['Family & Friends Tour', 'Whether it is a family reunion, holiday or celebration, it should always begin with a well-coordinated travel plan. We ease the process by simplifying your Delta Airlines group travel, seating arrangements and providing full airport assistance.'],
   ['Wedding Groups', 'Destination weddings are fun but coordinating flights of guests traveling through different locations needs considerable time and planning. From the initial enquiry to booking confirmation, we take all of that load keeping travel arrangements organized around the wedding dates.'],
   ['Religious & Community Groups', 'For pilgrimages, religious conferences, retreats and community gatherings, we assist organizers with Delta group flight arrangements for their members. We coordinate passenger details, explore flight options based on the group’s destination and travel dates, and provide booking support for domestic and international journeys.'],
-  ['Tour Groups & Organizers', 'Whether you’re arranging a domestic tour or an international travel programme, let our team streamline the process and arrange your Delta group flight options that fit the entire planned itinerary.'],
-  ['Cruise & Vacation Groups', 'Planning a cruise holiday or resort vacation with a group? From exploring suitable Delta group flight options to assisting you throughout the booking process, we keep your group’s air travel aligned with your holiday plans.'],
+  ['Vacation Deals for Delta Airlines', 'Whether you’re arranging a domestic tour or an international travel programme, let our team streamline the process and arrange your Delta group flight options that fit the entire planned itinerary. From exploring suitable vacation deals for Delta Airlines to assisting you throughout the booking process, we keep your group’s air travel aligned with your holiday plans.'],
 ];
 
 const faqs = [
@@ -91,9 +95,7 @@ const terms = (
 export default function DeltaGroupGuide() {
   return (
     <AirlineGuideLayout
-      title="Delta Airlines Group Flights"
-      intro="With its extensive domestic and international network, Delta Airlines connects major cities across the United States with destinations around the world making it an ideal choice for group travel across multiple destinations."
-      facts={facts}
+      guideLabel
       why={{
         heading: 'Why Book Delta Airlines Group Travel With Us?',
         intro:
@@ -108,6 +110,7 @@ export default function DeltaGroupGuide() {
       faqHeading="Frequently Asked Questions About Delta Airlines Group Bookings"
       faqs={faqs}
       closing={{
+        actions: true,
         heading: 'Planning a Group Travel Soon? Let’s Get Your Delta Flights Sorted.',
         paragraphs: [
           'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
@@ -117,3 +120,7 @@ export default function DeltaGroupGuide() {
     />
   );
 }
+
+DeltaGroupGuide.hero = hero;
+DeltaGroupGuide.metaDescription =
+  'Make your next Delta Airlines group bookings with Travelogroup. Access competitive flight fares, seat flexibility and booking assistance throughout the process.';

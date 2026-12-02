@@ -11,6 +11,12 @@ import JetBlueGroupGuide from '@/components/airline-guides/JetBlueGroupGuide';
 import AlaskaGroupGuide from '@/components/airline-guides/AlaskaGroupGuide';
 import SouthwestGroupGuide from '@/components/airline-guides/SouthwestGroupGuide';
 import FrontierGroupGuide from '@/components/airline-guides/FrontierGroupGuide';
+import ElAlGroupGuide from '@/components/airline-guides/ElAlGroupGuide';
+import SwissGroupGuide from '@/components/airline-guides/SwissGroupGuide';
+import CopaGroupGuide from '@/components/airline-guides/CopaGroupGuide';
+import EmiratesGroupGuide from '@/components/airline-guides/EmiratesGroupGuide';
+import BritishAirwaysGroupGuide from '@/components/airline-guides/BritishAirwaysGroupGuide';
+import JapanGroupGuide from '@/components/airline-guides/JapanGroupGuide';
 import { Reveal } from '@/components/Motion';
 import { airlines, getAirline } from '@/data/airlines';
 import { site } from '@/data/site';
@@ -24,6 +30,12 @@ const customGuides = {
   'alaska-airlines-group-booking': AlaskaGroupGuide,
   'southwest-airlines-group-travel': SouthwestGroupGuide,
   'frontier-airlines-group-booking': FrontierGroupGuide,
+  'el-al-airlines-group-booking': ElAlGroupGuide,
+  'swiss-airlines-group-booking': SwissGroupGuide,
+  'copa-airlines-group-travel': CopaGroupGuide,
+  'emirates-group-travel-booking': EmiratesGroupGuide,
+  'british-airways-group-travel': BritishAirwaysGroupGuide,
+  'japan-airlines-group-booking': JapanGroupGuide,
 };
 
 export function generateStaticParams() {
@@ -35,7 +47,10 @@ export function generateMetadata({ params }) {
   if (!a) return {};
   return {
     title: `${a.name} Group Booking — Fares for ${site.minGroupSize}+ Passengers`,
-    description: `Book ${a.name} group tickets for ${site.minGroupSize} or more passengers. ${a.bestFor}. Get a free group quote by phone.`,
+    // a guide can set its own meta description (exported as `metaDescription`)
+    description:
+      customGuides[a.slug]?.metaDescription ??
+      `Book ${a.name} group tickets for ${site.minGroupSize} or more passengers. ${a.bestFor}. Get a free group quote by phone.`,
   };
 }
 
@@ -43,6 +58,8 @@ export default function AirlinePage({ params }) {
   const a = getAirline(params.slug);
   if (!a) notFound();
   const CustomGuide = customGuides[a.slug];
+  // A guide can bring its own banner text (exported as `hero`); otherwise use the airline data.
+  const hero = CustomGuide?.hero;
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -57,14 +74,16 @@ export default function AirlinePage({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageHero
         eyebrow="Group booking"
-        title={`${a.name} group flights`}
-        body={a.bestFor}
+        title={hero?.title ?? `${a.name} group flights`}
+        body={hero?.body ?? a.bestFor}
         img={a.img}
-        meta={[
-          ['Alliance', a.alliance],
-          ['Main hubs', a.hub],
-          ['Fleet', a.fleet],
-        ]}
+        meta={
+          hero?.meta ?? [
+            ['Alliance', a.alliance],
+            ['Main hubs', a.hub],
+            ['Fleet', a.fleet],
+          ]
+        }
       />
 
       <section className="bg-white py-20">

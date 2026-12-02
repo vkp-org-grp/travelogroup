@@ -3,11 +3,16 @@ import AirlineGuideLayout from './AirlineGuideLayout';
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(Alaska Airlines group (?:travel|flights|booking|reservations))\b/gi;
 
-const facts = [
-  ['Main Hubs & Focus Cities', 'Seattle, Anchorage, Portland, San Francisco, Los Angeles and Honolulu.'],
-  ['Alliance', 'Oneworld'],
-  ['Fleet', '737 aircraft, including 737-900ER and 737 MAX variants, along with Embraer E175 regional aircraft.'],
-];
+// Banner (page header) text: replaces the airline-data text for this page.
+const hero = {
+  title: 'Alaska Airlines Group Flights',
+  body: 'Alaska Airlines connects key destinations across the United States with cities throughout North America and an expanding international network. With a strong presence and network along the West Coast to destinations across Central America and the Pacific, Alaska Airlines offers travellers an array of options for planning group journeys.',
+  meta: [
+    ['Main Hubs & Focus Cities', 'Seattle, Anchorage, Portland, San Francisco, Los Angeles and Honolulu.'],
+    ['Alliance', 'Oneworld'],
+    ['Fleet', '737 aircraft, including 737-900ER and 737 MAX variants, along with Embraer E175 regional aircraft.'],
+  ],
+};
 
 const benefits = [
   [null, 'Exclusive group flight fares'],
@@ -24,7 +29,7 @@ const audiences = [
   ['Family & Friends Tour', 'Be it a family reunion, holiday or celebration, we make sure it stays hassle-free by simplifying your Alaska Airlines group travel, seating arrangements and providing full airport assistance.'],
   ['Wedding Groups', 'Destination weddings sound cool until you get stuck in multiple tasks involving fare comparisons, scheduling flights and managing guest details. Our team takes off that load, right from the initial enquiry to booking confirmation, keeping travel arrangements well-organized.'],
   ['Tour Groups & Organizers', 'Whether it’s a domestic tour or an international group travel, our team provides end to end flight booking support so your travel stays uninterrupted and stress-free.'],
-  ['Cruise & Vacation Groups', 'Taking your group for a cruise getaway or resort vacation? Get negotiated group flight deals along with professional booking guidance to keep your journey aligned, from departure to destination.'],
+  ['Cruise & Vacation Groups', 'Taking your group for a cruise getaway or resort vacation? Get negotiated Alaska Airlines vacation deals along with professional booking guidance to keep your journey aligned, from departure to destination.'],
   ['Religious & Community Groups', 'We assist in making Alaska Airlines group reservations for pilgrimages, religious conferences, retreats and community gatherings. Our team handles the passenger details and flight schedules based on the group’s destination and travel dates.'],
 ];
 
@@ -33,7 +38,7 @@ const faqs = [
   ['What deposit is required to confirm an Alaska Airlines group booking?', 'The deposit amount depends on the route, fares and applicable booking terms. Prior to your confirmation, our agent will share the deposit amount, payment deadlines and schedule.'],
   ['Can I make changes to the passenger names after booking Alaska Airlines group flights?', 'Passenger name changes can be done depending on the airline’s rules and departure dates. Speak to our agent to know the available options for your booking.'],
   ['Can I review different flight options before confirming my group booking?', 'Yes. Once you share your travel requirements, our team will share a proposal for you to review the available options and finalize the one as per your preferences.'],
-  ['How can I book Alaska Airlines group flights through Travelogroup?', 'Simply fill out the form available on our website with your basic travel details. You can also connect with our team through our helpline number +1-888-608-7453.'],
+  ['How can I book Alaska Airlines group flights through Travelogroup?', 'Simply fill out the form available on our website with your basic travel details. You can also connect with our travel agent for Alaska Airlines on +1-888-608-7453.'],
 ];
 
 const terms = (
@@ -85,9 +90,7 @@ export default function AlaskaGroupGuide() {
   return (
     <AirlineGuideLayout
       boldPattern={BOLD}
-      title="Alaska Airlines Group Flights"
-      intro="Alaska Airlines connects key destinations across the United States with cities throughout North America and an expanding international network. With a strong presence and network along the West Coast to destinations across Central America and the Pacific, Alaska Airlines offers travellers an array of options for planning group journeys."
-      facts={facts}
+      guideLabel
       why={{
         heading: 'Alaska Airlines Group Travel Sorted',
         intro:
@@ -104,6 +107,7 @@ export default function AlaskaGroupGuide() {
       faqHeading="Frequently Asked Questions About Alaska Airlines Group Booking"
       faqs={faqs}
       closing={{
+        actions: true,
         heading: 'Ready to Take Off with Alaska Airlines?',
         paragraphs: [
           'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
@@ -113,3 +117,7 @@ export default function AlaskaGroupGuide() {
     />
   );
 }
+
+AlaskaGroupGuide.hero = hero;
+AlaskaGroupGuide.metaDescription =
+  'Organize your Alaska Airlines group travel booking with Travelogroup. Get access to competitive fares and flight options on your group travel.';
