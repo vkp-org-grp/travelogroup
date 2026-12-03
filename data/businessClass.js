@@ -19,7 +19,7 @@ export const businessClass = [
   {
     slug: 'delta-airlines-business-class',
     airlineSlug: 'delta-airlines-group-booking',
-    name: 'Delta Air Lines',
+    name: 'Delta Airlines',
     cabin: 'Delta One',
     highlight: 'Suite-style seating with a closing door on select widebody aircraft',
     features: [
