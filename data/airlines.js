@@ -308,6 +308,38 @@ export const airlines = [
     ],
     img: '/images/1569154941061-e231b4725ef1.jpg',
   },
+  {
+    slug: 'ita-airways-group-booking',
+    name: 'ITA Airways',
+    short: 'ITA Airways',
+    hub: 'Rome Fiumicino (FCO), Milan Linate (LIN)',
+    alliance: 'Star Alliance',
+    bestFor: 'Groups travelling to Italy for sightseeing, business events and family celebrations',
+    fleet: 'Domestic, European and intercontinental network from Rome Fiumicino',
+    perks: [
+      'Rome Fiumicino hub connects groups across Italy, Europe and beyond',
+      'Economy, Premium Economy and Business Class on selected routes',
+      'Star Alliance connections for onward group journeys',
+      'Group desk coordinates quotes, passenger names and payment deadlines',
+    ],
+    img: '/images/1474302770737-173ee21bab63.jpg',
+  },
+  {
+    slug: 'air-france-group-booking',
+    name: 'Air France',
+    short: 'Air France',
+    hub: 'Paris-Charles de Gaulle (CDG)',
+    alliance: 'SkyTeam',
+    bestFor: 'Groups travelling between Europe and destinations worldwide via Paris-Charles de Gaulle',
+    fleet: 'Long-haul and European network from Paris-Charles de Gaulle',
+    perks: [
+      'Paris-Charles de Gaulle hub connects groups with destinations across several continents',
+      'Economy, Premium, Business and La Première on selected aircraft and routes',
+      'Selected itineraries connect with partner airlines such as KLM and Delta Air Lines',
+      'Group desk helps with quotations, passenger names and payment deadlines',
+    ],
+    img: '/images/1499063078284-f78f7d89616a.jpg',
+  },
 ];
 
 export function getAirline(slug) {
