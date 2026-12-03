@@ -22,7 +22,7 @@ export const airlines = [
   },
   {
     slug: 'delta-airlines-group-booking',
-    name: 'Delta Air Lines',
+    name: 'Delta Airlines',
     short: 'Delta',
     hub: 'Atlanta, Detroit, Minneapolis\u2013St. Paul, Salt Lake City',
     alliance: 'SkyTeam',
@@ -335,7 +335,7 @@ export const airlines = [
     perks: [
       'Paris-Charles de Gaulle hub connects groups with destinations across several continents',
       'Economy, Premium, Business and La Première on selected aircraft and routes',
-      'Selected itineraries connect with partner airlines such as KLM and Delta Air Lines',
+      'Selected itineraries connect with partner airlines such as KLM and Delta Airlines',
       'Group desk helps with quotations, passenger names and payment deadlines',
     ],
     img: '/images/1499063078284-f78f7d89616a.jpg',

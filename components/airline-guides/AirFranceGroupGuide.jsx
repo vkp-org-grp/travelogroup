@@ -36,7 +36,7 @@ const features = [
   ['Cabin options', 'Economy, Premium, Business and La Première are available on selected aircraft and routes.'],
   ['French hospitality', 'The airline brings elements of French culture into its onboard services.'],
   ['Long-haul connections', 'Its international network supports journeys between major global destinations.'],
-  ['Partner airlines', 'Selected itineraries include connections with airlines such as KLM and Delta Air Lines.'],
+  ['Partner airlines', 'Selected itineraries include connections with airlines such as KLM and Delta Airlines.'],
 ];
 
 const steps = [
