@@ -1,28 +1,30 @@
 import './globals.css';
 import Script from 'next/script';
-import { Bricolage_Grotesque, Instrument_Sans, IBM_Plex_Mono } from 'next/font/google';
+import localFont from 'next/font/local';
 import { site } from '@/data/site';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import CallBar from '@/components/CallBar';
 
-const display = Bricolage_Grotesque({
-  subsets: ['latin'],
-  weight: ['600', '700', '800'],
+// Fonts are self-hosted (public/fonts) so the build never depends on reaching Google Fonts.
+const display = localFont({
+  src: [{ path: '../public/fonts/bricolage-600-800.woff2', weight: '600 800', style: 'normal' }],
   variable: '--font-display',
   display: 'swap',
 });
 
-const body = Instrument_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+const body = localFont({
+  src: [{ path: '../public/fonts/instrument-sans-400-700.woff2', weight: '400 700', style: 'normal' }],
   variable: '--font-body',
   display: 'swap',
 });
 
-const mono = IBM_Plex_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
+const mono = localFont({
+  src: [
+    { path: '../public/fonts/plex-mono-400.woff2', weight: '400', style: 'normal' },
+    { path: '../public/fonts/plex-mono-500.woff2', weight: '500', style: 'normal' },
+    { path: '../public/fonts/plex-mono-600.woff2', weight: '600', style: 'normal' },
+  ],
   variable: '--font-mono',
   display: 'swap',
 });
