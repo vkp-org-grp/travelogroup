@@ -13,7 +13,7 @@ export default function WhyUs() {
         <Reveal className="max-w-[54ch]">
           <p className="eyebrow-dark">Why travel with us</p>
           <h2 className="h-display mt-4 text-[clamp(2rem,4.4vw,3.2rem)]">
-            Group flights, without the group chat chaos.
+            Group flights, without the group chat chaos
           </h2>
         </Reveal>
 

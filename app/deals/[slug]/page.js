@@ -3,9 +3,15 @@ import { Check, Phone } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import CTASection from '@/components/CTASection';
 import SpecialOfferGuide from '@/components/SpecialOfferGuide';
+import ChristmasFlightsGuide from '@/components/deal-guides/ChristmasFlightsGuide';
 import { Reveal } from '@/components/Motion';
 import { deals, getDeal } from '@/data/deals';
 import { site } from '@/data/site';
+
+// Deals with their own page copy. A guide can export `hero`, `whoWeHelp` and `cta` to replace the default text.
+const customGuides = {
+  'christmas-flights-deals': ChristmasFlightsGuide,
+};
 
 export function generateStaticParams() {
   return deals.map((d) => ({ slug: d.slug }));
@@ -23,29 +29,51 @@ export function generateMetadata({ params }) {
 export default function DealPage({ params }) {
   const d = getDeal(params.slug);
   if (!d) notFound();
+  const CustomGuide = customGuides[d.slug];
+  const hero = CustomGuide?.hero;
+  const intro = CustomGuide?.whoWeHelp;
+  const cta = CustomGuide?.cta;
 
   return (
     <>
-      <PageHero eyebrow={d.tag} title={d.name} body={d.summary} />
+      <PageHero eyebrow={d.tag} title={hero?.title ?? d.name} body={hero?.body ?? d.summary} />
 
       <section className="bg-white py-20">
         <div className="wrap grid gap-14 lg:grid-cols-[1.265fr_0.765fr] lg:gap-20">
           <Reveal>
-            <p className="eyebrow">The details</p>
-            <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">How it works</h2>
-            <p className="mt-6 max-w-[60ch] text-[16px] leading-relaxed text-navy/70">{d.body}</p>
+            {intro ? (
+              <>
+                <p className="eyebrow">{intro.label}</p>
+                <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">{intro.heading}</h2>
+                <div className="mt-6 max-w-[64ch] space-y-4 text-[16px] leading-relaxed text-navy/70">
+                  {intro.paragraphs.map((t) => (
+                    <p key={t}>{t}</p>
+                  ))}
+                </div>
+              </>
+            ) : (
+              <>
+                <p className="eyebrow">The details</p>
+                <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">How it works</h2>
+                <p className="mt-6 max-w-[60ch] text-[16px] leading-relaxed text-navy/70">{d.body}</p>
+              </>
+            )}
 
-            <h3 className="mt-10 font-display text-lg font-bold">Booking tips</h3>
-            <ul className="mt-5 space-y-4">
-              {d.tips.map((t) => (
-                <li key={t} className="flex items-start gap-3">
-                  <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-sky/10 text-sky">
-                    <Check size={13} strokeWidth={3} />
-                  </span>
-                  <span className="text-[15px] leading-relaxed text-navy/70">{t}</span>
-                </li>
-              ))}
-            </ul>
+            {!intro && (
+              <>
+                <h3 className="mt-10 font-display text-lg font-bold">Booking tips</h3>
+                <ul className="mt-5 space-y-4">
+                  {d.tips.map((t) => (
+                    <li key={t} className="flex items-start gap-3">
+                      <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-sky/10 text-sky">
+                        <Check size={13} strokeWidth={3} />
+                      </span>
+                      <span className="text-[15px] leading-relaxed text-navy/70">{t}</span>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
           </Reveal>
 
           <Reveal delay={0.1}>
@@ -64,9 +92,9 @@ export default function DealPage({ params }) {
         </div>
       </section>
 
-      <SpecialOfferGuide eventName={d.name} />
+      {CustomGuide ? <CustomGuide /> : <SpecialOfferGuide eventName={d.name} />}
 
-      <CTASection heading={`Ready to book ${d.name.toLowerCase()}?`} />
+      <CTASection heading={cta?.heading ?? `Ready to book ${d.name.toLowerCase()}?`} body={cta?.body} />
     </>
   );
 }

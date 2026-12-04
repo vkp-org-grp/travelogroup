@@ -2,24 +2,24 @@ import { site } from '@/data/site';
 
 export const whyUs = [
   {
-    title: 'Seamless group coordination',
-    body: 'One group PNR, one point of contact, and seats held together across every leg — even on connecting itineraries.',
+    title: 'Clearer Coordination',
+    body: 'Keep your group’s flight arrangements organised and tracked with a central booking reference and a single dedicated PNR.',
   },
   {
-    title: 'Flexible early reservations',
-    body: 'Lock in a seat block with a deposit and finalize the passenger list closer to departure.',
+    title: 'Flexible Reservations',
+    body: 'Reserve your group’s flight arrangements with an initial deposit, where permitted by the airline, and manage passenger details within the applicable booking deadlines.',
   },
   {
-    title: 'Instant booking by phone',
-    body: `Call ${site.phone} and a group specialist checks live availability across airlines while you're on the line.`,
+    title: 'Effortless Booking',
+    body: `Booking a group flight for your next journey is just one step away. Call ${site.phone} to discuss your requirements directly with our team.`,
   },
   {
-    title: 'Easy group fare requests',
-    body: 'Share your route, dates, and headcount once — we come back with a fare, not a form to keep filling out.',
+    title: 'Special Group Fares',
+    body: 'Get access to exclusive group flight fares across multiple flight options.',
   },
   {
-    title: '24/7 contact support',
-    body: 'Schedule changes and last-minute questions get a real answer any time, not a support ticket queue.',
+    title: '24*7 Support',
+    body: 'Get assistance with booking queries, itinerary updates and requests throughout the travel process, subject to the airline’s terms and conditions.',
   },
 ];
 

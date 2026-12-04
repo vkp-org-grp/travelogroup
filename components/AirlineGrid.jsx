@@ -17,12 +17,13 @@ export default function AirlineGrid() {
           <div>
             <p className="eyebrow">Travel in groups</p>
             <h2 className="h-display mt-4 max-w-[20ch] text-[clamp(2rem,4.4vw,3.2rem)]">
-              Exclusive negotiated fares with multiple airlines
+              Turning group travel plans into take-offs
             </h2>
           </div>
-          <p className="max-w-[38ch] text-sm leading-relaxed text-navy/55">
-            Corporate team, student group, wedding party, or sports crew — pick a partner below or call the desk and
-            we&apos;ll match the right airline to your route.
+          <p className="max-w-[56ch] text-sm leading-relaxed text-navy/55">
+            Whether it&apos;s a corporate travel, sports event or a student exchange programme – corporate team, student
+            group, wedding party, or sports crew — whatever brings your group together, just pick a partner below or
+            call the desk and we&apos;ll find a suitable air choice for you.
           </p>
         </Reveal>
 

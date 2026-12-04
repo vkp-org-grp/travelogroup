@@ -123,20 +123,20 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
             className="h-display mt-5 text-[clamp(2.6rem,6.4vw,4.6rem)]"
           >
-            Let&apos;s travel the
+            Let&apos;s Simplify Your
             <br />
-            world <span className="text-gold">together.</span>
+            <span className="text-gold">Group Travel</span>
           </motion.h1>
 
           <motion.p
             initial={reduce ? false : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="mt-6 max-w-[46ch] text-[17px] leading-relaxed text-white/70"
+            className="mt-6 max-w-[60ch] text-[17px] leading-relaxed text-white/70"
           >
-            Organizing a trip for {site.minGroupSize} or more people? We simplify group air travel with negotiated
-            fares, flexible terms, and a dedicated specialist for every itinerary — corporate teams, school tours,
-            weddings, and sports crews alike.
+            Have a group travel on your mind? Planning a group trip requires more than just booking multiple tickets.
+            Travelogroup aims to simplify group air travel through negotiated fares, dedicated assistance and numerous
+            flight options, bringing people, plans and flight arrangements together with ease.
           </motion.p>
 
           <motion.div
