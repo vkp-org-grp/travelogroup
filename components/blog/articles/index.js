@@ -1,3 +1,6 @@
+import ArticleHowUnitedGroupReservationsSaveMoneyOnBusinessTeamTravel from './how-united-group-reservations-save-money-on-business-team-travel';
+import ArticleWhatMakesUnitedPolarisBusinessClassSeatsStandOut from './what-makes-united-polaris-business-class-seats-stand-out';
+import ArticleFindAffordableFlightsForYourEntireGroupWithBulkGroupBooking from './find-affordable-flights-for-your-entire-group-with-bulk-group-booking';
 import ArticleHowUnitedGroupReservationsHelpBusinessesSaveOnTeamTravel from './how-united-group-reservations-help-businesses-save-on-team-travel';
 import ArticleWhatMakesUnitedBusinessClassSeatsStandOutIn2026 from './what-makes-united-business-class-seats-stand-out-in-2026';
 import ArticleNeedCheapFlightsTryBulkAirTicketBookingToday from './need-cheap-flights-try-bulk-air-ticket-booking-today';
@@ -70,6 +73,9 @@ import ArticleDeltaGroupBookingUnlockTheBestTravelDiscounts from './delta-group-
 
 // slug -> article body component
 export const articles = {
+  'how-united-group-reservations-save-money-on-business-team-travel': ArticleHowUnitedGroupReservationsSaveMoneyOnBusinessTeamTravel,
+  'what-makes-united-polaris-business-class-seats-stand-out': ArticleWhatMakesUnitedPolarisBusinessClassSeatsStandOut,
+  'find-affordable-flights-for-your-entire-group-with-bulk-group-booking': ArticleFindAffordableFlightsForYourEntireGroupWithBulkGroupBooking,
   'how-united-group-reservations-help-businesses-save-on-team-travel': ArticleHowUnitedGroupReservationsHelpBusinessesSaveOnTeamTravel,
   'what-makes-united-business-class-seats-stand-out-in-2026': ArticleWhatMakesUnitedBusinessClassSeatsStandOutIn2026,
   'need-cheap-flights-try-bulk-air-ticket-booking-today': ArticleNeedCheapFlightsTryBulkAirTicketBookingToday,

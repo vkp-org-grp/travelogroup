@@ -122,6 +122,39 @@ export const deals = [
     ],
   },
   {
+    slug: 'columbus-day-flight-deals',
+    name: 'Columbus Day Travel',
+    tag: 'Long weekend',
+    summary: 'Group fares for the October long weekend around Columbus Day.',
+    body: 'Columbus Day falls on the second Monday in October, creating a long weekend that suits family visits, reunions, company outings and short group holidays.',
+    tips: [
+      'Request quotes as soon as your dates and passenger numbers are set',
+      'Compare Friday, Saturday and Monday departures',
+    ],
+  },
+  {
+    slug: 'independence-day-flight-deals',
+    name: 'Independence Day Deals',
+    tag: 'Seasonal',
+    summary: 'Group fares for July 4 family reunions, city breaks and summer trips.',
+    body: 'Independence Day is a popular time for families, friends and colleagues to travel together around the July 4 weekend.',
+    tips: [
+      'Share your route, dates and passenger numbers early',
+      'Check payment and name deadlines before confirming',
+    ],
+  },
+  {
+    slug: 'labour-day-flight-deals',
+    name: 'Labour Day Deals',
+    tag: 'Long weekend',
+    summary: 'Group fares for the September long weekend around Labour Day.',
+    body: 'Labour Day falls on the first Monday in September, creating a long weekend for family visits, company trips and short group holidays.',
+    tips: [
+      'Request options once your dates and passenger numbers are known',
+      'Check Saturday departures or Tuesday returns if your schedule permits',
+    ],
+  },
+  {
     slug: 'last-minute-flights',
     name: 'Last Minute Group Flights',
     tag: 'Urgent',

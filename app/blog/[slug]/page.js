@@ -42,13 +42,15 @@ export default function BlogPost({ params }) {
   const allPosts = getAllPosts();
   const related = allPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
 
+  const url = `${site.url}/blog/${post.slug}/`;
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: post.title,
     description: post.seoDescription,
     image: `${site.url}${post.image}`,
-    mainEntityOfPage: `${site.url}/blog/${post.slug}/`,
+    mainEntityOfPage: url,
     author: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
     datePublished: post.date,
     dateModified: post.modified,

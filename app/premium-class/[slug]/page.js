@@ -4,10 +4,18 @@ import { Check, Phone } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import CTASection from '@/components/CTASection';
 import PremiumClassGuide from '@/components/PremiumClassGuide';
+import UnitedBusinessClassGuide from '@/components/premium-guides/UnitedBusinessClassGuide';
+import DeltaBusinessClassGuide from '@/components/premium-guides/DeltaBusinessClassGuide';
 import { Reveal } from '@/components/Motion';
 import { businessClass, getBusinessClass } from '@/data/businessClass';
 import { getAirline } from '@/data/airlines';
 import { site } from '@/data/site';
+
+// Premium pages with their own guide copy; the rest use the shared PremiumClassGuide.
+const customGuides = {
+  'united-airlines-business-class': UnitedBusinessClassGuide,
+  'delta-airlines-business-class': DeltaBusinessClassGuide,
+};
 
 export function generateStaticParams() {
   return businessClass.map((b) => ({ slug: b.slug }));
@@ -26,6 +34,7 @@ export default function PremiumClassPage({ params }) {
   const b = getBusinessClass(params.slug);
   if (!b) notFound();
   const airline = b.airlineSlug ? getAirline(b.airlineSlug) : null;
+  const CustomGuide = customGuides[b.slug];
 
   return (
     <>
@@ -83,7 +92,7 @@ export default function PremiumClassPage({ params }) {
         </div>
       </section>
 
-      <PremiumClassGuide />
+      {CustomGuide ? <CustomGuide /> : <PremiumClassGuide />}
 
       <CTASection heading={`Ready to book ${b.cabin}?`} body="Premium group seats move fast — call to confirm availability." />
     </>

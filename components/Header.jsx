@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronDown, Menu, Phone, X } from 'lucide-react';
@@ -35,7 +36,16 @@ const SIMPLE_LINKS = [
   { label: 'Contact', href: '/contact' },
 ];
 
+const NAV_LINK = 'rounded-full px-4 py-2 text-sm transition-colors hover:text-navy';
+const navClass = (active) => `${NAV_LINK} ${active ? 'active bg-navy/5 font-bold text-navy' : 'font-medium text-navy/75'}`;
+
 export default function Header() {
+  const pathname = usePathname();
+  // trailingSlash is on, so compare paths without the final "/"
+  const path = pathname.replace(/\/+$/, '') || '/';
+  const isCurrent = (href) => path === href;
+  // a section stays active on its sub-pages too, e.g. /deals/christmas-flights-deals
+  const isActive = (href) => isCurrent(href) || (href !== '/' && path.startsWith(`${href}/`));
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [hoverMenu, setHoverMenu] = useState(null);
@@ -67,10 +77,10 @@ export default function Header() {
         </Link>
 
         <nav className="hidden items-center lg:flex" aria-label="Main">
-          <Link href="/" className="rounded-full px-4 py-2 text-sm font-medium text-navy/75 transition-colors hover:text-navy">
+          <Link href="/" className={navClass(isActive('/'))} aria-current={isCurrent('/') ? 'page' : undefined}>
             Home
           </Link>
-          <Link href="/about" className="rounded-full px-4 py-2 text-sm font-medium text-navy/75 transition-colors hover:text-navy">
+          <Link href="/about" className={navClass(isActive('/about'))} aria-current={isCurrent('/about') ? 'page' : undefined}>
             About
           </Link>
 
@@ -83,7 +93,8 @@ export default function Header() {
             >
               <Link
                 href={menu.href}
-                className="flex items-center gap-1 rounded-full px-4 py-2 text-sm font-medium text-navy/75 transition-colors hover:text-navy"
+                className={`flex items-center gap-1 ${navClass(isActive(menu.href))}`}
+                aria-current={isCurrent(menu.href) ? 'page' : undefined}
               >
                 {menu.label}
                 <ChevronDown size={14} className={`transition-transform ${hoverMenu === key ? 'rotate-180' : ''}`} />
@@ -103,7 +114,10 @@ export default function Header() {
                         <Link
                           key={item.href}
                           href={item.href}
-                          className="truncate rounded-lg px-3 py-2 text-sm text-navy/70 transition-colors hover:bg-paper hover:text-navy"
+                          aria-current={isCurrent(item.href) ? 'page' : undefined}
+                          className={`truncate rounded-lg px-3 py-2 text-sm transition-colors hover:bg-paper hover:text-navy ${
+                            isCurrent(item.href) ? 'active bg-paper font-bold text-navy' : 'text-navy/70'
+                          }`}
                         >
                           {item.label}
                         </Link>
@@ -115,10 +129,10 @@ export default function Header() {
             </div>
           ))}
 
-          <Link href="/blog" className="rounded-full px-4 py-2 text-sm font-medium text-navy/75 transition-colors hover:text-navy">
+          <Link href="/blog" className={navClass(isActive('/blog'))} aria-current={isCurrent('/blog') ? 'page' : undefined}>
             Blog
           </Link>
-          <Link href="/contact" className="rounded-full px-4 py-2 text-sm font-medium text-navy/75 transition-colors hover:text-navy">
+          <Link href="/contact" className={navClass(isActive('/contact'))} aria-current={isCurrent('/contact') ? 'page' : undefined}>
             Contact
           </Link>
         </nav>
@@ -156,7 +170,10 @@ export default function Header() {
                   key={item.label}
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="border-b border-navy/5 py-4 font-display text-lg font-bold text-navy"
+                  aria-current={isCurrent(item.href) ? 'page' : undefined}
+                  className={`border-b border-navy/5 py-4 font-display text-lg font-bold ${
+                    isActive(item.href) ? 'active text-sky' : 'text-navy'
+                  }`}
                 >
                   {item.label}
                 </Link>
@@ -167,7 +184,9 @@ export default function Header() {
                   <button
                     type="button"
                     onClick={() => setMobileSection((s) => (s === key ? null : key))}
-                    className="flex w-full items-center justify-between py-4 font-display text-lg font-bold text-navy"
+                    className={`flex w-full items-center justify-between py-4 font-display text-lg font-bold ${
+                      isActive(menu.href) ? 'active text-sky' : 'text-navy'
+                    }`}
                   >
                     {menu.label}
                     <ChevronDown size={18} className={`transition-transform ${mobileSection === key ? 'rotate-180' : ''}`} />
@@ -186,7 +205,10 @@ export default function Header() {
                               key={item.href}
                               href={item.href}
                               onClick={() => setOpen(false)}
-                              className="rounded-lg px-2 py-2 text-sm text-navy/65"
+                              aria-current={isCurrent(item.href) ? 'page' : undefined}
+                              className={`rounded-lg px-2 py-2 text-sm ${
+                                isCurrent(item.href) ? 'active bg-paper font-bold text-navy' : 'text-navy/65'
+                              }`}
                             >
                               {item.label}
                             </Link>

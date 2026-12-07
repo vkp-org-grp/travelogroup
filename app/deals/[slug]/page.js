@@ -4,6 +4,14 @@ import PageHero from '@/components/PageHero';
 import CTASection from '@/components/CTASection';
 import SpecialOfferGuide from '@/components/SpecialOfferGuide';
 import ChristmasFlightsGuide from '@/components/deal-guides/ChristmasFlightsGuide';
+import PresidentsDayGuide from '@/components/deal-guides/PresidentsDayGuide';
+import DestinationWeddingGuide from '@/components/deal-guides/DestinationWeddingGuide';
+import ReligiousGroupsGuide from '@/components/deal-guides/ReligiousGroupsGuide';
+import MemorialDayGuide from '@/components/deal-guides/MemorialDayGuide';
+import ColumbusDayGuide from '@/components/deal-guides/ColumbusDayGuide';
+import IndependenceDayGuide from '@/components/deal-guides/IndependenceDayGuide';
+import EasterGuide from '@/components/deal-guides/EasterGuide';
+import LabourDayGuide from '@/components/deal-guides/LabourDayGuide';
 import { Reveal } from '@/components/Motion';
 import { deals, getDeal } from '@/data/deals';
 import { site } from '@/data/site';
@@ -11,6 +19,14 @@ import { site } from '@/data/site';
 // Deals with their own page copy. A guide can export `hero`, `whoWeHelp` and `cta` to replace the default text.
 const customGuides = {
   'christmas-flights-deals': ChristmasFlightsGuide,
+  'president-day-weekend-deals': PresidentsDayGuide,
+  'destination-wedding-deals': DestinationWeddingGuide,
+  'religious-groups-deals': ReligiousGroupsGuide,
+  'memorial-day-flight-deals': MemorialDayGuide,
+  'columbus-day-flight-deals': ColumbusDayGuide,
+  'independence-day-flight-deals': IndependenceDayGuide,
+  'easter-flight-deals': EasterGuide,
+  'labour-day-flight-deals': LabourDayGuide,
 };
 
 export function generateStaticParams() {
@@ -22,7 +38,8 @@ export function generateMetadata({ params }) {
   if (!d) return {};
   return {
     title: `${d.name} — Group Fare Deals`,
-    description: d.summary,
+    // a guide can set its own meta description (exported as `metaDescription`)
+    description: customGuides[d.slug]?.metaDescription ?? d.summary,
   };
 }
 
@@ -36,7 +53,7 @@ export default function DealPage({ params }) {
 
   return (
     <>
-      <PageHero eyebrow={d.tag} title={hero?.title ?? d.name} body={hero?.body ?? d.summary} />
+      <PageHero eyebrow={hero?.label ?? d.tag} title={hero?.title ?? d.name} body={hero?.body ?? d.summary} meta={hero?.meta} />
 
       <section className="bg-white py-20">
         <div className="wrap grid gap-14 lg:grid-cols-[1.265fr_0.765fr] lg:gap-20">
@@ -46,10 +63,21 @@ export default function DealPage({ params }) {
                 <p className="eyebrow">{intro.label}</p>
                 <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">{intro.heading}</h2>
                 <div className="mt-6 max-w-[64ch] space-y-4 text-[16px] leading-relaxed text-navy/70">
-                  {intro.paragraphs.map((t) => (
+                  {intro.paragraphs?.map((t) => (
                     <p key={t}>{t}</p>
                   ))}
                 </div>
+                {intro.facts && (
+                  <dl className="mt-8 space-y-3">
+                    {intro.facts.map(([k, v]) => (
+                      <div key={k} className="rounded-xl border border-navy/8 bg-paper px-5 py-3 text-[15px] leading-relaxed">
+                        <dt className="inline font-bold text-navy">{k}: </dt>
+                        <dd className="inline text-navy/70">{v}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+                {intro.note && <p className="mt-6 max-w-[64ch] text-[16px] leading-relaxed text-navy/70">{intro.note}</p>}
               </>
             ) : (
               <>

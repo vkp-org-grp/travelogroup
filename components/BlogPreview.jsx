@@ -8,12 +8,6 @@ function formatDate(d) {
   return new Date(d).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 }
 
-const HOME_PREVIEW_IMAGES = [
-  '/images/1499063078284-f78f7d89616a.jpg',
-  '/images/1506973035872-a4ec16b8e8d9.jpg',
-  '/images/1524231757912-21f4fe3a7200.jpg',
-];
-
 export default function BlogPreview() {
   const posts = getAllPosts().slice(0, 3);
   if (!posts.length) return null;
@@ -34,11 +28,11 @@ export default function BlogPreview() {
         </Reveal>
 
         <div className="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-          {posts.map((p, i) => (
+          {posts.map((p) => (
             <Link key={p.slug} href={`/blog/${p.slug}`} className="group card flex flex-col">
               <div className="relative h-64 overflow-hidden">
                 <Image
-                  src={HOME_PREVIEW_IMAGES[i % HOME_PREVIEW_IMAGES.length]}
+                  src={p.image}
                   alt={p.imageAlt}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"

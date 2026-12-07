@@ -96,6 +96,27 @@ body {
   }
 }
 
+/*
+  Body text (paragraphs, list items, facts, table cells) is near-black.
+  Text on dark backgrounds is left alone. To change the shade, edit this one colour.
+*/
+:root {
+  --text-body: #222;
+}
+
+/* text that takes its colour from a parent; any colour class on the element still wins */
+p:where(:not([class~='bg-navy'] *, [class~='bg-navy2'] *, [class~='text-white'] *, footer *)),
+li:where(:not([class~='bg-navy'] *, [class~='bg-navy2'] *, [class~='text-white'] *, footer *)),
+dd:where(:not([class~='bg-navy'] *, [class~='bg-navy2'] *, [class~='text-white'] *, footer *)),
+td:where(:not([class~='bg-navy'] *, [class~='bg-navy2'] *, [class~='text-white'] *, footer *)) {
+  color: var(--text-body);
+}
+
+/* text with a faded navy class (small mono labels such as dates keep theirs) */
+:is(p, li, dd, td, li span)[class*='text-navy/']:where(:not([class~='font-mono'])) {
+  color: var(--text-body);
+}
+
 /* Blog article body (components/blog/articles) */
 .article-body {
   line-height: 1.6;
