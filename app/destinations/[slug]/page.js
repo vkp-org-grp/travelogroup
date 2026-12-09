@@ -1,7 +1,6 @@
 import { notFound } from 'next/navigation';
 import { Phone } from 'lucide-react';
 import PageHero from '@/components/PageHero';
-import CTASection from '@/components/CTASection';
 import { Reveal } from '@/components/Motion';
 import { destinations, getDestination } from '@/data/destinations';
 import { site } from '@/data/site';
@@ -60,7 +59,6 @@ export default function DestinationPage({ params }) {
         </div>
       </section>
 
-      <CTASection heading={`Ready to book ${d.name}?`} />
     </>
   );
 }

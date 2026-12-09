@@ -24,7 +24,11 @@ const toISODate = (d) => d.toISOString().split('T')[0];
 const MIN_DATE = toISODate(new Date());
 const MAX_DATE = toISODate(new Date(new Date().setMonth(new Date().getMonth() + 12)));
 
-export default function SearchWidget() {
+export default function SearchWidget({ compact = false }) {
+  const two = compact ? 'sm:grid-cols-2 lg:grid-cols-1' : 'sm:grid-cols-2';
+  const pair = 'sm:grid-cols-2';
+  const full = compact ? 'lg:col-span-2' : '';
+  const legGrid = compact ? 'sm:grid-cols-[1fr_1fr_1fr_auto] lg:grid-cols-1' : 'sm:grid-cols-[1fr_1fr_1fr_auto]';
   const [tab, setTab] = useState('round');
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
@@ -151,7 +155,7 @@ export default function SearchWidget() {
           {tab === 'multi' ? (
             <motion.div key="multi-legs" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.2 }} className="space-y-3">
               {legs.map((leg, idx) => (
-                <div key={idx} className="grid gap-3 rounded-xl border border-navy/10 bg-paper/60 p-3 sm:grid-cols-[1fr_1fr_1fr_auto]">
+                <div key={idx} className={`grid gap-3 rounded-xl border border-navy/10 bg-paper/60 p-3 ${legGrid}`}>
                   <AirportField
                     id={`leg-from-${idx}`}
                     label={`Leg ${idx + 1} · From`}
@@ -207,7 +211,7 @@ export default function SearchWidget() {
                 </button>
               )}
 
-              <div className="grid gap-4 sm:grid-cols-2">
+              <div className={`grid gap-4 ${pair}`}>
                 <div>
                   <label className="field-label" htmlFor="cabin-multi">
                     Cabin
@@ -237,7 +241,8 @@ export default function SearchWidget() {
               </div>
             </motion.div>
           ) : (
-            <motion.div key="single-route" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.2 }} className="grid gap-4 sm:grid-cols-2">
+            <motion.div key="single-route" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.2 }} className={`grid gap-4 ${pair}`}>
+              <div className={full}>
               <AirportField
                 id="from"
                 label="Flying from"
@@ -246,6 +251,8 @@ export default function SearchWidget() {
                 value={form.from}
                 onChange={(val) => set('from')({ target: { value: val } })}
               />
+              </div>
+              <div className={full}>
               <AirportField
                 id="to"
                 label="Flying to"
@@ -254,6 +261,7 @@ export default function SearchWidget() {
                 value={form.to}
                 onChange={(val) => set('to')({ target: { value: val } })}
               />
+              </div>
 
               <div>
                 <label className="field-label" htmlFor="depart">
@@ -316,7 +324,7 @@ export default function SearchWidget() {
           )}
         </AnimatePresence>
 
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <div className={`mt-4 grid gap-4 ${two}`}>
           <PhoneField id="phone" label="Phone" required value={form.phone} onChange={(val) => set('phone')({ target: { value: val } })} />
           <div>
             <label className="field-label" htmlFor="email">

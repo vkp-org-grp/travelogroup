@@ -73,7 +73,7 @@ export default function Header() {
     >
       <div className="wrap flex h-[76px] items-center justify-between gap-6">
         <Link href="/" aria-label={`${site.name} home`} className="relative block h-[55px] w-[145px] shrink-0">
-          <Image src="/travelogroup-logo.png" alt={site.name} fill sizes="145px" className="object-contain" priority />
+          <Image src="/travelogroup-logo.png" alt={site.name} fill unoptimized className="object-contain" priority />
         </Link>
 
         <nav className="hidden items-center lg:flex" aria-label="Main">

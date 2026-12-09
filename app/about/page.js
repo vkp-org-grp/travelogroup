@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import PageHero from '@/components/PageHero';
-import CTASection from '@/components/CTASection';
 import Testimonials from '@/components/Testimonials';
 import { Reveal, CountUp } from '@/components/Motion';
 import { stats } from '@/data/content';
@@ -79,7 +78,6 @@ export default function About() {
       </section>
 
       <Testimonials />
-      <CTASection />
     </>
   );
 }

@@ -26,11 +26,11 @@ const TRUST_BADGES = [
 export default function Footer() {
   return (
     <footer className="bg-navy pb-28 pt-20 text-white sm:pb-12">
-      <div className="mb-16 overflow-hidden border-y border-white/[0.07] py-4">
+      <div className="mb-16 overflow-hidden border-y border-white/15 py-5">
         <div className="flex w-max animate-marquee gap-10 whitespace-nowrap">
           {[...airlines, ...airlines].map((a, i) => (
-            <span key={i} className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/25">
-              {a.short} <span className="text-gold/60">·</span>
+            <span key={i} className="font-mono text-[13px] font-medium uppercase tracking-[0.2em] text-white/85">
+              {a.short} <span className="text-gold">·</span>
             </span>
           ))}
         </div>
@@ -39,7 +39,7 @@ export default function Footer() {
       <div className="wrap grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1.1fr]">
         <div>
           <Logo variant="light" />
-          <p className="mt-6 max-w-[36ch] text-sm leading-relaxed text-white/50">
+          <p className="mt-6 max-w-[36ch] text-sm leading-relaxed text-white/85">
             At {site.name}, we specialize in simplifying air travel for groups of {site.minGroupSize} or more —
             corporate teams, student tours, weddings, and community trips, booked at the best possible fares.
           </p>
@@ -51,7 +51,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={label}
-                className="grid h-10 w-10 place-items-center rounded-full border border-white/12 text-white/60 transition-colors hover:border-gold hover:bg-gold hover:text-navy"
+                className="grid h-10 w-10 place-items-center rounded-full border border-white/12 text-white/85 transition-colors hover:border-gold hover:bg-gold hover:text-navy"
               >
                 <Icon size={15} />
               </a>
@@ -64,18 +64,18 @@ export default function Footer() {
           <ul className="mt-5 space-y-3">
             {footerLinks.company.map((l) => (
               <li key={l.label}>
-                <Link href={l.href} className="text-sm text-white/55 transition-colors hover:text-white">
+                <Link href={l.href} className="text-sm text-white/85 transition-colors hover:text-white">
                   {l.label}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/group-booking" className="text-sm text-white/55 transition-colors hover:text-white">
+              <Link href="/group-booking" className="text-sm text-white/85 transition-colors hover:text-white">
                 Group bookings
               </Link>
             </li>
             <li>
-              <Link href="/deals" className="text-sm text-white/55 transition-colors hover:text-white">
+              <Link href="/deals" className="text-sm text-white/85 transition-colors hover:text-white">
                 Special deals
               </Link>
             </li>
@@ -87,7 +87,7 @@ export default function Footer() {
           <ul className="mt-5 space-y-3">
             {footerLinks.legal.map((l) => (
               <li key={l.label}>
-                <Link href={l.href} className="text-sm text-white/55 transition-colors hover:text-white">
+                <Link href={l.href} className="text-sm text-white/85 transition-colors hover:text-white">
                   {l.label}
                 </Link>
               </li>
@@ -97,7 +97,7 @@ export default function Footer() {
 
         <div>
           <h4 className="font-mono text-[10px] uppercase tracking-[0.24em] text-gold">Contact</h4>
-          <ul className="mt-5 space-y-3 text-sm text-white/55">
+          <ul className="mt-5 space-y-3 text-sm text-white/85">
             {site.address.map((l) => (
               <li key={l}>{l}</li>
             ))}
@@ -116,13 +116,13 @@ export default function Footer() {
       </div>
 
       <div className="wrap mt-16">
-        <p className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-5 text-[12px] leading-relaxed text-white/35">
-          California Seller of Travel <strong className="font-bold text-white/60">Reg. No. 2173867-50</strong>.
+        <p className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-5 text-[12px] leading-relaxed text-white/85">
+          California Seller of Travel <strong className="font-bold text-white/85">Reg. No. 2173867-50</strong>.
           Registration as a seller of travel does not constitute approval by the State of California. Participant in
-          the Travel Consumer Restitution Corporation (<strong className="font-bold text-white/60">TCRC-710561</strong>).
+          the Travel Consumer Restitution Corporation (<strong className="font-bold text-white/85">TCRC-710561</strong>).
         </p>
 
-        <p className="mt-4 rounded-xl border border-white/[0.07] bg-white/[0.02] p-5 text-[12px] leading-relaxed text-white/35">
+        <p className="mt-4 rounded-xl border border-white/[0.07] bg-white/[0.02] p-5 text-[12px] leading-relaxed text-white/85">
           {site.name} is a service of {site.legalName}, an independent travel agency. We are not an airline and are
           not affiliated with, endorsed by, or acting on behalf of any airline named on this site. Airline names and
           logos are the property of their respective owners and are used only to describe the group fares we can
@@ -132,12 +132,12 @@ export default function Footer() {
         <div className="mt-4 rounded-xl bg-white p-6">
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
             {TRUST_BADGES.map((b) => (
-              <Image key={b.src} src={b.src} alt={b.alt} width={b.width} height={b.height} className="h-8 w-auto object-contain" />
+              <Image key={b.src} src={b.src} alt={b.alt} width={b.width} height={b.height} unoptimized className="h-8 w-auto object-contain" />
             ))}
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-white/[0.07] pt-8 text-[12px] text-white/35 sm:flex-row">
+        <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-white/[0.07] pt-8 text-[12px] text-white/85 sm:flex-row">
           <p>© {new Date().getFullYear()} {site.legalName}. All rights reserved.</p>
           <p className="font-mono uppercase tracking-[0.16em]">{site.domain}</p>
         </div>

@@ -1,7 +1,6 @@
 import { notFound } from 'next/navigation';
 import { Check, Phone } from 'lucide-react';
 import PageHero from '@/components/PageHero';
-import CTASection from '@/components/CTASection';
 import SpecialOfferGuide from '@/components/SpecialOfferGuide';
 import ChristmasFlightsGuide from '@/components/deal-guides/ChristmasFlightsGuide';
 import PresidentsDayGuide from '@/components/deal-guides/PresidentsDayGuide';
@@ -12,6 +11,8 @@ import ColumbusDayGuide from '@/components/deal-guides/ColumbusDayGuide';
 import IndependenceDayGuide from '@/components/deal-guides/IndependenceDayGuide';
 import EasterGuide from '@/components/deal-guides/EasterGuide';
 import LabourDayGuide from '@/components/deal-guides/LabourDayGuide';
+import NewYearGuide from '@/components/deal-guides/NewYearGuide';
+import CorporateFlightGuide from '@/components/deal-guides/CorporateFlightGuide';
 import { Reveal } from '@/components/Motion';
 import { deals, getDeal } from '@/data/deals';
 import { site } from '@/data/site';
@@ -27,6 +28,8 @@ const customGuides = {
   'independence-day-flight-deals': IndependenceDayGuide,
   'easter-flight-deals': EasterGuide,
   'labour-day-flight-deals': LabourDayGuide,
+  'new-year-flight-deals': NewYearGuide,
+  'corporate-flight-booking-deals': CorporateFlightGuide,
 };
 
 export function generateStaticParams() {
@@ -122,7 +125,6 @@ export default function DealPage({ params }) {
 
       {CustomGuide ? <CustomGuide /> : <SpecialOfferGuide eventName={d.name} />}
 
-      <CTASection heading={cta?.heading ?? `Ready to book ${d.name.toLowerCase()}?`} body={cta?.body} />
     </>
   );
 }

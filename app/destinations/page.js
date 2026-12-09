@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import PageHero from '@/components/PageHero';
-import CTASection from '@/components/CTASection';
 import { Reveal } from '@/components/Motion';
 import { destinations } from '@/data/destinations';
 
@@ -29,7 +28,6 @@ export default function DestinationsIndex() {
           </Reveal>
         </div>
       </section>
-      <CTASection />
     </>
   );
 }

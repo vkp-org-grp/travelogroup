@@ -155,17 +155,6 @@ export const deals = [
     ],
   },
   {
-    slug: 'last-minute-flights',
-    name: 'Last Minute Group Flights',
-    tag: 'Urgent',
-    summary: 'Fast-turnaround group booking for travel inside the next 1\u20132 weeks.',
-    body: 'Last-minute group travel is possible, but it works differently from an advance booking — the group desk checks live seat availability across airlines rather than working from a pre-negotiated block. It usually costs more than booking ahead, but it is the fastest route to getting a group seated together on short notice.',
-    tips: [
-      'Call rather than filling out a form — last-minute inventory changes by the hour',
-      'Be flexible on airline; the fastest group seating is often on whichever carrier still has room, not your first choice',
-    ],
-  },
-  {
     slug: 'upgraded-cabin-deals',
     name: 'Upgraded Cabin Deals',
     tag: 'Premium',

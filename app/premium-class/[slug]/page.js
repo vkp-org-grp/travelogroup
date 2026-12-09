@@ -2,7 +2,6 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Check, Phone } from 'lucide-react';
 import PageHero from '@/components/PageHero';
-import CTASection from '@/components/CTASection';
 import PremiumClassGuide from '@/components/PremiumClassGuide';
 import UnitedBusinessClassGuide from '@/components/premium-guides/UnitedBusinessClassGuide';
 import DeltaBusinessClassGuide from '@/components/premium-guides/DeltaBusinessClassGuide';
@@ -94,7 +93,6 @@ export default function PremiumClassPage({ params }) {
 
       {CustomGuide ? <CustomGuide /> : <PremiumClassGuide />}
 
-      <CTASection heading={`Ready to book ${b.cabin}?`} body="Premium group seats move fast — call to confirm availability." />
     </>
   );
 }

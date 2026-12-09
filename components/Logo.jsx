@@ -6,7 +6,7 @@ export default function Logo({ variant = 'dark' }) {
   if (light) {
     return (
       <span className="relative block h-[55px] w-[145px]">
-        <Image src="/travelogroup-logo-w.png" alt="Travelogroup" fill sizes="145px" className="object-contain" />
+        <Image src="/travelogroup-logo-w.png" alt="Travelogroup" fill unoptimized className="object-contain" />
       </span>
     );
   }

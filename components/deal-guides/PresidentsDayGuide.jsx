@@ -1,14 +1,16 @@
 import { Reveal } from '@/components/Motion';
+import { site } from '@/data/site';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
+  label: 'Presidents Day Travel',
   title: 'Presidents’ Day 2027 Travel Deals: Plan a Long Weekend Away',
-  body: 'A long weekend is the time to either visit the family or go somewhere new. Presidents’ Day is being observed on Monday 15th February 2027 (a three-day holiday). If you’re looking at the best Presidents Day 2027 travel deals, then you’ll want to look at the dates of your trip, the destination and your budget. Fares will vary with demand, and not every airline will be running a holiday sale. Travelogroup can assist you with reviewing your flight options and will then arrange the enquiry on your behalf.',
+  body: `A long weekend is the time to either visit the family or go somewhere new. Presidents’ Day is being observed on Monday 15th February 2027 (it’s a three-day holiday weekend). If you’re looking at the best Presidents Day 2027 travel deals, then you’ll want to look at the dates of your trip, the destination and your budget. Travelogroup can help you to look at your flight options and will then go ahead and arrange the enquiry. Call: ${site.phone}`,
 };
 
 // Replaces the "The details / How it works / Booking tips" block under the banner.
 const whoWeHelp = {
-  label: 'Long weekend',
+  label: 'The details: Presidents Day travel',
   heading: 'What makes a Presidents Day weekend a good time to travel?',
   paragraphs: [
     'The holiday enables you to take a short break without using up a whole lot of leave days. A Presidents Day weekend getaway could be a family visit, a city break, a beach trip or an outdoor adventure.',
@@ -16,9 +18,26 @@ const whoWeHelp = {
   ],
 };
 
+// Text of the closing call-to-action band.
+const cta = {
+  heading: 'Ready to book!',
+  body: `Call ${site.phone} for your Presidents Day group flight quote. Visit https://travelogroup.com/ to discuss your travel requirements and request a group travel quotation.`,
+};
+
+const tips = [
+  'Set a realistic budget and prioritise your group’s travel needs.',
+  'Compare direct flights, baggage allowances, arrival times and ticket flexibility.',
+  'Check fare alerts and verify offers before booking.',
+  'Review refund, cancellation and missed connection policies.',
+  'Allow enough time between arrival and planned activities.',
+  'Check winter weather and local travel conditions.',
+  'Confirm payment deadlines and ticket change rules.',
+  'Share booking references, itineraries and airline contact details with all travellers.',
+];
+
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
-  'text-[16px] leading-relaxed text-navy/70 [&_a]:font-semibold [&_a]:text-navy [&_a]:underline [&_h3]:font-display [&_h3]:text-xl [&_h3]:font-extrabold [&_h3]:text-navy [&_h3]:mb-3 [&_p+p]:mt-4';
+  'text-[16px] leading-relaxed text-navy/70 [&_a]:font-semibold [&_a]:text-navy [&_a]:underline [&_h3]:font-display [&_h3]:text-xl [&_h3]:font-extrabold [&_h3]:text-navy [&_h3]:mb-3 [&_p+p]:mt-4 [&_li]:mb-2 [&_ul]:list-disc [&_ul]:pl-5';
 const CELL = 'border border-navy/10 px-4 py-3 text-left align-top';
 
 const ideas = [
@@ -31,10 +50,10 @@ const ideas = [
 ];
 
 const faqs = [
-  ['1. What’s Presidents Day in 2027?', 'It’s celebrated on Monday 15th February 2027. Washington’s Birthday is the official federal holiday.'],
+  ['1. When is Presidents’ Day in 2027?', 'It’s celebrated on Monday 15th February 2027. Washington’s Birthday is the official federal holiday.'],
   ['2. Do airlines run any Presidents Day sales?', 'Some airlines or booking sites may be running promotions, but that in no way guarantees a sale. The offers will almost certainly be subject to route, date and fare conditions.'],
-  ['3. Are group bookings cheaper for the holiday weekend?', 'Not necessarily. Request a group rate and then compare the individual rates (including change and payment deadlines as well as baggage).'],
-  ['4. How do I go about finding a last minute flight at a reasonable price?', 'Check out the local airports and dates, the service charges and all the various departure times. Have a good look at the baggage and cancellation policies prior to booking.'],
+  ['3. Are group bookings cheaper for the holiday weekend?', 'Not necessarily. Get a group rate and then compare the individual rates (including the change and payment deadlines as well as baggage).'],
+  ['4. How do I go about finding a last minute flight at a reasonable price?', 'Have a good look at the local airports and dates, the service charges and all the various departure times. Take a close look at the baggage and cancellation policies before you book.'],
 ];
 
 export default function PresidentsDayGuide() {
@@ -55,7 +74,7 @@ export default function PresidentsDayGuide() {
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
-            <p className="eyebrow">Group travel guide</p>
+            <p className="eyebrow">Presidents Day travel guide</p>
             <h2 className={`${H2} mt-4`}>Where can you go for Presidents Day weekend?</h2>
             <p className="mt-6">
               Choose your destination based on where you’re starting from, how much time you have and what you’re
@@ -135,9 +154,7 @@ export default function PresidentsDayGuide() {
             </p>
             <p>
               If you’re after last-minute Presidents Day travel deals, then check the nearby airports and alternative
-              times, but don’t assume that the Presidents Day flights will be on offer at a discount. For group flights
-              for the Presidents Day weekend, make sure that everyone in the group can go on the same flight before you
-              pay.
+              times, but don’t assume that the Presidents Day flights will be on offer at a discount.
             </p>
           </Reveal>
         </div>
@@ -150,33 +167,21 @@ export default function PresidentsDayGuide() {
             <p className="mt-6">
               Last-minute Presidents Day travel deals can pop up as the airlines are adjusting their prices and
               releasing seats, but the availability is all over the place. You could end up with fewer flight times, a
-              higher fare or even a split itinerary. If you’ve got your dates locked in, then booking as early as
-              possible will generally give you the most options.
+              higher fare or even a split itinerary.
             </p>
             <p>
-              Flexible travellers can of course compare dates and airports in the vicinity. You can include hotel rates
-              and ground transport in your search (a cheap flight may well require a very expensive transfer).
+              If you’ve got your dates locked in, then booking as early as possible will generally give you the most
+              options. Flexible travellers can of course compare dates and airports in the vicinity.
             </p>
           </Reveal>
 
           <Reveal className="mt-14">
             <h2 className={H2}>Tips for Booking Holiday Travel</h2>
-            <p className="mt-6">
-              Set a budget and work out what’s most important to you: are you going to prioritise direct flights, the
-              cost of your bags, your arrival time, or are you going to be happy with a flexible ticket? Fare alerts can
-              be useful in this regard, but you need to check the actual offer on the seller’s booking page. Always read
-              the refund, change and missed connection rules.
-            </p>
-            <p>
-              To book a weekend tour you’ll need to schedule your time in between arrival and the various activities.
-              Some itineraries may be affected by winter weather conditions. If you’re doing MLK weekend trips in
-              January, it’s best to check each date individually if you want to compare them.
-            </p>
-            <p>
-              Ask whether the fare is refundable, whether there are any changes and when the payments will be due prior
-              to booking. Keep the confirmation numbers together, pass on the itinerary to each traveller and save the
-              airline’s contact details for travel day in advance.
-            </p>
+            <ul className="mt-6">
+              {tips.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </ul>
           </Reveal>
         </div>
       </section>
@@ -200,15 +205,17 @@ export default function PresidentsDayGuide() {
       <section className="bg-paper py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
-            <h2 className={H2}>Plan Your Presidents Day Weekend Trip</h2>
+            <p className="eyebrow">Get started</p>
+            <h2 className={`${H2} mt-4`}>Plan Your Presidents Day Weekend Trip</h2>
             <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              A good break starts with realistic dates and a budget. Look at the various Presidents Day weekend break
-              packages and check the prices before you commit. For a city break or a family break, Travelogroup can help
-              you to look at your flight options.
+              A good break starts with realistic dates and a budget. Have a look at the various Presidents Day weekend
+              break packages and check the prices out before you make any commitment. For a city break or a family break,
+              Travelogroup can help you to look at your flight options.
             </p>
             <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Share your departure city, point of arrival, dates and number of passengers. Cross-check the quote and the
-              terms before you sign. Choose the flight that works for your group, your schedule and your budget.
+              Just give us your point of departure, point of arrival, dates and number of passengers. Check the quote and
+              the terms out before you sign. Select the flight that is right for your group, your schedule and your
+              budget.
             </p>
           </Reveal>
         </div>
@@ -219,5 +226,6 @@ export default function PresidentsDayGuide() {
 
 PresidentsDayGuide.hero = hero;
 PresidentsDayGuide.whoWeHelp = whoWeHelp;
+PresidentsDayGuide.cta = cta;
 PresidentsDayGuide.metaDescription =
   'Presidents Day 2027 travel deals, group flights and weekend break ideas. Compare the best fares, book hassle-free and get your holiday organised.';

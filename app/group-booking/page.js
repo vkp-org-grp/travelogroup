@@ -2,7 +2,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 import PageHero from '@/components/PageHero';
-import CTASection from '@/components/CTASection';
 import { Reveal } from '@/components/Motion';
 import { airlines } from '@/data/airlines';
 
@@ -48,7 +47,6 @@ export default function GroupBookingIndex() {
           </Reveal>
         </div>
       </section>
-      <CTASection />
     </>
   );
 }

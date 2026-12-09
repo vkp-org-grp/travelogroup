@@ -1,7 +1,8 @@
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowLeft, Phone } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
+import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';
 import { getAllPosts, getPostBySlug } from '@/lib/blog';
 import { articles } from '@/components/blog/articles';
@@ -89,15 +90,8 @@ export default function BlogPost({ params }) {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <div className="card sticky top-28 p-7">
-              <h3 className="font-display text-xl font-bold">Ready to book a group?</h3>
-              <p className="mt-2 text-sm leading-relaxed text-navy/55">
-                Call with your route, dates, and headcount for a live group fare.
-              </p>
-              <a href={site.phoneHref} className="btn-gold mt-6 w-full py-4 text-base">
-                <Phone size={17} strokeWidth={2.5} />
-                Call {site.phone}
-              </a>
+            <div className="lg:sticky lg:top-24">
+              <SearchWidget compact />
             </div>
           </Reveal>
         </div>

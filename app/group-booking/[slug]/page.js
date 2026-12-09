@@ -2,7 +2,6 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Check, Phone, Users } from 'lucide-react';
 import PageHero from '@/components/PageHero';
-import CTASection from '@/components/CTASection';
 import GroupTravelGuide from '@/components/GroupTravelGuide';
 import DeltaGroupGuide from '@/components/airline-guides/DeltaGroupGuide';
 import UnitedGroupGuide from '@/components/airline-guides/UnitedGroupGuide';
@@ -163,10 +162,6 @@ export default function AirlinePage({ params }) {
 
       {CustomGuide ? <CustomGuide /> : <GroupTravelGuide airlineName={a.name} />}
 
-      <CTASection
-        heading={cta?.heading ?? `Ready to book ${a.short}?`}
-        body={cta?.body ?? `Confirm your ${a.short} group fare in minutes.`}
-      />
     </>
   );
 }
