@@ -50,6 +50,8 @@ export default function AirlineGuideLayout({
   beforeProcess,
   afterProcess,
   guideLabel = false,
+  lead,
+  sidebar,
 }) {
   const b = (text) => emphasize(text, boldPattern);
 
@@ -111,6 +113,137 @@ export default function AirlineGuideLayout({
     </section>
   );
 
+  const closingSection = (
+    <section className={`${processAfterAudience || processAfterTerms ? 'bg-paper' : 'bg-white'} py-20`}>
+        <div className="wrap max-w-[700px] text-center">
+          <Reveal>
+            <h2 className={H2}>{closing.heading}</h2>
+            {closing.paragraphs.map((text, i) => (
+              <p key={text} className={`${i ? 'mt-4' : 'mt-5'} text-[16px] leading-relaxed text-navy/70`}>
+                {b(text)}
+              </p>
+            ))}
+            {closing.actions && (
+              <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+                <Link href="/contact/" className="btn-gold py-4 text-base">
+                  Submit an Enquiry
+                </Link>
+                <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                  <Phone size={17} strokeWidth={2.5} />
+                  Call {site.phone}
+                </a>
+              </div>
+            )}
+          </Reveal>
+        </div>
+      </section>
+  );
+
+  const audienceBlock = (
+    <Reveal>
+      <h2 className={H2}>{audienceHeading}</h2>
+      {audienceIntro && <p className="mt-6">{b(audienceIntro)}</p>}
+      <div className="mt-8 grid gap-5 sm:grid-cols-2">
+        {audiences.map(([t, text]) => (
+          <div key={t} className="card h-full p-6">
+            <h3 className="font-display text-base font-bold">{t}</h3>
+            <p className="mt-2 text-[14px] leading-relaxed text-navy/60">{b(text)}</p>
+          </div>
+        ))}
+      </div>
+    </Reveal>
+  );
+
+  const termsBlock = (
+    <Reveal>
+      <h2 className={H2}>{termsHeading}</h2>
+      <div className="mt-8 space-y-10">{terms}</div>
+    </Reveal>
+  );
+
+  if (sidebar) {
+    // Two-column layout: all guide blocks on the left, a sticky form on the right.
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+
+        <section className="bg-white py-20">
+          <div className="wrap grid gap-14 lg:grid-cols-[1.265fr_0.765fr] lg:gap-20">
+            <div className={`${BODY} min-w-0`}>
+              {lead && (
+                <Reveal>
+                  <div className="[&_ul]:!list-none [&_ul]:!pl-0 [&_li]:!mb-0">{lead}</div>
+                </Reveal>
+              )}
+
+              <Reveal className={lead ? 'mt-10' : undefined}>
+                {guideLabel && <p className="eyebrow">Group travel guide</p>}
+                <h2 className={guideLabel ? `${H2} mt-4` : H2}>{why.heading}</h2>
+                {why.intro && <p className="mt-6">{b(why.intro)}</p>}
+                {why.paragraphs?.map((text) => (
+                  <p key={text} className="mt-4">
+                    {b(text)}
+                  </p>
+                ))}
+                <ul className={why.checklist ? 'mt-4 !list-none !pl-0' : 'mt-4'}>
+                  {(why.benefits ?? []).map(([t, text]) => (
+                    <li key={text}>
+                      {why.checklist && <span aria-hidden="true">{why.checklist === true ? '✅' : why.checklist} </span>}
+                      {t && (
+                        <>
+                          <strong>{t}:</strong>{' '}
+                        </>
+                      )}
+                      {b(text)}
+                    </li>
+                  ))}
+                </ul>
+              </Reveal>
+
+              {beforeProcess && <Reveal className="mt-10">{beforeProcess}</Reveal>}
+              {!processAfterAudience && !processAfterTerms && <div className="mt-10">{processBlock}</div>}
+              {afterProcess && <Reveal className="mt-10">{afterProcess}</Reveal>}
+
+              {termsFirst ? (
+                <>
+                  <div className="mt-10">{termsBlock}</div>
+                  <div className="mt-10">{audienceBlock}</div>
+                </>
+              ) : (
+                <>
+                  <div className="mt-10">{audienceBlock}</div>
+                  {processAfterAudience && <div className="mt-10">{processBlock}</div>}
+                  <div className="mt-10">{termsBlock}</div>
+                  {processAfterTerms && <div className="mt-10">{processBlock}</div>}
+                </>
+              )}
+            </div>
+
+            <div><div className="lg:sticky lg:top-24">{sidebar}</div></div>
+          </div>
+        </section>
+
+        <section className="bg-paper py-20">
+          <div className={`wrap ${BODY}`}>
+            <Reveal>
+              <h2 className={H2}>{faqHeading}</h2>
+              <div className="mt-8 space-y-6">
+                {faqs.map(([q, a]) => (
+                  <div key={q}>
+                    <h3>{q}</h3>
+                    <p>{b(a)}</p>
+                  </div>
+                ))}
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        {closingSection}
+      </>
+    );
+  }
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
@@ -132,7 +265,7 @@ export default function AirlineGuideLayout({
             </Reveal>
           )}
 
-          <Reveal className={title ? 'mt-14' : undefined}>
+          <Reveal className={title ? 'mt-10' : undefined}>
             {!title && guideLabel && <p className="eyebrow">Group travel guide</p>}
             <h2 className={guideLabel && !title ? `${H2} mt-4` : H2}>{why.heading}</h2>
             {why.intro && <p className="mt-6">{b(why.intro)}</p>}
@@ -156,11 +289,11 @@ export default function AirlineGuideLayout({
             </ul>
           </Reveal>
 
-          {beforeProcess && <Reveal className="mt-14">{beforeProcess}</Reveal>}
+          {beforeProcess && <Reveal className="mt-10">{beforeProcess}</Reveal>}
 
-          {!processAfterAudience && !processAfterTerms && <div className="mt-14">{processBlock}</div>}
+          {!processAfterAudience && !processAfterTerms && <div className="mt-10">{processBlock}</div>}
 
-          {afterProcess && <Reveal className="mt-14">{afterProcess}</Reveal>}
+          {afterProcess && <Reveal className="mt-10">{afterProcess}</Reveal>}
         </div>
       </section>
 
@@ -202,29 +335,7 @@ export default function AirlineGuideLayout({
         </div>
       </section>
 
-      <section className={`${processAfterAudience || processAfterTerms ? 'bg-paper' : 'bg-white'} py-20`}>
-        <div className="wrap max-w-[700px] text-center">
-          <Reveal>
-            <h2 className={H2}>{closing.heading}</h2>
-            {closing.paragraphs.map((text, i) => (
-              <p key={text} className={`${i ? 'mt-4' : 'mt-5'} text-[16px] leading-relaxed text-navy/70`}>
-                {b(text)}
-              </p>
-            ))}
-            {closing.actions && (
-              <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-                <Link href="/contact/" className="btn-gold py-4 text-base">
-                  Submit an Enquiry
-                </Link>
-                <a href={site.phoneHref} className="btn-navy py-4 text-base">
-                  <Phone size={17} strokeWidth={2.5} />
-                  Call {site.phone}
-                </a>
-              </div>
-            )}
-          </Reveal>
-        </div>
-      </section>
+      {closingSection}
     </>
   );
 }

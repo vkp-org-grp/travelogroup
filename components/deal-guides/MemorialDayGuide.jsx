@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -64,7 +67,7 @@ const faqs = [
   ['4. What information is required in order to put together a group quotation?', 'Give us the departure and arrival cities, travel dates, number of passengers, type of trip and baggage requirements. Names and payment details may be required at a later stage under the offer’s deadlines.'],
 ];
 
-export default function MemorialDayGuide() {
+export default function MemorialDayGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -79,6 +82,7 @@ export default function MemorialDayGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -93,7 +97,7 @@ export default function MemorialDayGuide() {
             <p>Travelogroup can assist by reviewing requests for group flights for Memorial Day.</p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>How It Works</h2>
             <p className="mt-6">
               Start off by telling us about your trip. Where are you going and where are you coming from? What dates would
@@ -114,7 +118,7 @@ export default function MemorialDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Booking Tips for the Holiday Weekend</h2>
             <p className="mt-6">Consider these points before you book:</p>
             <ul className="mt-4">
@@ -217,8 +221,9 @@ export default function MemorialDayGuide() {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
-      <section className="bg-white py-20">
+      <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
             <h2 className={H2}>Frequently Asked Questions</h2>
@@ -234,7 +239,7 @@ export default function MemorialDayGuide() {
         </div>
       </section>
 
-      <section className="bg-paper py-20">
+      <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <p className="eyebrow">Get started</p>
@@ -247,6 +252,15 @@ export default function MemorialDayGuide() {
               Travelogroup can have a look at your route, your dates and your passenger requirements. Inquire about
               Memorial Day weekend flight deals for your route of choice.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

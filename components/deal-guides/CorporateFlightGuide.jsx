@@ -1,3 +1,7 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import { site } from '@/data/site';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 
 // Banner (page header) text: replaces the deal-data text for this page.
@@ -45,9 +49,29 @@ const audiences = [
   ['International Corporate Travel', 'Overseas trips can be longer and involve connecting flights. Staff may also be subject to different baggage and travel document requirements.'],
 ];
 
-export default function CorporateFlightGuide() {
+const faqs = [
+  ['1. What is corporate flight booking?', 'It’s booking flights for employees travelling for meetings, conferences, office visits or company events, all in one place.'],
+  ['2. How many passengers do we need for a group booking?', 'You can send us a group enquiry for 10 or more passengers. Just share your travel dates, cities and passenger count, and we’ll get you a quote.'],
+  ['3. What details do you need for a quote?', 'Tell us how many people are travelling, where they’re flying from and to, your dates, return details and baggage needs. If employees are leaving from different cities, share those too.'],
+  ['4. Can we make changes after the booking is confirmed?', 'Possibly, but it depends on the airline’s fare rules. Name changes, cancellations and date changes can each have different conditions, so check them before you confirm.'],
+];
+
+export default function CorporateFlightGuide({ lead, sidebar }) {
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({
+      '@type': 'Question',
+      name: q.replace(/^\d+\.\s*/, ''),
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -68,7 +92,7 @@ export default function CorporateFlightGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>What to Prepare Before Requesting a Booking</h2>
             <p className="mt-6">
               A clear travel brief will make the booking discussion a lot easier and will also help to avoid having to make
@@ -83,7 +107,7 @@ export default function CorporateFlightGuide() {
             <p className="mt-4">If any staff are travelling from various locations, then that should be stated at the outset.</p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Discuss Flights for Your Business Route</h2>
             <p className="mt-6">
               The best flight for a business trip is going to be more than just the flight to the destination. Your team may
@@ -112,7 +136,7 @@ export default function CorporateFlightGuide() {
             <p>Book the corporate flights with the full itinerary in mind. The departure time is only one element of the decision.</p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Keep Employee Travel Details in One Place</h2>
             <p className="mt-6">
               Managing a number of tickets can be a bit of a nightmare when the information is all over the place in emails
@@ -128,7 +152,7 @@ export default function CorporateFlightGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Compare the Complete Fare</h2>
             <p className="mt-6">
               A fare doesn’t necessarily tell the whole story. Baggage allowance, connection time and cancellation terms all
@@ -217,8 +241,25 @@ export default function CorporateFlightGuide() {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-paper py-20">
+        <div className={`wrap ${BODY}`}>
+          <Reveal>
+            <h2 className={H2}>Frequently Asked Questions</h2>
+            <div className="mt-8 space-y-6">
+              {faqs.map(([q, a]) => (
+                <div key={q}>
+                  <h3>{q}</h3>
+                  <p>{a}</p>
+                </div>
+              ))}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <p className="eyebrow">Get started</p>
@@ -235,6 +276,15 @@ export default function CorporateFlightGuide() {
             <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
               Get in touch with Travelogroup to request a corporate group flight quote.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

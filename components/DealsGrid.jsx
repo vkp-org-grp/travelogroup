@@ -14,8 +14,8 @@ export default function DealsGrid() {
       <div className="wrap">
         <Reveal>
           <p className="eyebrow">Special deals</p>
-          <h2 className="h-display mt-4 max-w-[20ch] text-[clamp(2rem,4.4vw,3.2rem)]">
-            Save more with seasonal group airfare
+          <h2 className="h-display mt-4 max-w-[24ch] text-[clamp(2rem,4.4vw,3.2rem)]">
+            Better Savings, With Seasonal Group Fare
           </h2>
         </Reveal>
 

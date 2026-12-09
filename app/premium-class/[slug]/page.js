@@ -1,19 +1,25 @@
 import { notFound } from 'next/navigation';
-import Image from 'next/image';
-import { Check, Phone } from 'lucide-react';
+import { Check } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import PremiumClassGuide from '@/components/PremiumClassGuide';
 import UnitedBusinessClassGuide from '@/components/premium-guides/UnitedBusinessClassGuide';
+import AmericanBusinessClassGuide from '@/components/premium-guides/AmericanBusinessClassGuide';
+import LufthansaBusinessClassGuide from '@/components/premium-guides/LufthansaBusinessClassGuide';
+import AlaskaBusinessClassGuide from '@/components/premium-guides/AlaskaBusinessClassGuide';
 import DeltaBusinessClassGuide from '@/components/premium-guides/DeltaBusinessClassGuide';
+import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';
 import { businessClass, getBusinessClass } from '@/data/businessClass';
 import { getAirline } from '@/data/airlines';
-import { site } from '@/data/site';
+import { getSeoMeta } from '@/data/seoMeta';
 
 // Premium pages with their own guide copy; the rest use the shared PremiumClassGuide.
 const customGuides = {
   'united-airlines-business-class': UnitedBusinessClassGuide,
   'delta-airlines-business-class': DeltaBusinessClassGuide,
+  'american-airlines-business-class': AmericanBusinessClassGuide,
+  'alaska-airlines-business-class': AlaskaBusinessClassGuide,
+  'lufthansa-airlines-business-class': LufthansaBusinessClassGuide,
 };
 
 export function generateStaticParams() {
@@ -23,9 +29,13 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const b = getBusinessClass(params.slug);
   if (!b) return {};
+  const seo = getSeoMeta(b.slug);
   return {
-    title: `${b.name} Premium Class Group Booking | ${b.cabin}`,
-    description: `Group rates on ${b.name} ${b.cabin}. ${b.highlight}. Get a free group quote by phone.`,
+    title: seo.title ?? `${b.name} Premium Class Group Booking | ${b.cabin}`,
+    keywords: seo.keywords,
+    description:
+      customGuides[b.slug]?.metaDescription ??
+      `Group rates on ${b.name} ${b.cabin}. ${b.highlight}. Get a free group quote by phone.`,
   };
 }
 
@@ -35,19 +45,8 @@ export default function PremiumClassPage({ params }) {
   const airline = b.airlineSlug ? getAirline(b.airlineSlug) : null;
   const CustomGuide = customGuides[b.slug];
 
-  return (
+  const leadBlock = (
     <>
-      <PageHero
-        eyebrow="Premium flights"
-        title={`${b.name} — ${b.cabin}`}
-        body={b.highlight}
-        img={b.img}
-        meta={airline ? [['Alliance', airline.alliance], ['Main hubs', airline.hub]] : undefined}
-      />
-
-      <section className="bg-white py-20">
-        <div className="wrap grid gap-14 lg:grid-cols-[1.265fr_0.765fr] lg:gap-20">
-          <Reveal>
             <p className="eyebrow">What&apos;s included</p>
             <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">Cabin features</h2>
             <ul className="mt-8 space-y-4">
@@ -69,29 +68,20 @@ export default function PremiumClassPage({ params }) {
                 .
               </p>
             )}
-          </Reveal>
+    </>
+  );
+  const formBlock = <SearchWidget compact title={`Get ${/^[aeiou]/i.test(b.cabin) ? 'an' : 'a'} ${b.cabin} group quote`} />;
 
-          <Reveal delay={0.1}>
-            <div className="card overflow-hidden">
-              <div className="relative h-48">
-                <Image src={b.img} alt={b.name} fill unoptimized sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
-              </div>
-              <div className="p-7">
-                <h3 className="font-display text-xl font-bold">Get a {b.cabin} group quote</h3>
-                <p className="mt-2 text-sm leading-relaxed text-navy/55">
-                  Premium cabin group seats are limited in number — call ahead for the most route flexibility.
-                </p>
-                <a href={site.phoneHref} className="btn-gold mt-6 w-full py-4 text-base">
-                  <Phone size={17} strokeWidth={2.5} />
-                  Call {site.phone}
-                </a>
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+  return (
+    <>
+      <PageHero
+        eyebrow="Premium flights"
+        title={`${b.name} — ${b.cabin}`}
+        body={b.highlight}
+        img={b.img}
+      />
 
-      {CustomGuide ? <CustomGuide /> : <PremiumClassGuide />}
+      {CustomGuide ? <CustomGuide lead={leadBlock} sidebar={formBlock} /> : <PremiumClassGuide lead={leadBlock} sidebar={formBlock} />}
 
     </>
   );

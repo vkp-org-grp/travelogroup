@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { Check, Phone } from 'lucide-react';
+import { Check } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import SpecialOfferGuide from '@/components/SpecialOfferGuide';
 import ChristmasFlightsGuide from '@/components/deal-guides/ChristmasFlightsGuide';
@@ -12,14 +12,23 @@ import IndependenceDayGuide from '@/components/deal-guides/IndependenceDayGuide'
 import EasterGuide from '@/components/deal-guides/EasterGuide';
 import LabourDayGuide from '@/components/deal-guides/LabourDayGuide';
 import NewYearGuide from '@/components/deal-guides/NewYearGuide';
+import MartinLutherKingGuide from '@/components/deal-guides/MartinLutherKingGuide';
+import BlackFridayGuide from '@/components/deal-guides/BlackFridayGuide';
+import SportsGroupGuide from '@/components/deal-guides/SportsGroupGuide';
+import TokyoGroupGuide from '@/components/deal-guides/TokyoGroupGuide';
 import CorporateFlightGuide from '@/components/deal-guides/CorporateFlightGuide';
+import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';
 import { deals, getDeal } from '@/data/deals';
-import { site } from '@/data/site';
+import { getSeoMeta } from '@/data/seoMeta';
 
 // Deals with their own page copy. A guide can export `hero`, `whoWeHelp` and `cta` to replace the default text.
 const customGuides = {
   'christmas-flights-deals': ChristmasFlightsGuide,
+  'tokyo-group-deals': TokyoGroupGuide,
+  'sports-group-deals': SportsGroupGuide,
+  'black-friday-flight-deals': BlackFridayGuide,
+  'martin-luther-king-weekend-travel-deals': MartinLutherKingGuide,
   'president-day-weekend-deals': PresidentsDayGuide,
   'destination-wedding-deals': DestinationWeddingGuide,
   'religious-groups-deals': ReligiousGroupsGuide,
@@ -39,8 +48,10 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const d = getDeal(params.slug);
   if (!d) return {};
+  const seo = getSeoMeta(d.slug);
   return {
-    title: `${d.name} — Group Fare Deals`,
+    title: seo.title ?? `${d.name} — Group Fare Deals`,
+    keywords: seo.keywords,
     // a guide can set its own meta description (exported as `metaDescription`)
     description: customGuides[d.slug]?.metaDescription ?? d.summary,
   };
@@ -54,13 +65,8 @@ export default function DealPage({ params }) {
   const intro = CustomGuide?.whoWeHelp;
   const cta = CustomGuide?.cta;
 
-  return (
+  const leadBlock = (
     <>
-      <PageHero eyebrow={hero?.label ?? d.tag} title={hero?.title ?? d.name} body={hero?.body ?? d.summary} meta={hero?.meta} />
-
-      <section className="bg-white py-20">
-        <div className="wrap grid gap-14 lg:grid-cols-[1.265fr_0.765fr] lg:gap-20">
-          <Reveal>
             {intro ? (
               <>
                 <p className="eyebrow">{intro.label}</p>
@@ -105,25 +111,15 @@ export default function DealPage({ params }) {
                 </ul>
               </>
             )}
-          </Reveal>
+    </>
+  );
+  const formBlock = <SearchWidget compact title={`Get ${/^[aeiou]/i.test(d.name) ? 'an' : 'a'} ${d.name} group quote`} />;
 
-          <Reveal delay={0.1}>
-            <div className="card p-7">
-              <h3 className="font-display text-xl font-bold">Check this deal for your route</h3>
-              <p className="mt-2 text-sm leading-relaxed text-navy/55">
-                Deal windows and price points vary by route and travel date. Call with your details and a specialist
-                will confirm honestly what applies.
-              </p>
-              <a href={site.phoneHref} className="btn-gold mt-6 w-full py-4 text-base">
-                <Phone size={17} strokeWidth={2.5} />
-                Call {site.phone}
-              </a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+  return (
+    <>
+      <PageHero eyebrow={hero?.label ?? d.tag} title={hero?.title ?? d.name} body={hero?.body ?? d.summary} />
 
-      {CustomGuide ? <CustomGuide /> : <SpecialOfferGuide eventName={d.name} />}
+      {CustomGuide ? <CustomGuide lead={leadBlock} sidebar={formBlock} /> : <SpecialOfferGuide eventName={d.name} lead={leadBlock} sidebar={formBlock} />}
 
     </>
   );

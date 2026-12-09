@@ -80,9 +80,11 @@ const terms = (
   </>
 );
 
-export default function ElAlGroupGuide() {
+export default function ElAlGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       guideLabel
       why={{
         heading: 'Group Travel with EL AL Airlines, Made Easier',

@@ -1,3 +1,7 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import { site } from '@/data/site';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 
 // Banner (page header) text: replaces the deal-data text for this page.
@@ -35,9 +39,29 @@ const checklist = [
   'Discuss any special requests prior to confirming.',
 ];
 
-export default function NewYearGuide() {
+const faqs = [
+  ['1. How many passengers are required for a New Year group flight booking?', 'Travelogroup accepts group flight booking enquiries for 10 or more passengers.'],
+  ['2. When should I book flights for New Year celebrations?', 'It’s best to enquire early as December and January are busy travel periods and flight availability may be limited.'],
+  ['3. Can I book group flights for December 31 and January 1?', 'Yes. You can share your preferred travel dates, destination and group size to explore available flight options.'],
+  ['4. Are last-minute New Year group flight deals available?', 'You can still enquire about last-minute bookings, but fares and availability may vary depending on the route and travel date.'],
+];
+
+export default function NewYearGuide({ lead, sidebar }) {
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({
+      '@type': 'Question',
+      name: q.replace(/^\d+\.\s*/, ''),
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -57,7 +81,7 @@ export default function NewYearGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Check Flight Options for Your Route</h2>
             <p className="mt-6">
               A flight that’s OK for one person may not be quite right for the group as a whole. Some people will want to
@@ -174,15 +198,32 @@ export default function NewYearGuide() {
           </Reveal>
         </div>
       </section>
+      </GuideSplit>
+
+      <section className="bg-paper py-20">
+        <div className={`wrap ${BODY}`}>
+          <Reveal>
+            <h2 className={H2}>Frequently Asked Questions</h2>
+            <div className="mt-8 space-y-6">
+              {faqs.map(([q, a]) => (
+                <div key={q}>
+                  <h3>{q}</h3>
+                  <p>{a}</p>
+                </div>
+              ))}
+            </div>
+          </Reveal>
+        </div>
+      </section>
 
       <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
-            <p className="eyebrow">Ready to book</p>
+            <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Ready to Book Cheap Group Flights for New Year?</h2>
             <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              A good New Year trip starts with a plan that works for all. You don’t need to have every single detail sorted
-              before you make an enquiry.
+              A good New Year trip starts with a plan that works for all. You don’t need to have every single detail all
+              sorted before you make an enquiry.
             </p>
             <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
               Share your route, travel dates and group size with Travelogroup. Our team can help you review available
@@ -192,6 +233,15 @@ export default function NewYearGuide() {
               Whether you’re looking for cheap flights for New Year or arranging group travel flights for the New Year
               celebrations, start with your group’s actual travel requirements.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

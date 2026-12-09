@@ -1,3 +1,4 @@
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -54,7 +55,7 @@ const faqs = [
   ['4. Can I cancel an Air France group reservation?', 'Cancellation depends on the confirmed fare conditions. Refunds require airline approval, and applicable cancellation charges may apply.'],
 ];
 
-export default function AirFranceGroupGuide() {
+export default function AirFranceGroupGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -69,6 +70,7 @@ export default function AirFranceGroupGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -87,7 +89,7 @@ export default function AirFranceGroupGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Air France Group Reservations: Booking Requirements</h2>
             <p className="mt-6">
               Before requesting an Air France group reservations quotation, prepare the following information:
@@ -130,7 +132,7 @@ export default function AirFranceGroupGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Why Consider Air France for Your Group?</h2>
             <p className="mt-6">Here are some features that make Air France worth considering:</p>
             <ul className="mt-4">
@@ -143,7 +145,7 @@ export default function AirFranceGroupGuide() {
             <p className="mt-4">These features can help groups find an itinerary that matches their travel requirements.</p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Enjoy French Cuisine on Air France Flights</h2>
             <p className="mt-6">
               Air France brings French culinary traditions to its onboard dining experience. Depending on the route and
@@ -168,7 +170,7 @@ export default function AirFranceGroupGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>How to Request Air France Group Flights Through Travelogroup</h2>
             <p className="mt-6">The booking process becomes easier when you have your travel information ready.</p>
             <div className="mt-8 grid gap-8 sm:grid-cols-2">
@@ -197,7 +199,7 @@ export default function AirFranceGroupGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Air France Vacation Packages Deals for Group Holidays</h2>
             <p className="mt-6">
               A group holiday may require more than flight tickets. Accommodation, airport transfers and sightseeing
@@ -212,6 +214,7 @@ export default function AirFranceGroupGuide() {
           </Reveal>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>

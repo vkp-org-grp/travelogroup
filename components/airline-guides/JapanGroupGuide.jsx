@@ -72,9 +72,11 @@ const faqs = [
   ['Can I compare flight options before confirming my group booking?', 'Yes. You can review the available flight options and fares given in your travel proposal before deciding which itinerary works best for your group.'],
 ];
 
-export default function JapanGroupGuide() {
+export default function JapanGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       guideLabel
       why={{
         heading: 'Make Your Japan Airlines Group Travel Easier!',

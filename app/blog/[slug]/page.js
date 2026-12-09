@@ -89,11 +89,9 @@ export default function BlogPost({ params }) {
             </div>
           </Reveal>
 
-          <Reveal delay={0.1}>
-            <div className="lg:sticky lg:top-24">
+          <div><div className="lg:sticky lg:top-24">
               <SearchWidget compact />
-            </div>
-          </Reveal>
+            </div></div>
         </div>
 
         {related.length > 0 && (

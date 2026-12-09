@@ -43,16 +43,26 @@ export default function ArticleFindAffordableFlightsForYourEntireGroupWithBulkGr
       <p>Whether you are planning a corporate trip, family vacation, student exchange programme, or cruise tour, start planning early because smart travel planning begins with finding the right flight at the right price.</p>
       <div className="faq">
         <h3>FAQs</h3>
-        <h4 className="faq-question">1. What is the minimum number of people required for group booking?</h4>
-        <p>Usually airlines consider 8–10 passengers as a group; however, it can vary depending on the airline&rsquo;s rules.</p>
-        <h4 className="faq-question">2. Can I change passenger details later?</h4>
-        <p>Yes, many group bookings allow flexibility in name changes even after the booking confirmation.</p>
-        <h4 className="faq-question">3. Is group booking always cheaper?</h4>
-        <p>Yes, in most cases, bulk bookings are usually offered at discounted fares as compared to individual tickets.</p>
-        <h4 className="faq-question">4. How early should I book?</h4>
-        <p>It is advisable to book at least 1–3 months in advance to access more flight options and affordable airfares.</p>
-        <h4 className="faq-question">5. Do travel agents allow flexibility in group bookings?</h4>
-        <p>Yes, some travel agents allow partial payments, making it easier to manage costs. Discuss the exact payment and deadline terms and conditions with the agent beforehand.</p>
+        <details className="faq-item" open>
+          <summary><h4 className="faq-question">What is the minimum number of people required for group booking?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Usually airlines consider 8–10 passengers as a group; however, it can vary depending on the airline&rsquo;s rules.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Can I change passenger details later?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Yes, many group bookings allow flexibility in name changes even after the booking confirmation.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Is group booking always cheaper?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Yes, in most cases, bulk bookings are usually offered at discounted fares as compared to individual tickets.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">How early should I book?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>It is advisable to book at least 1–3 months in advance to access more flight options and affordable airfares.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Do travel agents allow flexibility in group bookings?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Yes, some travel agents allow partial payments, making it easier to manage costs. Discuss the exact payment and deadline terms and conditions with the agent beforehand.</p>
+        </details>
       </div>
     </>
   );

@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -62,7 +65,7 @@ const faqs = [
   ['6. Can our group book flights for a pilgrimage?', 'Yes. Let us know where you’re going and when your trip is, and we can then look at group flight options.'],
 ];
 
-export default function ReligiousGroupsGuide() {
+export default function ReligiousGroupsGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -77,6 +80,7 @@ export default function ReligiousGroupsGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -93,7 +97,7 @@ export default function ReligiousGroupsGuide() {
             <p>Travelogroup can assist with group flight enquiries for these trips.</p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Pilgrimages and Visits to Sacred Places</h2>
             <p className="mt-6">
               A pilgrimage will usually follow a set route, and you can quite frequently visit several sites in one trip.
@@ -146,7 +150,7 @@ export default function ReligiousGroupsGuide() {
             </div>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>How to Arrange a Group Flight for Church</h2>
             <p className="mt-6">Start with the event date and the destination. Then work out how many are going.</p>
             <ol className="mt-4">
@@ -160,7 +164,7 @@ export default function ReligiousGroupsGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Travel Considerations for Older Members</h2>
             <p className="mt-6">
               Some congregations will have elderly or less mobile members. Their airport experience will be a key
@@ -238,6 +242,7 @@ export default function ReligiousGroupsGuide() {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
@@ -270,6 +275,15 @@ export default function ReligiousGroupsGuide() {
             <p className="mt-6 text-sm font-semibold text-navy">
               Travelogroup | Group Flight Assistance for Religious Travel
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

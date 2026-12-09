@@ -109,9 +109,11 @@ const terms = (
   </>
 );
 
-export default function AmericanGroupGuide() {
+export default function AmericanGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
       why={{

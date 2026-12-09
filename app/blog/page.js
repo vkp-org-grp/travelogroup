@@ -5,8 +5,8 @@ import { Reveal } from '@/components/Motion';
 import { getAllPosts } from '@/lib/blog';
 
 export const metadata = {
-  title: 'Blog — Group Travel Guides & Airline Tips',
-  description: 'Guides on group flight booking, airline group perks, and seasonal fare timing.',
+  title: { absolute: 'Blog — Group Travel Guides & Airline Tips | Travelogroup' },
+  description: 'Explore travel tips, flight booking guides, airline updates and destination insights to plan smarter journeys with Travelogroup.',
 };
 
 function formatDate(d) {

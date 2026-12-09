@@ -92,9 +92,11 @@ const terms = (
   </>
 );
 
-export default function JetBlueGroupGuide() {
+export default function JetBlueGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
       why={{

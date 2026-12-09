@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -51,9 +54,10 @@ const steps = [
   'Complete your booking: finalise your reservation in accordance with the airline’s applicable terms.',
 ];
 
-export default function ChristmasFlightsGuide() {
+export default function ChristmasFlightsGuide({ lead, sidebar }) {
   return (
     <>
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -71,7 +75,7 @@ export default function ChristmasFlightsGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h3>Choose a Christmas Destination That Fits Your Plans</h3>
             <p>
               Sometimes the most popular holiday site is actually the worst place to be at this time of year. You need
@@ -121,7 +125,7 @@ export default function ChristmasFlightsGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h3>International Christmas Travel</h3>
             <p>
               For anyone travelling over Christmas outside the US the journey may well involve longer flight times,
@@ -157,7 +161,7 @@ export default function ChristmasFlightsGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h3>Christmas Vacation Packages and Return Travel</h3>
             <p>
               Some people will plan their Christmas holiday around a longer winter break, others will be combining family
@@ -177,6 +181,7 @@ export default function ChristmasFlightsGuide() {
           </Reveal>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
@@ -188,6 +193,15 @@ export default function ChristmasFlightsGuide() {
               group, start with your destination, dates, and passenger details. Travelogroup can help you explore
               Christmas 2026 flight options based on your enquiry.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

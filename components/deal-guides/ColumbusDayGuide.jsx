@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -65,7 +68,7 @@ const faqs = [
   ['4. What information is required to provide a group flight quotation?', 'You need to provide the departure and arrival cities, preferred dates, number of passengers, type of journey and baggage requirements.'],
 ];
 
-export default function ColumbusDayGuide() {
+export default function ColumbusDayGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -80,6 +83,7 @@ export default function ColumbusDayGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -97,7 +101,7 @@ export default function ColumbusDayGuide() {
             <p>Travelogroup helps people out with group booking options for families, friends and organizations.</p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>How It Works</h2>
             <p className="mt-6">
               Start off by giving us your point of departure, point of arrival, preferred dates and number of passengers.
@@ -111,7 +115,7 @@ export default function ColumbusDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Booking Tips for the Holiday Weekend</h2>
             <p className="mt-6">A few simple checks can make your travel arrangements easier:</p>
             <ul className="mt-4">
@@ -235,8 +239,9 @@ export default function ColumbusDayGuide() {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
-      <section className="bg-white py-20">
+      <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
             <h2 className={H2}>Frequently Asked Questions</h2>
@@ -252,7 +257,7 @@ export default function ColumbusDayGuide() {
         </div>
       </section>
 
-      <section className="bg-paper py-20">
+      <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <p className="eyebrow">Get started</p>
@@ -263,6 +268,15 @@ export default function ColumbusDayGuide() {
               or with work colleagues, please provide us with the correct details so that the quotation we issue is in
               accordance with your actual requirements.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

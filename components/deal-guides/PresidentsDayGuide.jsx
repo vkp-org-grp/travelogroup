@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -56,7 +59,7 @@ const faqs = [
   ['4. How do I go about finding a last minute flight at a reasonable price?', 'Have a good look at the local airports and dates, the service charges and all the various departure times. Take a close look at the baggage and cancellation policies before you book.'],
 ];
 
-export default function PresidentsDayGuide() {
+export default function PresidentsDayGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -71,6 +74,7 @@ export default function PresidentsDayGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -106,7 +110,7 @@ export default function PresidentsDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>How to Find Presidents Day Flight Offers</h2>
             <p className="mt-6">
               Airlines don’t always have a Presidents Day sale. Promos may be restricted to certain routes, dates or
@@ -144,7 +148,7 @@ export default function PresidentsDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Compare the Full Cost Before Booking</h2>
             <p className="mt-6">
               A headline fare is only one element of your overall budget. You’ve got to add on baggage, seat selection,
@@ -175,7 +179,7 @@ export default function PresidentsDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Tips for Booking Holiday Travel</h2>
             <ul className="mt-6">
               {tips.map((t) => (
@@ -185,8 +189,9 @@ export default function PresidentsDayGuide() {
           </Reveal>
         </div>
       </section>
+      </GuideSplit>
 
-      <section className="bg-white py-20">
+      <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
             <h2 className={H2}>Frequently Asked Questions</h2>
@@ -202,7 +207,7 @@ export default function PresidentsDayGuide() {
         </div>
       </section>
 
-      <section className="bg-paper py-20">
+      <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <p className="eyebrow">Get started</p>
@@ -217,6 +222,15 @@ export default function PresidentsDayGuide() {
               the terms out before you sign. Select the flight that is right for your group, your schedule and your
               budget.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

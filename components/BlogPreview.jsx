@@ -18,8 +18,8 @@ export default function BlogPreview() {
         <Reveal className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="eyebrow">Our blog</p>
-            <h2 className="h-display mt-4 max-w-[18ch] text-[clamp(2rem,4.4vw,3.2rem)]">
-              Guides for smarter group travel
+            <h2 className="h-display mt-4 max-w-[22ch] text-[clamp(2rem,4.4vw,3.2rem)]">
+              Your Guide to Stress-Free Group Travel
             </h2>
           </div>
           <Link href="/blog" className="btn-ghost">

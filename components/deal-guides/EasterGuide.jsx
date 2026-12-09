@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -66,7 +69,7 @@ const faqs = [
   ['4. Are group fares always a cheaper option than individual tickets?', 'No. Compare the full group quote with the individual fares (including baggage, payment deadlines, changes and cancellation conditions).'],
 ];
 
-export default function EasterGuide() {
+export default function EasterGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -81,6 +84,7 @@ export default function EasterGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -95,7 +99,7 @@ export default function EasterGuide() {
             <p>Groups should look at it early if they’re all going to be coming together.</p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>How It Works</h2>
             <p className="mt-6">
               Just let us know your departure and arrival cities, preferred dates, number of passengers and whether you
@@ -108,7 +112,7 @@ export default function EasterGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Booking Tips for Easter Travel</h2>
             <p className="mt-6">Prepare for the journey by following a few practical steps:</p>
             <ul className="mt-4">
@@ -228,8 +232,9 @@ export default function EasterGuide() {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
-      <section className="bg-white py-20">
+      <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
             <h2 className={H2}>Frequently Asked Questions</h2>
@@ -245,7 +250,7 @@ export default function EasterGuide() {
         </div>
       </section>
 
-      <section className="bg-paper py-20">
+      <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <p className="eyebrow">Get started</p>
@@ -257,6 +262,15 @@ export default function EasterGuide() {
             <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
               Compare Easter weekend travel deals on the basis of total cost, timing and what the group actually needs.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

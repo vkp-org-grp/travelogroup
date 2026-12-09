@@ -31,23 +31,27 @@ export default function ArticleWhatMakesUnitedPolarisBusinessClassSeatsStandOut(
       <p>To arrange a <a href="/group-booking/united-airlines-group-booking/">United Airlines group booking</a>, you may contact a dedicated travel agent like Travelogroup on <a href="tel:+18886087453">+1-888-608-7453</a>. From special airfares to seat flexibility and end-to-end booking support, a travel specialist will guide you throughout the process.</p>
       <div className="faq">
         <h3>FAQs</h3>
-        <h4 className="faq-question">1. What are United business class seats known for?</h4>
-        <p>United Airlines Business Class suites are known for wide-spaced comfort, privacy, and high-quality service.</p>
-        <h4 className="faq-question">2. Are these seats suitable for long-distance travel?</h4>
-        <p>Yes, fully flat beds and premium bedding support better sleep, making long flights more comfortable.</p>
-        <h4 className="faq-question">3. Can I book these seats for group air travel?</h4>
-        <p>Yes, you can book United Airlines Business Class seats for group travel by contacting Travelogroup directly on +1-888-608-7453.</p>
-        <h4 className="faq-question">4. Do United Airlines business class passengers get better food?</h4>
-        <p>Yes, Business Class offers exquisite chef-curated meals with selected drinks and desserts on most flights.</p>
-        <h4 className="faq-question">5. Is it worth choosing business class for group trips?</h4>
-        <p>For those who value comfort and convenience, it is definitely worth considering United Airlines for group travel.</p>
+        <details className="faq-item" open>
+          <summary><h4 className="faq-question">What are United business class seats known for?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>United Airlines Business Class suites are known for wide-spaced comfort, privacy, and high-quality service.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Are these seats suitable for long-distance travel?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Yes, fully flat beds and premium bedding support better sleep, making long flights more comfortable.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Can I book these seats for group air travel?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Yes, you can book United Airlines Business Class seats for group travel by contacting Travelogroup directly on +1-888-608-7453.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Do United Airlines business class passengers get better food?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Yes, Business Class offers exquisite chef-curated meals with selected drinks and desserts on most flights.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Is it worth choosing business class for group trips?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>For those who value comfort and convenience, it is definitely worth considering United Airlines for group travel.</p>
+        </details>
       </div>
-      <p>
-        <small>
-          Photo: <a href="https://commons.wikimedia.org/wiki/File:United_Polaris_Seat.jpg" rel="noopener">United Polaris Seat</a> by Dmarr1,{' '}
-          <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a>, cropped.
-        </small>
-      </p>
     </>
   );
 }

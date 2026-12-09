@@ -86,9 +86,11 @@ const terms = (
   </>
 );
 
-export default function SwissGroupGuide() {
+export default function SwissGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       guideLabel
       why={{
         heading: 'Make Your Swiss Group Travel Plans Take Off!',

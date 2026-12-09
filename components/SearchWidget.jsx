@@ -24,7 +24,7 @@ const toISODate = (d) => d.toISOString().split('T')[0];
 const MIN_DATE = toISODate(new Date());
 const MAX_DATE = toISODate(new Date(new Date().setMonth(new Date().getMonth() + 12)));
 
-export default function SearchWidget({ compact = false }) {
+export default function SearchWidget({ compact = false, title }) {
   const two = compact ? 'sm:grid-cols-2 lg:grid-cols-1' : 'sm:grid-cols-2';
   const pair = 'sm:grid-cols-2';
   const full = compact ? 'lg:col-span-2' : '';
@@ -122,6 +122,7 @@ export default function SearchWidget({ compact = false }) {
 
   return (
     <div className="card p-5 sm:p-7">
+      {title && <h3 className="mb-5 font-display text-xl font-bold leading-snug">{title}</h3>}
       <div role="tablist" aria-label="Trip type" className="mb-6 inline-flex flex-wrap gap-1 rounded-full bg-paper p-1">
         {TABS.map((t) => {
           const active = tab === t.id;

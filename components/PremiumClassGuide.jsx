@@ -1,7 +1,9 @@
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 
-export default function PremiumClassGuide() {
+export default function PremiumClassGuide({ lead, sidebar }) {
   return (
+    <GuideSplit lead={lead} sidebar={sidebar}>
     <section className="bg-white py-20">
       <div className="wrap">
         <Reveal>
@@ -125,5 +127,6 @@ export default function PremiumClassGuide() {
         </Reveal>
       </div>
     </section>
+    </GuideSplit>
   );
 }

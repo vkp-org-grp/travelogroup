@@ -1,3 +1,4 @@
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -64,7 +65,7 @@ const faqs = [
   ['5. Can ITA Airways group tickets be cancelled?', 'Cancellation requests can be submitted. Refund approval and charges depend on the airline’s rules and group contract.'],
 ];
 
-export default function ItaGroupGuide() {
+export default function ItaGroupGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -79,6 +80,7 @@ export default function ItaGroupGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -97,7 +99,7 @@ export default function ItaGroupGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Rome Connections and the Italian Travel Experience</h2>
             <p className="mt-6">
               ITA Airways started operations in October 2021 and has structured its network around the needs of domestic
@@ -145,7 +147,7 @@ export default function ItaGroupGuide() {
             </div>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Italian Cuisine That Travels with You</h2>
             <p className="mt-6">
               ITA Airways reflects Italy’s food culture through its onboard dining. On selected intercontinental
@@ -186,7 +188,7 @@ export default function ItaGroupGuide() {
             </div>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Additional Travel Services for Your Journey</h2>
             <div className="mt-8 space-y-8">
               <div>
@@ -248,6 +250,7 @@ export default function ItaGroupGuide() {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>

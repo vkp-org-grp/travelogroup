@@ -47,7 +47,7 @@ export default function Home() {
       <DestinationsGrid />
       <BlogPreview />
       <Testimonials />
-      <Faq items={homeFaqs} eyebrow="Questions" heading="Group booking, answered" />
+      <Faq items={homeFaqs} eyebrow="Questions" heading="Let’s Clear the Air!" />
     </>
   );
 }

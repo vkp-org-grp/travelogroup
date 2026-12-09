@@ -32,56 +32,46 @@ export const stats = [
 
 export const testimonials = [
   {
-    name: 'Ethan Miller',
-    role: 'Group traveler',
     quote:
-      'Booking group flights used to be stressful. This team handled the fare, the seating, and the coordination without back-and-forth.',
+      'We had around 12 people travelling together for a family wedding, and the team managed everything very well. Glad we got it all arranged without too much hassle. Made the whole trip easier.',
   },
   {
-    name: 'Sophia Bennett',
-    role: 'Family reunion organizer',
     quote:
-      'We booked for a family reunion and the process was fast and clear. Every option was explained before we committed.',
+      'Had to arrange flights for our team at the last minute. There were quite a few things to coordinate, but they handled everything smoothly. Would definitely book through them again.',
   },
   {
-    name: 'Daniel Ruiz',
-    role: 'School trip coordinator',
     quote:
-      'I manage school trips every year. This was the easiest one yet — 42 seats held together, names finalized later.',
+      'First time booking group flights, and it was a pretty straightforward experience. Will keep them in mind for our next trip.',
   },
   {
-    name: 'Jackson Reid',
-    role: 'Corporate travel lead',
     quote:
-      'A schedule change came up last minute and they handled the rebooking for the whole team without us losing a seat.',
+      'We needed multiple seats for a business trip and wanted to keep everyone’s travel arrangements together. The team saved us a lot of time, money and effort. Managed everything seamlessly.',
   },
   {
-    name: 'Madison Parker',
-    role: 'Sports team manager',
     quote:
-      'Our team had overlapping schedules to coordinate. They matched everything and kept us within budget.',
+      'The team guided us through the process and helped keep everything on track. Great experience overall.',
   },
 ];
 
 export const homeFaqs = [
   {
     q: 'How many passengers count as a group?',
-    a: `Most airlines set the group threshold at ${site.minGroupSize} or more passengers traveling on the same itinerary. Below that, standard individual fares usually work out cheaper.`,
+    a: 'Usually, a group of 10 or more passengers is required to be eligible for a group booking. However, the threshold is subject to airlines and destinations.',
   },
   {
-    q: 'Do we need all passenger names to get a quote?',
-    a: 'No. A quote only needs the route, dates, and headcount. Names are typically needed closer to departure once the fare is confirmed and a deposit holds the seat block.',
+    q: 'Do we need to give all passengers names and details to get a proposal?',
+    a: 'No, to get a proposal, only basic travel details are required. Passenger names and details are typically needed closer to departure dates.',
   },
   {
-    q: 'Can the group be seated together?',
-    a: 'Seating together across the full group is the standard request on every group booking we handle, including on connecting flights where possible.',
+    q: 'Is there a deposit to hold the booking?',
+    a: 'Yes, to confirm the booking you are required to pay a non-refundable deposit. The exact amount depends on the destination, total amount and other booking conditions.',
   },
   {
-    q: 'What happens if the airline changes the schedule?',
-    a: 'Our group desk is notified directly by the airline and handles rebooking for the whole party, so individual passengers are not left to sort it out on their own.',
+    q: 'What happens in case of flight rescheduling?',
+    a: 'Our team will be informed directly by the airlines, which later would assist you throughout the rescheduling process.',
   },
   {
-    q: 'Is there a deposit required to hold group seats?',
-    a: 'Most group fares are held with a deposit while the final passenger count and names are confirmed. The exact amount depends on the airline and route.',
+    q: 'Can we cancel our group booking?',
+    a: 'We allow cancellations, however the refund is subject to the booking and airlines’ terms and conditions.',
   },
 ];

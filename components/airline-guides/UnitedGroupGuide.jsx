@@ -94,11 +94,13 @@ const hero = {
   ],
 };
 
-export default function UnitedGroupGuide() {
+export default function UnitedGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
       boldPattern={BOLD}
       guideLabel
+      lead={lead}
+      sidebar={sidebar}
       why={{
         heading: 'Why Choose Travelogroup for United Airlines Group Bookings?',
         intro:

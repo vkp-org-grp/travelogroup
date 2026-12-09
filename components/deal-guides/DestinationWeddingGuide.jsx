@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -55,7 +58,7 @@ const faqs = [
   ['6. When should we request wedding group flight quotations?', 'Start as soon as your destination and dates are confirmed. Early planning gives you more time.'],
 ];
 
-export default function DestinationWeddingGuide() {
+export default function DestinationWeddingGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -70,6 +73,7 @@ export default function DestinationWeddingGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -92,7 +96,7 @@ export default function DestinationWeddingGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Coordinating Guest Arrivals and Wedding Events</h2>
             <p className="mt-6">
               Weddings generally get off to a running start with the welcome dinner or the pre-wedding function.
@@ -148,7 +152,7 @@ export default function DestinationWeddingGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Choosing Flights Around Your Wedding Schedule</h2>
             <p className="mt-6">
               Your wedding itinerary should be the guide to flight selection. Guests may have different requirements in
@@ -164,7 +168,7 @@ export default function DestinationWeddingGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Wedding Travel Beyond the Airfare</h2>
             <p className="mt-6">
               Wedding guests may need more than just the flight tickets. Accommodation, transfers and local transport
@@ -251,6 +255,7 @@ export default function DestinationWeddingGuide() {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
@@ -285,6 +290,15 @@ export default function DestinationWeddingGuide() {
               Travelogroup can help you to look at suitable group flight options. We’ll be with you right through your
               wedding travel enquiry.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -78,7 +81,7 @@ const faqs = [
   ['5. Can group tickets be cancelled?', 'Cancellation and refund terms will of course vary from airline to airline and from booking to booking.'],
 ];
 
-export default function IndependenceDayGuide() {
+export default function IndependenceDayGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -93,6 +96,7 @@ export default function IndependenceDayGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -109,7 +113,7 @@ export default function IndependenceDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Destinations for the 4th of July</h2>
             <ul className="mt-6">
               {destinations.map(([k, v]) => (
@@ -120,7 +124,7 @@ export default function IndependenceDayGuide() {
             </ul>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Comparing Group Airfare</h2>
             <p className="mt-6">
               Group fares are not necessarily cheaper than individual bookings. It depends on the airline, route, dates
@@ -165,7 +169,7 @@ export default function IndependenceDayGuide() {
             </ol>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Independence Day Airfare Discounts and Travel Offers</h2>
             <p className="mt-6">
               Holiday fares are subject to change as seats are booked. Independence Day airfare discounts aren’t
@@ -183,7 +187,7 @@ export default function IndependenceDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Cancellation and Refund Support</h2>
             <p className="mt-6">
               If your travel plans do change, Travelogroup can assist with submitting your airline cancellation or refund
@@ -212,8 +216,9 @@ export default function IndependenceDayGuide() {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
-      <section className="bg-white py-20">
+      <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
             <h2 className={H2}>Frequently Asked Questions</h2>
@@ -229,7 +234,7 @@ export default function IndependenceDayGuide() {
         </div>
       </section>
 
-      <section className="bg-paper py-20">
+      <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <p className="eyebrow">Get started</p>
@@ -238,6 +243,15 @@ export default function IndependenceDayGuide() {
               Just provide Travelogroup with your departure city, destination, preferred dates and number of passengers.
               If your group is arriving from multiple cities or has specific arrival times, include those in your query.
             </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

@@ -6,8 +6,8 @@ import { Reveal } from '@/components/Motion';
 import { businessClass } from '@/data/businessClass';
 
 export const metadata = {
-  title: 'Premium Class Group Booking — Premium Airline Partners',
-  description: 'Negotiated Business and Premium cabin group fares across 12 airline partners for parties of 10 or more.',
+  title: { absolute: 'Premium & Business Class Booking | Travelogroup' },
+  description: 'Planning your next group travel in Business Class? Explore premium cabin options, priority services and get group booking assistance with Travelogroup.',
 };
 
 export default function PremiumClassIndex() {

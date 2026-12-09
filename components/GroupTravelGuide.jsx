@@ -1,3 +1,4 @@
+import GuideSplit from '@/components/GuideSplit';
 import { Anchor, Briefcase, CalendarDays, Compass, GraduationCap, Heart, HeartHandshake, Trophy, Users } from 'lucide-react';
 import { site } from '@/data/site';
 import { Reveal } from '@/components/Motion';
@@ -50,9 +51,10 @@ const audiences = [
   },
 ];
 
-export default function GroupTravelGuide({ airlineName }) {
+export default function GroupTravelGuide({ airlineName, lead, sidebar }) {
   return (
     <>
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-white py-20">
         <div className="wrap">
           <Reveal>
@@ -219,6 +221,7 @@ export default function GroupTravelGuide({ airlineName }) {
           </div>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">

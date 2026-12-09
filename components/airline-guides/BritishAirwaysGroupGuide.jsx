@@ -84,9 +84,11 @@ const terms = (
   </>
 );
 
-export default function BritishAirwaysGroupGuide() {
+export default function BritishAirwaysGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       guideLabel
       why={{
         heading: 'What Makes British Airways Group Travel Stand Out',

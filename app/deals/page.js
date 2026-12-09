@@ -5,8 +5,8 @@ import { Reveal } from '@/components/Motion';
 import { deals } from '@/data/deals';
 
 export const metadata = {
-  title: 'Special Deals — Seasonal Group Flight Discounts',
-  description: 'Seasonal and route-specific group flight discounts — Christmas, Black Friday, and more.',
+  title: { absolute: 'Special Deals Flights | Travelogroup' },
+  description: 'Discover group flight deals and special offers on domestic and international travel. Explore available fares and plan your next journey with Travelogroup.',
 };
 
 export default function DealsIndex() {

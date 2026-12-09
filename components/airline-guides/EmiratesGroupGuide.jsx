@@ -57,9 +57,11 @@ const terms = (
   </ul>
 );
 
-export default function EmiratesGroupGuide() {
+export default function EmiratesGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       guideLabel
       why={{
         heading: 'Simplifying Emirates Group Registration with Travelogroup',

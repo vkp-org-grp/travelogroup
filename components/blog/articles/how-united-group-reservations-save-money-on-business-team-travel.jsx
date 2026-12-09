@@ -22,16 +22,26 @@ export default function ArticleHowUnitedGroupReservationsSaveMoneyOnBusinessTeam
       <p>For companies that frequently arrange exhibitions or trips, making a group reservation for their employees and partners is a smart approach to manage travel expenses while ensuring a smoother experience for the entire team.</p>
       <div className="faq">
         <h3>FAQs</h3>
-        <h4 className="faq-question">1. Is airlines group travel suitable for corporate events?</h4>
-        <p>Airlines group travel is ideal for businesses that regularly arrange group travel for meetings, exhibitions and international conventions.</p>
-        <h4 className="faq-question">2. Are premium travel options available for business executives?</h4>
-        <p>Yes, business executives can avail upgraded travel experiences such as <a href="/premium-class/united-airlines-business-class/">United Airlines Business Class</a> for added comfort.</p>
-        <h4 className="faq-question">3. Why do businesses use bulk air ticket booking?</h4>
-        <p>Businesses use bulk air ticket booking to manage large travel requirements more efficiently, staying organised throughout their travel.</p>
-        <h4 className="faq-question">4. Do businesses get special fares for group bookings?</h4>
-        <p>Yes. Airlines do offer special group fares depending on the route, travel dates, group size, and availability. Our team can help you explore suitable options as per your preferences.</p>
-        <h4 className="faq-question">5. Can passenger names be changed after booking?</h4>
-        <p>Travelogroup allows changing passenger names and details after booking. However, it is subject to the airline&rsquo;s terms and conditions.</p>
+        <details className="faq-item" open>
+          <summary><h4 className="faq-question">Is airlines group travel suitable for corporate events?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Airlines group travel is ideal for businesses that regularly arrange group travel for meetings, exhibitions and international conventions.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Are premium travel options available for business executives?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Yes, business executives can avail upgraded travel experiences such as <a href="/premium-class/united-airlines-business-class/">United Airlines Business Class</a> for added comfort.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Why do businesses use bulk air ticket booking?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Businesses use bulk air ticket booking to manage large travel requirements more efficiently, staying organised throughout their travel.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Do businesses get special fares for group bookings?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Yes. Airlines do offer special group fares depending on the route, travel dates, group size, and availability. Our team can help you explore suitable options as per your preferences.</p>
+        </details>
+        <details className="faq-item">
+          <summary><h4 className="faq-question">Can passenger names be changed after booking?</h4><span className="faq-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></summary>
+          <p>Travelogroup allows changing passenger names and details after booking. However, it is subject to the airline&rsquo;s terms and conditions.</p>
+        </details>
       </div>
     </>
   );

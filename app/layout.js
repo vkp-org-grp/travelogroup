@@ -32,11 +32,11 @@ const mono = localFont({
 export const metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: 'Bulk Air Ticket Booking | Airlines Group Travel Experts',
+    default: 'Bulk Air Ticket Booking & Affordable Group Flight Deals',
     template: '%s · Travelogroup',
   },
   description:
-    'Book group airline tickets with Travelogroup. Negotiated fares for 10+ passengers across 18 airline partners. Get a free quote today.',
+    'Book domestic and international group flights with Travelogroup. Explore flight options, compare fares, and plan your next trip with ease.',
   keywords: [
     'group airline tickets',
     'bulk air ticket booking',

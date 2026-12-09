@@ -80,9 +80,11 @@ const terms = (
   </>
 );
 
-export default function FrontierGroupGuide() {
+export default function FrontierGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
       why={{

@@ -86,9 +86,11 @@ const terms = (
   </>
 );
 
-export default function AlaskaGroupGuide() {
+export default function AlaskaGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
       why={{

@@ -1,3 +1,4 @@
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -63,7 +64,7 @@ const faqs = [
   ['5. Can passenger names be submitted after the group booking?', 'Name submission deadlines depend on the booking conditions. Confirm the deadline when accepting the group fare.'],
 ];
 
-export default function LufthansaGroupGuide() {
+export default function LufthansaGroupGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -78,6 +79,7 @@ export default function LufthansaGroupGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -99,7 +101,7 @@ export default function LufthansaGroupGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Planning a European Group Journey with Lufthansa</h2>
             <p className="mt-6">
               Lufthansa passengers cross Europe via important connecting points in Frankfurt and Munich. The type of
@@ -144,7 +146,7 @@ export default function LufthansaGroupGuide() {
             </div>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Cabin Choices and Connecting Flights</h2>
             <p className="mt-6">
               Lufthansa group flight requests may include Economy, Premium Economy and Business Class, depending on the
@@ -177,7 +179,7 @@ export default function LufthansaGroupGuide() {
             </div>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>What to Confirm Before Paying</h2>
             <p className="mt-6">
               Before confirming a group booking, review the baggage allowance, connection times, payment deadline, and
@@ -220,6 +222,7 @@ export default function LufthansaGroupGuide() {
           </Reveal>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>

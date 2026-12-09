@@ -88,9 +88,11 @@ const terms = (
   </>
 );
 
-export default function CopaGroupGuide() {
+export default function CopaGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       guideLabel
       why={{
         heading: 'Why Book Copa Airlines Group Travel from Travelogroup?',

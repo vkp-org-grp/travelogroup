@@ -71,6 +71,7 @@ export default function Testimonials() {
                 transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
               >
                 <p className="mt-4 text-lg leading-relaxed text-navy/80">&ldquo;{t.quote}&rdquo;</p>
+                {(t.name || t.role) && (
                 <div className="mt-6 flex items-center gap-3">
                   {/* <span className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-2 ring-white shadow-sm">
                     <Image src={t.avatar} alt={t.name} fill sizes="44px" className="object-cover" />
@@ -80,6 +81,7 @@ export default function Testimonials() {
                     <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-navy/40">{t.role}</p>
                   </span>
                 </div>
+                )}
               </motion.div>
             </AnimatePresence>
 

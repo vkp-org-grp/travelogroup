@@ -6,8 +6,8 @@ import { Reveal } from '@/components/Motion';
 import { airlines } from '@/data/airlines';
 
 export const metadata = {
-  title: 'Group Flight Booking — All Airline Partners',
-  description: 'Negotiated group airfare across 18 airline partners for parties of 10 or more passengers.',
+  title: { absolute: 'Group Flight Booking — All Airline Partners | Travelogroup' },
+  description: 'Need flights for your group travel? Explore group flight booking options for family trips, corporate travel, weddings and events with Travelogroup.',
 };
 
 export default function GroupBookingIndex() {

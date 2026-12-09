@@ -1,3 +1,4 @@
+import GuideSplit from '@/components/GuideSplit';
 import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
@@ -43,7 +44,7 @@ const faqs = [
   ['5. Can I use frequent-flyer miles to upgrade to Business Class?', 'Yes, with United Airlines eligible passengers can use miles or points for upgrades, subject to availability.'],
 ];
 
-export default function UnitedBusinessClassGuide() {
+export default function UnitedBusinessClassGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -58,6 +59,7 @@ export default function UnitedBusinessClassGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-white py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -199,6 +201,7 @@ export default function UnitedBusinessClassGuide() {
           </Reveal>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
@@ -244,3 +247,6 @@ export default function UnitedBusinessClassGuide() {
     </>
   );
 }
+
+UnitedBusinessClassGuide.metaDescription =
+  'Discover United Airlines Business Class flights benefits, fares, baggage allowance, and upgrades. Book through Travelogroup to get professional guidance.';

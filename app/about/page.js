@@ -3,11 +3,10 @@ import PageHero from '@/components/PageHero';
 import Testimonials from '@/components/Testimonials';
 import { Reveal, CountUp } from '@/components/Motion';
 import { stats } from '@/data/content';
-import { site } from '@/data/site';
 
 export const metadata = {
-  title: 'About Us',
-  description: `About ${site.name} — a dedicated group flight specialist for parties of ${site.minGroupSize} or more.`,
+  title: { absolute: 'About Us - Travelogroup | Call 1-888-608-7453' },
+  description: 'Learn about Travelogroup, a reputed travel agency. Explore our flight booking services and group travel solutions to make your group travel easier.',
 };
 
 export default function About() {
@@ -37,23 +36,32 @@ export default function About() {
           <div>
             <Reveal>
               <p className="eyebrow">Who we are</p>
-              <h2 className="h-display mt-4 text-[clamp(2rem,4.4vw,3rem)]">Built for groups, not individuals</h2>
+              <h2 className="h-display mt-4 text-[clamp(2rem,4.4vw,3rem)]">Group Flights, Made Simple by the Experts</h2>
             </Reveal>
             <Reveal delay={0.1}>
               <div className="mt-7 space-y-5 text-[16px] leading-relaxed text-navy/65">
                 <p>
-                  {site.name} is a service of {site.legalName}. We specialize in one thing: negotiated group airfare
-                  for parties of {site.minGroupSize} or more, across major partners.
+                  We believe planning a group trip doesn&apos;t have to be complicated and overwhelming. That&apos;s why
+                  we use a more hands-on approach, providing you the best available airfares, various flight options and
+                  dedicated booking assistance under one roof. From the first enquiry to the departure, our team makes
+                  sure every journey is planned efficiently.
+                </p>
+              </div>
+              <h3 className="mt-10 font-display text-[clamp(1.4rem,2.6vw,1.9rem)] font-extrabold leading-tight">
+                Group Travel Plans, Thoughtfully Taken Care Of
+              </h3>
+              <div className="mt-5 space-y-5 text-[16px] leading-relaxed text-navy/65">
+                <p>
+                  We understand that every group has its specific plans, priorities, and special requests. Whether
+                  you&apos;re bringing colleagues together for a corporate event, arranging travel for students,
+                  travelling for a destination wedding, we take pride in understanding your journey requirements
+                  thoroughly. Our team works closely with you to keep the details organised, the communication clear,
+                  and the entire experience running smoothly.
                 </p>
                 <p>
-                  Whether it&apos;s a corporate offsite, a student exchange, a wedding party, or a community
-                  gathering, our team coordinates the fare, the seating, and the schedule so your group travels as
-                  one — not as a dozen separate bookings.
-                </p>
-                <p>
-                  A single group PNR means one point of contact for changes, one deposit to hold the whole block of
-                  seats, and one call if an airline adjusts a schedule — instead of that falling on each traveler
-                  individually.
+                  With a single group booking reference (PNR), you have one central point of contact for any changes and
+                  tracking, and a team to turn to, for any last-minute changes – a simpler way to elevate your group
+                  travel, keeping it well-organized and uninterrupted.
                 </p>
               </div>
             </Reveal>

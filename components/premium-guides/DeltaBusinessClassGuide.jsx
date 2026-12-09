@@ -1,3 +1,4 @@
+import GuideSplit from '@/components/GuideSplit';
 import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
@@ -43,7 +44,7 @@ const faqs = [
   ['Does Delta Business Class always offer a lie-flat seat?', 'No. Not all Delta premium-cabin seats are lie-flat. Delta One offers fully flat-bed seats on equipped aircraft, while Delta First offers spacious reclining seats with extra legroom.'],
 ];
 
-export default function DeltaBusinessClassGuide() {
+export default function DeltaBusinessClassGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -58,6 +59,7 @@ export default function DeltaBusinessClassGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-white py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -222,6 +224,7 @@ export default function DeltaBusinessClassGuide() {
         </div>
       </section>
 
+      </GuideSplit>
       <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
@@ -266,3 +269,6 @@ export default function DeltaBusinessClassGuide() {
     </>
   );
 }
+
+DeltaBusinessClassGuide.metaDescription =
+  'Planning to book Delta Airlines Business Class flights? Explore seating, baggage allowance, upgrade options and booking tips with Travelogroup.';

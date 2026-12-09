@@ -1,6 +1,6 @@
 export const metadata = {
-  title: 'Contact Us for Group Flight Quotes',
-  description: 'Contact Travelogroup for group air travel. Call or send your route, dates and passenger count to get a free quote for 10+ travellers.',
+  title: { absolute: 'Contact US Today - 1-888-608-7453 | Travelogroup' },
+  description: 'Get in touch with Travelogroup at +1-888-608-7453 for flight booking enquiries, group reservations, travel assistance, and customer support.',
 };
 
 export default function ContactLayout({ children }) {

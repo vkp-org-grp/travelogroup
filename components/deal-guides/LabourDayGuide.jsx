@@ -1,3 +1,6 @@
+import Link from 'next/link';
+import { Phone } from 'lucide-react';
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 
@@ -53,7 +56,7 @@ const faqs = [
   ['4. What information do we need to provide to get group airline tickets for Labour Day?', 'Give departure and arrival cities, travel dates, number of passengers, type of trip and baggage. Names and payment will be required by the deadlines set in the offer.'],
 ];
 
-export default function LabourDayGuide() {
+export default function LabourDayGuide({ lead, sidebar }) {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -68,6 +71,7 @@ export default function LabourDayGuide() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
@@ -83,7 +87,7 @@ export default function LabourDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Booking Tips for the Holiday Weekend</h2>
             <p className="mt-6">A few checks can make planning easier:</p>
             <ul className="mt-4">
@@ -130,7 +134,7 @@ export default function LabourDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Special Occasion Group Travel: Plan and Book with Ease</h2>
             <p className="mt-6">
               A holiday weekend is ideal for family reunions, weddings, sporting events and company functions. Labour Day
@@ -148,7 +152,7 @@ export default function LabourDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Consider Labour Day Vacation Packages</h2>
             <p className="mt-6">
               Some people will prefer to go with a package that includes flights and accommodation or flights and
@@ -161,20 +165,7 @@ export default function LabourDayGuide() {
             </p>
           </Reveal>
 
-          <Reveal className="mt-14">
-            <h2 className={H2}>Make Your Group Journey Easier</h2>
-            <p className="mt-6">
-              Group planning takes a long time when you’ve got different budgets and different schedules. Travelogroup can
-              look at the vacation flights and the booking options. You can compare the weekend airfare and the Labour Day
-              airfare discounts against the full itinerary.
-            </p>
-            <p>
-              For corporate teams or family members, lay out the shared requirements as early as possible and appoint one
-              person to be the point of contact to track the progress and deadlines.
-            </p>
-          </Reveal>
-
-          <Reveal className="mt-14">
+          <Reveal className="mt-10">
             <h2 className={H2}>Before You Confirm the Booking</h2>
             <p className="mt-6">
               Ask the specialist if the fare is guaranteed for groups or is subject to a Labour Day fare review. Find out
@@ -187,6 +178,7 @@ export default function LabourDayGuide() {
           </Reveal>
         </div>
       </section>
+      </GuideSplit>
 
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
@@ -199,6 +191,29 @@ export default function LabourDayGuide() {
                   <p>{a}</p>
                 </div>
               ))}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="bg-white py-20">
+        <div className="wrap max-w-[700px] text-center">
+          <Reveal>
+            <p className="eyebrow">Get started</p>
+            <h2 className={`${H2} mt-4`}>Make Your Group Journey Easier</h2>
+            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
+              Group planning takes a long time when you’ve got different budgets and different schedules. Travelogroup can
+              look at the vacation flights and the booking options. You can compare the weekend airfare and the Labour Day
+              airfare discounts against the full itinerary.
+            </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
             </div>
           </Reveal>
         </div>

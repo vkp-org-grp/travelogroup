@@ -92,9 +92,11 @@ const terms = (
   </>
 );
 
-export default function DeltaGroupGuide() {
+export default function DeltaGroupGuide({ lead, sidebar }) {
   return (
     <AirlineGuideLayout
+      lead={lead}
+      sidebar={sidebar}
       guideLabel
       why={{
         heading: 'Why Book Delta Airlines Group Travel With Us?',

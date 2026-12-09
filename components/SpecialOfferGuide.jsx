@@ -1,7 +1,9 @@
+import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 
-export default function SpecialOfferGuide({ eventName }) {
+export default function SpecialOfferGuide({ eventName, lead, sidebar }) {
   return (
+    <GuideSplit lead={lead} sidebar={sidebar}>
     <section className="bg-white py-20">
       <div className="wrap">
         <Reveal>
@@ -93,5 +95,6 @@ export default function SpecialOfferGuide({ eventName }) {
         </Reveal>
       </div>
     </section>
+    </GuideSplit>
   );
 }
