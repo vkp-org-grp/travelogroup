@@ -12,6 +12,10 @@ import { Reveal } from '@/components/Motion';
 import { businessClass, getBusinessClass } from '@/data/businessClass';
 import { getAirline } from '@/data/airlines';
 import { getSeoMeta } from '@/data/seoMeta';
+import MovedIntro from '@/components/MovedIntro';
+import { getBreadcrumb, BreadcrumbJsonLd } from '@/components/Breadcrumbs';
+import { bannerHeadings } from '@/data/bannerHeadings';
+import PageSchema, { hasPageSchema } from '@/components/PageSchema';
 
 // Premium pages with their own guide copy; the rest use the shared PremiumClassGuide.
 const customGuides = {
@@ -45,6 +49,12 @@ export default function PremiumClassPage({ params }) {
   const airline = b.airlineSlug ? getAirline(b.airlineSlug) : null;
   const CustomGuide = customGuides[b.slug];
 
+  const pageTitle = `${b.name} — ${b.cabin}`;
+  const heading = bannerHeadings[b.slug];
+  const breadcrumb = heading && getBreadcrumb('Premium Class', '/premium-class/', heading);
+
+  const path = `/premium-class/${b.slug}/`;
+
   const leadBlock = (
     <>
             <p className="eyebrow">What&apos;s included</p>
@@ -68,16 +78,20 @@ export default function PremiumClassPage({ params }) {
                 .
               </p>
             )}
+            {heading && <MovedIntro heading={pageTitle} body={b.highlight} />}
     </>
   );
-  const formBlock = <SearchWidget compact title={`Get ${/^[aeiou]/i.test(b.cabin) ? 'an' : 'a'} ${b.cabin} group quote`} />;
+  const formBlock = <SearchWidget compact title={`Get ${/^(?!uni)[aeiou]/i.test(b.cabin) ? 'an' : 'a'} ${b.cabin} group quote`} />;
 
   return (
     <>
+      <PageSchema path={path} />
+      {breadcrumb && !hasPageSchema(path) && <BreadcrumbJsonLd trail={breadcrumb} path={path} />}
       <PageHero
         eyebrow="Premium flights"
-        title={`${b.name} — ${b.cabin}`}
-        body={b.highlight}
+        title={heading ?? pageTitle}
+        breadcrumb={breadcrumb}
+        body={heading ? '' : b.highlight}
         img={b.img}
       />
 

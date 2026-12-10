@@ -1,0 +1,9 @@
+// The page's earlier banner heading and paragraph, shown in the content column.
+export default function MovedIntro({ heading, body }) {
+  return (
+    <div className="mt-10">
+      <h2 className="h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy">{heading}</h2>
+      <p className="mt-6 max-w-[64ch] text-[16px] leading-relaxed text-navy/70">{body}</p>
+    </div>
+  );
+}

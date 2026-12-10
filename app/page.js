@@ -6,40 +6,31 @@ import DestinationsGrid from '@/components/DestinationsGrid';
 import BlogPreview from '@/components/BlogPreview';
 import Testimonials from '@/components/Testimonials';
 import Faq from '@/components/Faq';
-import { site } from '@/data/site';
 import { homeFaqs } from '@/data/content';
+import PageSchema from '@/components/PageSchema';
+import pageSchema from '@/data/pageSchema.json';
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'TravelAgency',
-      name: site.name,
-      url: site.url,
-      telephone: site.phone,
-      email: site.email,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: site.address[0],
-        addressLocality: site.address[1],
-      },
-      openingHours: 'Mo-Su 00:00-23:59',
-    },
-    {
-      '@type': 'FAQPage',
-      mainEntity: homeFaqs.map((f) => ({
-        '@type': 'Question',
-        name: f.q,
-        acceptedAnswer: { '@type': 'Answer', text: f.a },
-      })),
-    },
-  ],
+// The FAQ entry is built from the questions shown on the page, so the two cannot drift apart.
+const schema = {
+  ...pageSchema['/'],
+  '@graph': pageSchema['/']['@graph'].map((node) =>
+    node['@type'] === 'FAQPage'
+      ? {
+          ...node,
+          mainEntity: homeFaqs.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        }
+      : node,
+  ),
 };
 
 export default function Home() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageSchema data={schema} />
       <Hero />
       <AirlineGrid />
       <WhyUs />

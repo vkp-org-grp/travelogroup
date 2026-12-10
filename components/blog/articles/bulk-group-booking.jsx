@@ -1,4 +1,4 @@
-export default function ArticleFindAffordableFlightsForYourEntireGroupWithBulkGroupBooking() {
+export default function ArticleBulkGroupBooking() {
   return (
     <>
       <p>Travelling with a large group is equal parts fun and challenging. With airfares changing every second, booking multiple flights and finding affordable fares becomes expensive and confusing. This calls for a bulk air ticket booking system.</p>

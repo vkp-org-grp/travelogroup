@@ -86,13 +86,14 @@ const terms = (
   </>
 );
 
-export default function AlaskaGroupGuide({ lead, sidebar }) {
+export default function AlaskaGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <AirlineGuideLayout
       lead={lead}
       sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
+      guideIntro={guideIntro}
       why={{
         heading: 'Alaska Airlines Group Travel Sorted',
         intro:

@@ -71,13 +71,14 @@ const terms = (
   </ul>
 );
 
-export default function SouthwestGroupGuide({ lead, sidebar }) {
+export default function SouthwestGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <AirlineGuideLayout
       lead={lead}
       sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
+      guideIntro={guideIntro}
       why={{
         heading: 'Your Southwest Airlines Group Travel Sorted!',
         intro:

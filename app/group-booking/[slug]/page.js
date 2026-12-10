@@ -23,6 +23,9 @@ import { Reveal } from '@/components/Motion';
 import { airlines, getAirline } from '@/data/airlines';
 import { site } from '@/data/site';
 import { getSeoMeta } from '@/data/seoMeta';
+import { getBreadcrumb } from '@/components/Breadcrumbs';
+import { bannerHeadings } from '@/data/bannerHeadings';
+import PageSchema from '@/components/PageSchema';
 
 // Airlines with their own guide copy; the others use the shared GroupTravelGuide.
 const customGuides = {
@@ -116,28 +119,28 @@ export default function AirlinePage({ params }) {
         )}
     </>
   );
-  const formBlock = <SearchWidget compact title={`Get ${/^[aeiou]/i.test(a.short) ? 'an' : 'a'} ${a.short} group quote`} />
+  const formBlock = <SearchWidget compact title={`Get ${/^(?!uni)[aeiou]/i.test(a.short) ? 'an' : 'a'} ${a.short} group quote`} />
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    serviceType: `${a.name} Group Flight Booking`,
-    provider: { '@type': 'TravelAgency', name: site.name, telephone: site.phone },
-    areaServed: 'US',
-  };
+  const pageTitle = hero?.title ?? `${a.name} group flights`;
+  const pageBody = hero?.body ?? a.bestFor;
+  const heading = bannerHeadings[a.slug];
+  const breadcrumb = heading && getBreadcrumb('Group Bookings', '/group-booking/', heading);
+  // With a banner heading, the guide shows the page's own title and text under "Group travel guide".
+  const guideIntro = heading ? { heading: pageTitle, body: pageBody } : undefined;
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageSchema path={`/group-booking/${a.slug}/`} />
       <PageHero
         eyebrow="Group booking"
-        title={hero?.title ?? `${a.name} group flights`}
-        body={hero?.body ?? a.bestFor}
+        title={heading ?? pageTitle}
+        breadcrumb={breadcrumb}
+        body={heading ? '' : pageBody}
         img={a.img}
       />
 
       {CustomGuide ? (
-        <CustomGuide lead={leadBlock} sidebar={formBlock} />
+        <CustomGuide lead={leadBlock} sidebar={formBlock} guideIntro={guideIntro} />
       ) : (
         <GroupTravelGuide airlineName={a.name} lead={leadBlock} sidebar={formBlock} />
       )}

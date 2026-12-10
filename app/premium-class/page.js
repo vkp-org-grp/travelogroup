@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import { Reveal } from '@/components/Motion';
 import { businessClass } from '@/data/businessClass';
+import PageSchema from '@/components/PageSchema';
 
 export const metadata = {
   title: { absolute: 'Premium & Business Class Booking | Travelogroup' },
@@ -13,6 +14,7 @@ export const metadata = {
 export default function PremiumClassIndex() {
   return (
     <>
+      <PageSchema path="/premium-class/" />
       <PageHero
         eyebrow="Premium flights"
         title="Premium class, booked as a group"

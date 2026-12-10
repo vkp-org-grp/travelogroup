@@ -45,20 +45,8 @@ const faqs = [
 ];
 
 export default function DeltaBusinessClassGuide({ lead, sidebar }) {
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(([q, a]) => ({
-      '@type': 'Question',
-      name: q,
-      acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-
       <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-white py-20">
         <div className={`wrap ${BODY}`}>
@@ -225,6 +213,22 @@ export default function DeltaBusinessClassGuide({ lead, sidebar }) {
       </section>
 
       </GuideSplit>
+      <section className="bg-paper py-20">
+        <div className={`wrap ${BODY}`}>
+          <Reveal>
+            <h2 className={H2}>Frequently Asked Questions About Business Class</h2>
+            <div className="mt-8 space-y-6">
+              {faqs.map(([q, a]) => (
+                <div key={q}>
+                  <h3>{q}</h3>
+                  <p>{a}</p>
+                </div>
+              ))}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
@@ -246,22 +250,6 @@ export default function DeltaBusinessClassGuide({ lead, sidebar }) {
                 <Phone size={17} strokeWidth={2.5} />
                 Call {site.phone}
               </a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="bg-paper py-20">
-        <div className={`wrap ${BODY}`}>
-          <Reveal>
-            <h2 className={H2}>Frequently Asked Questions About Business Class</h2>
-            <div className="mt-8 space-y-6">
-              {faqs.map(([q, a]) => (
-                <div key={q}>
-                  <h3>{q}</h3>
-                  <p>{a}</p>
-                </div>
-              ))}
             </div>
           </Reveal>
         </div>

@@ -1,4 +1,4 @@
-export default function ArticleWhatMakesUnitedPolarisBusinessClassSeatsStandOut() {
+export default function ArticleUnitedBusinessClassWorthIt() {
   return (
     <>
       <p>Air travel is not just about faster travel; it&rsquo;s a whole experience of comfort, convenience and luxury, especially when you are travelling business class.</p>

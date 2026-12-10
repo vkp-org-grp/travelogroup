@@ -109,13 +109,14 @@ const terms = (
   </>
 );
 
-export default function AmericanGroupGuide({ lead, sidebar }) {
+export default function AmericanGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <AirlineGuideLayout
       lead={lead}
       sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
+      guideIntro={guideIntro}
       why={{
         heading: 'Simplify Your American Airlines Group Flight Booking',
         intro:

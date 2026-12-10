@@ -89,28 +89,6 @@ export const deals = [
     ],
   },
   {
-    slug: 'sports-group-deals',
-    name: 'Sports Group Deals',
-    tag: 'Team travel',
-    summary: 'Group fares for teams, coaches, and traveling fans heading to tournaments and competitions.',
-    body: 'Sports teams travel with more than just players — coaches, staff, and often a group of accompanying family members all need seats on the same flight, along with equipment and gear. Group fares keep the whole traveling party together on one itinerary, with a single booking for tournaments, competitions, and training camps instead of scattered individual tickets.',
-    tips: [
-      'Confirm baggage allowance for sports equipment when you call — this varies by airline and route',
-      'Tournament season books up fast — request your group block as soon as the schedule is confirmed',
-    ],
-  },
-  {
-    slug: 'large-exhibitions-deals',
-    name: 'Large Exhibitions Deals',
-    tag: 'Events',
-    summary: 'Group fares for exhibitors, staff, and attendees traveling to large trade shows and exhibitions.',
-    body: 'Large exhibitions and trade shows often mean dozens of exhibitors, booth staff, and company representatives flying into the same city for the same dates. Coordinating those seats as a group keeps everyone on aligned flights and gives one point of contact for the whole delegation, instead of managing individual bookings across departments.',
-    tips: [
-      'Confirm move-in and move-out dates before booking — exhibition travel windows are often tighter than the show dates themselves',
-      'Major trade show weeks sell out hotel and flight inventory city-wide — request your group block as early as the exhibition is confirmed',
-    ],
-  },
-  {
     slug: 'memorial-day-flight-deals',
     name: 'Memorial Day Flight Deals',
     tag: 'Long weekend',
@@ -152,17 +130,6 @@ export const deals = [
     tips: [
       'Request options once your dates and passenger numbers are known',
       'Check Saturday departures or Tuesday returns if your schedule permits',
-    ],
-  },
-  {
-    slug: 'upgraded-cabin-deals',
-    name: 'Upgraded Cabin Deals',
-    tag: 'Premium',
-    summary: 'Group rates on cabin upgrades — Premium Economy, Business, and First — across major carriers.',
-    body: 'Not every group wants the standard Economy cabin, especially on longer flights or milestone trips. Airlines set aside a smaller number of upgraded seats per flight than Economy, so a group requesting Premium Economy, Business, or First needs more lead time and closer coordination with the group desk to secure seats together in the higher cabin.',
-    tips: [
-      'Upgraded cabin group blocks are smaller — 8–12 weeks of lead time gives the most route flexibility',
-      'Ask which cabin tier currently has the most group inventory on your route before committing to one',
     ],
   },
   {

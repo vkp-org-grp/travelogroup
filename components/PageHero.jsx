@@ -1,8 +1,10 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 
-export default function PageHero({ eyebrow, title, body, img, meta }) {
+// `breadcrumb` is a list of [label, href] pairs; the last one (current page) has no href.
+export default function PageHero({ eyebrow, title, body, img, meta, breadcrumb }) {
   return (
     <section className="relative overflow-hidden bg-navy pb-16 pt-[132px] text-white">
       {img && (
@@ -16,6 +18,26 @@ export default function PageHero({ eyebrow, title, body, img, meta }) {
       <div className="wrap relative">
         {eyebrow && <p className="eyebrow-dark">{eyebrow}</p>}
         <h1 className="h-display mt-4 max-w-[26ch] text-[clamp(2.2rem,5.4vw,3.8rem)]">{title}</h1>
+        {breadcrumb && (
+          <nav aria-label="Breadcrumb" className="mt-5">
+            <ol className="flex flex-wrap items-center gap-2 text-sm text-white/70">
+              {breadcrumb.map(([label, href], i) => (
+                <li key={label} className="flex items-center gap-2">
+                  {i > 0 && <span aria-hidden="true">/</span>}
+                  {href ? (
+                    <Link href={href} className="hover:text-white hover:underline">
+                      {label}
+                    </Link>
+                  ) : (
+                    <span aria-current="page" className="text-gold">
+                      {label}
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
         {body && <p className="mt-5 max-w-[960px] text-[16px] leading-relaxed text-white/70">{body}</p>}
         {meta && (
           <dl className="mt-8 flex max-w-[960px] flex-wrap gap-x-10 gap-y-4 font-mono text-[11px] uppercase tracking-[0.16em] text-white/50">

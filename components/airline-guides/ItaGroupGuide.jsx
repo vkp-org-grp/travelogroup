@@ -65,27 +65,16 @@ const faqs = [
   ['5. Can ITA Airways group tickets be cancelled?', 'Cancellation requests can be submitted. Refund approval and charges depend on the airline’s rules and group contract.'],
 ];
 
-export default function ItaGroupGuide({ lead, sidebar }) {
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(([q, a]) => ({
-      '@type': 'Question',
-      name: q.replace(/^\d+\.\s*/, ''),
-      acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-  };
-
+export default function ItaGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-
       <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
             <p className="eyebrow">Group travel guide</p>
             <h2 className={`${H2} mt-4`}>ITA Airways Group Booking: Travel to Italy Together</h2>
+            {guideIntro && <p className="mt-6">{guideIntro.body}</p>}
             <p className="mt-6">
               Italy is a place to visit for business trips, school trips, family getaways and cultural experiences. When
               travelling in a group, you might need to arrange passengers, times and onward travel between the business

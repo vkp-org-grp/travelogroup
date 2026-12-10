@@ -8,6 +8,22 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // renamed blog articles: keep the old addresses working
+      {
+        source: '/blog/find-affordable-flights-for-your-entire-group-with-bulk-group-booking',
+        destination: '/blog/bulk-group-booking/',
+        permanent: true,
+      },
+      {
+        source: '/blog/what-makes-united-polaris-business-class-seats-stand-out',
+        destination: '/blog/united-business-class-worth-it/',
+        permanent: true,
+      },
+      {
+        source: '/blog/how-united-group-reservations-save-money-on-business-team-travel',
+        destination: '/blog/group-reservations-business-travel/',
+        permanent: true,
+      },
       // www -> non-www, same path
       {
         source: '/',

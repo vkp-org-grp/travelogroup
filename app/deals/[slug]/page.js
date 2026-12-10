@@ -14,19 +14,21 @@ import LabourDayGuide from '@/components/deal-guides/LabourDayGuide';
 import NewYearGuide from '@/components/deal-guides/NewYearGuide';
 import MartinLutherKingGuide from '@/components/deal-guides/MartinLutherKingGuide';
 import BlackFridayGuide from '@/components/deal-guides/BlackFridayGuide';
-import SportsGroupGuide from '@/components/deal-guides/SportsGroupGuide';
 import TokyoGroupGuide from '@/components/deal-guides/TokyoGroupGuide';
 import CorporateFlightGuide from '@/components/deal-guides/CorporateFlightGuide';
 import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';
 import { deals, getDeal } from '@/data/deals';
 import { getSeoMeta } from '@/data/seoMeta';
+import MovedIntro from '@/components/MovedIntro';
+import { getBreadcrumb, BreadcrumbJsonLd } from '@/components/Breadcrumbs';
+import { bannerHeadings } from '@/data/bannerHeadings';
+import PageSchema, { hasPageSchema } from '@/components/PageSchema';
 
 // Deals with their own page copy. A guide can export `hero`, `whoWeHelp` and `cta` to replace the default text.
 const customGuides = {
   'christmas-flights-deals': ChristmasFlightsGuide,
   'tokyo-group-deals': TokyoGroupGuide,
-  'sports-group-deals': SportsGroupGuide,
   'black-friday-flight-deals': BlackFridayGuide,
   'martin-luther-king-weekend-travel-deals': MartinLutherKingGuide,
   'president-day-weekend-deals': PresidentsDayGuide,
@@ -64,6 +66,13 @@ export default function DealPage({ params }) {
   const hero = CustomGuide?.hero;
   const intro = CustomGuide?.whoWeHelp;
   const cta = CustomGuide?.cta;
+
+  const pageTitle = hero?.title ?? d.name;
+  const pageBody = hero?.body ?? d.summary;
+  const heading = bannerHeadings[d.slug];
+  const breadcrumb = heading && getBreadcrumb('Special Offer', '/deals/', heading);
+
+  const path = `/deals/${d.slug}/`;
 
   const leadBlock = (
     <>
@@ -111,15 +120,23 @@ export default function DealPage({ params }) {
                 </ul>
               </>
             )}
+            {heading && !CustomGuide?.hasTitleHeading && <MovedIntro heading={pageTitle} body={pageBody} />}
     </>
   );
   const formBlock = <SearchWidget compact title={`Get ${/^[aeiou]/i.test(d.name) ? 'an' : 'a'} ${d.name} group quote`} />;
 
   return (
     <>
-      <PageHero eyebrow={hero?.label ?? d.tag} title={hero?.title ?? d.name} body={hero?.body ?? d.summary} />
+      <PageSchema path={path} />
+      {breadcrumb && !hasPageSchema(path) && <BreadcrumbJsonLd trail={breadcrumb} path={path} />}
+      <PageHero
+        eyebrow={hero?.label ?? d.tag}
+        title={heading ?? pageTitle}
+        breadcrumb={breadcrumb}
+        body={heading ? '' : pageBody}
+      />
 
-      {CustomGuide ? <CustomGuide lead={leadBlock} sidebar={formBlock} /> : <SpecialOfferGuide eventName={d.name} lead={leadBlock} sidebar={formBlock} />}
+      {CustomGuide ? <CustomGuide lead={leadBlock} sidebar={formBlock} guideIntro={CustomGuide.hasTitleHeading && heading ? { body: pageBody } : undefined} /> : <SpecialOfferGuide eventName={d.name} lead={leadBlock} sidebar={formBlock} />}
 
     </>
   );

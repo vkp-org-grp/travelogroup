@@ -50,20 +50,11 @@ export default function AirlineGuideLayout({
   beforeProcess,
   afterProcess,
   guideLabel = false,
+  guideIntro,
   lead,
   sidebar,
 }) {
   const b = (text) => emphasize(text, boldPattern);
-
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(([q, a]) => ({
-      '@type': 'Question',
-      name: q.replace(/^\d+\.\s*/, ''),
-      acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-  };
 
   const processBlock = (
     <Reveal>
@@ -165,8 +156,6 @@ export default function AirlineGuideLayout({
     // Two-column layout: all guide blocks on the left, a sticky form on the right.
     return (
       <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-
         <section className="bg-white py-20">
           <div className="wrap grid gap-14 lg:grid-cols-[1.265fr_0.765fr] lg:gap-20">
             <div className={`${BODY} min-w-0`}>
@@ -178,7 +167,13 @@ export default function AirlineGuideLayout({
 
               <Reveal className={lead ? 'mt-10' : undefined}>
                 {guideLabel && <p className="eyebrow">Group travel guide</p>}
-                <h2 className={guideLabel ? `${H2} mt-4` : H2}>{why.heading}</h2>
+                {guideIntro && (
+                  <div className="mb-10">
+                    <h2 className={`${H2} mt-4`}>{guideIntro.heading}</h2>
+                    <p className="mt-6">{b(guideIntro.body)}</p>
+                  </div>
+                )}
+                <h2 className={guideLabel && !guideIntro ? `${H2} mt-4` : H2}>{why.heading}</h2>
                 {why.intro && <p className="mt-6">{b(why.intro)}</p>}
                 {why.paragraphs?.map((text) => (
                   <p key={text} className="mt-4">
@@ -246,8 +241,6 @@ export default function AirlineGuideLayout({
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-
       <section className="bg-white py-20">
         <div className={`wrap ${BODY}`}>
           {title && (

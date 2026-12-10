@@ -3,6 +3,7 @@ import PageHero from '@/components/PageHero';
 import Testimonials from '@/components/Testimonials';
 import { Reveal, CountUp } from '@/components/Motion';
 import { stats } from '@/data/content';
+import PageSchema from '@/components/PageSchema';
 
 export const metadata = {
   title: { absolute: 'About Us - Travelogroup | Call 1-888-608-7453' },
@@ -12,6 +13,7 @@ export const metadata = {
 export default function About() {
   return (
     <>
+      <PageSchema path="/about/" />
       <PageHero
         eyebrow="About us"
         title="Group flights, handled by specialists"

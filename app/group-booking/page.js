@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import { Reveal } from '@/components/Motion';
 import { airlines } from '@/data/airlines';
+import PageSchema from '@/components/PageSchema';
 
 export const metadata = {
   title: { absolute: 'Group Flight Booking — All Airline Partners | Travelogroup' },
@@ -13,6 +14,7 @@ export const metadata = {
 export default function GroupBookingIndex() {
   return (
     <>
+      <PageSchema path="/group-booking/" />
       <PageHero
         eyebrow="Travel in groups"
         title="Group flight booking, airline by airline"

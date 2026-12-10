@@ -3,6 +3,7 @@ import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import { Reveal } from '@/components/Motion';
 import { getAllPosts } from '@/lib/blog';
+import PageSchema from '@/components/PageSchema';
 
 export const metadata = {
   title: { absolute: 'Blog — Group Travel Guides & Airline Tips | Travelogroup' },
@@ -18,6 +19,7 @@ export default function BlogIndex() {
 
   return (
     <>
+      <PageSchema path="/blog/" />
       <PageHero eyebrow="Our blog" title="Guides for smarter group travel" />
       <section className="bg-paper py-20">
         <div className="wrap">

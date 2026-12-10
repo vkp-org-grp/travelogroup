@@ -92,13 +92,14 @@ const terms = (
   </>
 );
 
-export default function JetBlueGroupGuide({ lead, sidebar }) {
+export default function JetBlueGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <AirlineGuideLayout
       lead={lead}
       sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
+      guideIntro={guideIntro}
       why={{
         heading: 'JetBlue Airlines Group Bookings, Made Easier with Travelogroup',
         intro:

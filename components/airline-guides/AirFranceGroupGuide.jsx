@@ -55,27 +55,16 @@ const faqs = [
   ['4. Can I cancel an Air France group reservation?', 'Cancellation depends on the confirmed fare conditions. Refunds require airline approval, and applicable cancellation charges may apply.'],
 ];
 
-export default function AirFranceGroupGuide({ lead, sidebar }) {
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(([q, a]) => ({
-      '@type': 'Question',
-      name: q.replace(/^\d+\.\s*/, ''),
-      acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-  };
-
+export default function AirFranceGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-
       <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
             <p className="eyebrow">Group travel guide</p>
             <h2 className={`${H2} mt-4`}>Air France Group Booking – Plan Your Group Journey with Travelogroup</h2>
+            {guideIntro && <p className="mt-6">{guideIntro.body}</p>}
             <p className="mt-6">
               Organising flights for a large group takes more than finding seats on the same route. You need to
               coordinate travel dates, passenger details, budgets and payment deadlines while making sure everyone has a

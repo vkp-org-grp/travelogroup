@@ -64,27 +64,16 @@ const faqs = [
   ['5. Can passenger names be submitted after the group booking?', 'Name submission deadlines depend on the booking conditions. Confirm the deadline when accepting the group fare.'],
 ];
 
-export default function LufthansaGroupGuide({ lead, sidebar }) {
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(([q, a]) => ({
-      '@type': 'Question',
-      name: q.replace(/^\d+\.\s*/, ''),
-      acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-  };
-
+export default function LufthansaGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-
       <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
             <p className="eyebrow">Group travel guide</p>
             <h2 className={`${H2} mt-4`}>Lufthansa Group Booking for 10 or More Passengers</h2>
+            {guideIntro && <p className="mt-6">{guideIntro.body}</p>}
             <p className="mt-6">
               Planning flights for 10 or more passengers on Lufthansa involves more than selecting a departure date and
               destination. Group organisers need to consider available group fares, flight schedules, connecting routes

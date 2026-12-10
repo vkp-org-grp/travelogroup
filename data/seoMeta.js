@@ -108,10 +108,6 @@ const seo = {
     title: 'Corporate Group Travel Flights & Booking Services',
     keywords: 'Corporate Flight Booking Services & Deals, Book corporate flights, Corporate Airline Flights, Corporate Business Travel, Corporate Flight Booking, Corporate Flight Booking for Businesses, Travel Flights For Corporate Events, Corporate Group Flight Booking, group flight booking agents, Group Travel Flights For Corporate Events',
   },
-  'sports-group-deals': {
-    title: 'Sports Team Group Flight Booking - Airfare Tickets',
-    keywords: 'Sports Team Group Flight Booking, Sports Event Travel Deals, Special sports travel flight offers, Sports Group Flight Deals, Group Flights for Sports Clubs, Group flights for Sport events',
-  },
   'memorial-day-flight-deals': {
     title: 'Memorial Day Weekend Flight Deals - Vacation Tours',
     keywords: 'Memorial Day Group Flight Deals, memorial day weekend flight deals, flights for Memorial Day, group flights for Memorial Day, Book group airline tickets for Memorial Day weekend, Group flight booking for 10 or more passengers, Memorial Day Flight Deals, Memorial Day airline deals',
@@ -144,6 +140,12 @@ const seo = {
     title: 'Independence Day Flight Deals - Ticket & Offers',
     keywords: 'Independence Day Flight deals, Independence day group flights, 4th of July group flight deals, Independence Day group travel, Independence Day airfare discounts, Group flight booking for Independence Day, Independence Day airline tickets',
   },
+  'labour-day-flight-deals': {
+    title: 'Cheap Flights Labor Day Weekend - Flights & Group Trips',
+  },
+  'columbus-day-flight-deals': {
+    title: 'Columbus Day Group Flight Deals - Booking & Packages',
+  },
 };
 
 // Returns { title, keywords } for a slug, or {} when the page has no entry.
@@ -153,6 +155,6 @@ export function getSeoMeta(slug) {
   if (!m) return {};
   return {
     title: { absolute: m.title },
-    keywords: m.keywords.split(',').map((k) => k.trim()).filter(Boolean),
+    keywords: m.keywords?.split(',').map((k) => k.trim()).filter(Boolean),
   };
 }

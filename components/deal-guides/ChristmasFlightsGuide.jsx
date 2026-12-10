@@ -54,7 +54,7 @@ const steps = [
   'Complete your booking: finalise your reservation in accordance with the airline’s applicable terms.',
 ];
 
-export default function ChristmasFlightsGuide({ lead, sidebar }) {
+export default function ChristmasFlightsGuide({ lead, sidebar, guideIntro }) {
   return (
     <>
       <GuideSplit lead={lead} sidebar={sidebar}>
@@ -63,6 +63,7 @@ export default function ChristmasFlightsGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Group travel guide</p>
             <h2 className={`${H2} mt-4`}>Christmas Flights 2026: Plan Your Holiday Journey with Travelogroup</h2>
+            {guideIntro && <p className="mt-6">{guideIntro.body}</p>}
             <p className="mt-6">
               Christmas travel is all about juggling school holidays, family itineraries and short days off. Some people
               have to be home before Christmas Eve, others are looking forward to a Christmas holiday away with friends
@@ -212,3 +213,5 @@ export default function ChristmasFlightsGuide({ lead, sidebar }) {
 ChristmasFlightsGuide.hero = hero;
 ChristmasFlightsGuide.whoWeHelp = whoWeHelp;
 ChristmasFlightsGuide.cta = cta;
+// The guide already has the page title as an H2, so only the banner paragraph is added under it.
+ChristmasFlightsGuide.hasTitleHeading = true;

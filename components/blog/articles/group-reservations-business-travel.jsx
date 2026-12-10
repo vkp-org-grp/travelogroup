@@ -1,4 +1,4 @@
-export default function ArticleHowUnitedGroupReservationsSaveMoneyOnBusinessTeamTravel() {
+export default function ArticleGroupReservationsBusinessTravel() {
   return (
     <>
       <p>Business travel is a crucial part of any company&rsquo;s growth and success, whether the purpose is building client relationships, attending important meetings or exploring new opportunities. However, arranging and managing travel for business can be very challenging and tedious, especially for a big organisation. Exploring multiple flights, finding affordable fares and handling passenger details turns out to be time-consuming and expensive if not planned well.</p>

@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import { Reveal } from '@/components/Motion';
 import { deals } from '@/data/deals';
+import PageSchema from '@/components/PageSchema';
 
 export const metadata = {
   title: { absolute: 'Special Deals Flights | Travelogroup' },
@@ -12,6 +13,7 @@ export const metadata = {
 export default function DealsIndex() {
   return (
     <>
+      <PageSchema path="/deals/" />
       <PageHero
         eyebrow="Special deals"
         title="Save more with seasonal group airfare"

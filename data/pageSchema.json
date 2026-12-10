@@ -1,0 +1,4115 @@
+{
+  "/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TravelAgency",
+        "@id": "https://travelogroup.com/#organization",
+        "name": "Travelogroup",
+        "legalName": "Global Group Solutions LLC",
+        "url": "https://travelogroup.com/",
+        "description": "Travelogroup is a USA-based travel agency specializing in group flight bookings for 10 or more passengers. The agency helps coordinate group air travel for corporate teams, schools and universities, wedding groups, sports teams, families, and other group travel needs.",
+        "telephone": "+1-888-608-7453",
+        "email": "support@travelogroup.com",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://travelogroup.com/#logo",
+          "url": "https://travelogroup.com/travelogroup-logo.png",
+          "contentUrl": "https://travelogroup.com/travelogroup-logo.png"
+        },
+        "image": {
+          "@id": "https://travelogroup.com/#primaryimage"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "11961 Cobble Brook Dr",
+          "addressLocality": "Rancho Cordova",
+          "addressRegion": "CA",
+          "postalCode": "95742",
+          "addressCountry": "US"
+        },
+        "identifier": [
+          {
+            "@type": "PropertyValue",
+            "propertyID": "California Seller of Travel Registration Number",
+            "value": "2173867-50"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "Travel Consumer Restitution Corporation Participant Number",
+            "value": "710561"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Customer Support",
+          "telephone": "+1-888-608-7453",
+          "email": "support@travelogroup.com",
+          "availableLanguage": "English",
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        },
+        "sameAs": [
+          "https://www.facebook.com/people/Travelogroup/61594739818465/",
+          "https://www.instagram.com/_travelogroup/",
+          "https://x.com/_travelOgroup",
+          "https://www.linkedin.com/company/travelo-group-64100043a/",
+          "https://www.reddit.com/user/Travelogroup/",
+          "https://www.trustpilot.com/review/travelogroup.com"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://travelogroup.com/#website",
+        "url": "https://travelogroup.com/",
+        "name": "Travelogroup",
+        "publisher": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://travelogroup.com/#primaryimage",
+        "url": "https://travelogroup.com/images/1569154941061-e231b4725ef1.jpg",
+        "contentUrl": "https://travelogroup.com/images/1569154941061-e231b4725ef1.jpg",
+        "caption": "Travelogroup group flight booking"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/#webpage",
+        "url": "https://travelogroup.com/",
+        "name": "Bulk Air Ticket Booking | Airlines Group Travel Experts",
+        "headline": "Let's Simplify Your Group Travel",
+        "description": "Book group airline tickets with Travelogroup for 10 or more passengers. Get assistance coordinating group flights for business trips, student tours, weddings, sports teams, and family travel.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://travelogroup.com/#primaryimage"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/#group-flight-booking-service",
+        "name": "Group Flight Booking Services",
+        "serviceType": "Group flight booking for 10 or more passengers",
+        "description": "Travelogroup helps arrange and coordinate group flight bookings for 10 or more passengers, including corporate teams, school and university trips, wedding groups, sports teams, families, and other group travel needs. Travelogroup also assists with group flight arrangements to additional countries and destinations beyond those listed here, subject to airline route availability and applicable booking requirements.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/",
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Country",
+            "name": "Germany"
+          },
+          {
+            "@type": "Country",
+            "name": "Italy"
+          },
+          {
+            "@type": "Country",
+            "name": "France"
+          },
+          {
+            "@type": "Country",
+            "name": "Spain"
+          },
+          {
+            "@type": "Country",
+            "name": "Ireland"
+          },
+          {
+            "@type": "Country",
+            "name": "Netherlands"
+          },
+          {
+            "@type": "Country",
+            "name": "Brazil"
+          },
+          {
+            "@type": "Country",
+            "name": "Argentina"
+          },
+          {
+            "@type": "Country",
+            "name": "Mexico"
+          },
+          {
+            "@type": "Country",
+            "name": "Chile"
+          },
+          {
+            "@type": "Country",
+            "name": "Uruguay"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/#homepage-faq",
+        "url": "https://travelogroup.com/",
+        "name": "Group Flight Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many passengers count as a group?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most airlines set the group threshold at 10 or more passengers traveling on the same itinerary. Below that, standard individual fares usually work out cheaper."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need all passenger names to get a quote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A quote only needs the route, dates, and headcount. Names are typically needed closer to departure once the fare is confirmed and a deposit holds the seat block."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the group be seated together?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seating together across the full group is the standard request on every group booking we handle, including on connecting flights where possible."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if the airline changes the schedule?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our group desk is notified directly by the airline and handles rebooking for the whole party, so individual passengers are not left to sort it out on their own."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a deposit required to hold group seats?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most group fares are held with a deposit while the final passenger count and names are confirmed. The exact amount depends on the airline and route."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/about/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://travelogroup.com/about/#webpage",
+        "url": "https://travelogroup.com/about/",
+        "name": "About Us - Travelogroup | Call 1-888-608-7453",
+        "headline": "Group flights, handled by specialists",
+        "description": "Learn about Travelogroup, a reputed travel agency. Explore our flight booking services and group travel solutions to make your group travel easier.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/about/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/about/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About Us",
+            "item": "https://travelogroup.com/about/"
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://travelogroup.com/group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/",
+        "name": "Group Flight Booking — All Airline Partners | Travelogroup",
+        "headline": "Group flight booking, airline by airline",
+        "description": "Need flights for your group travel? Explore group flight booking options for family trips, corporate travel, weddings and events with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/#group-flight-booking-service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/#group-flight-booking-service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://travelogroup.com/premium-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/",
+        "name": "Premium & Business Class Booking | Travelogroup",
+        "headline": "Premium class, booked as a group",
+        "description": "Planning your next group travel in Business Class? Explore premium cabin options, priority services and get group booking assistance with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/#service",
+        "name": "Premium & Business Class Group Booking",
+        "serviceType": "Business and first class group flight booking",
+        "description": "Planning your next group travel in Business Class? Explore premium cabin options, priority services and get group booking assistance with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      }
+    ]
+  },
+  "/deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://travelogroup.com/deals/#webpage",
+        "url": "https://travelogroup.com/deals/",
+        "name": "Special Deals Flights | Travelogroup",
+        "headline": "Save more with seasonal group airfare",
+        "description": "Discover group flight deals and special offers on domestic and international travel. Explore available fares and plan your next journey with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/#group-flight-booking-service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          }
+        ]
+      }
+    ]
+  },
+  "/blog/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://travelogroup.com/blog/#webpage",
+        "url": "https://travelogroup.com/blog/",
+        "name": "Blog — Group Travel Guides & Airline Tips | Travelogroup",
+        "headline": "Guides for smarter group travel",
+        "description": "Explore travel tips, flight booking guides, airline updates and destination insights to plan smarter journeys with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/blog/#blog"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/blog/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/blog/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://travelogroup.com/blog/"
+          }
+        ]
+      },
+      {
+        "@type": "Blog",
+        "@id": "https://travelogroup.com/blog/#blog",
+        "url": "https://travelogroup.com/blog/",
+        "name": "Blog — Group Travel Guides & Airline Tips | Travelogroup",
+        "description": "Explore travel tips, flight booking guides, airline updates and destination insights to plan smarter journeys with Travelogroup.",
+        "publisher": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "inLanguage": "en-US"
+      }
+    ]
+  },
+  "/contact/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": "https://travelogroup.com/contact/#webpage",
+        "url": "https://travelogroup.com/contact/",
+        "name": "Contact US Today - 1-888-608-7453 | Travelogroup",
+        "headline": "Get in touch",
+        "description": "Get in touch with Travelogroup at +1-888-608-7453 for flight booking enquiries, group reservations, travel assistance, and customer support.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/contact/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/contact/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact Us",
+            "item": "https://travelogroup.com/contact/"
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/united-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/united-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/united-airlines-group-booking/",
+        "name": "United Airlines Group Booking & Group Travel Deals",
+        "headline": "United Airlines Group Flights",
+        "description": "Planning to book United Airlines group travel? Travelogroup helps you explore flight options, compare fares and coordinate your group’s travel arrangements.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/united-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/united-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/united-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/united-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "United Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/united-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/united-airlines-group-booking/#service",
+        "name": "United Airlines Group Booking",
+        "serviceType": "United Airlines Group Flight Booking",
+        "description": "Planning to book United Airlines group travel? Travelogroup helps you explore flight options, compare fares and coordinate your group’s travel arrangements.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/united-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/united-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/united-airlines-group-booking/",
+        "name": "United Airlines Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I book domestic and international United Airlines group flights through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Travelogroup accepts enquiries for both domestic and international group flight bookings for United Airlines. Submit your details such as destination, travel dates and group requirements with our team to receive a group flight booking proposal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What deposit is required to confirm a United Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount required for a United Airlines group booking depends on the itinerary and applicable booking terms. Before confirming your booking, our agent will provide the exact deposit amount, payment deadlines and schedule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should I book United Airlines group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The advance booking period depends on your travel dates, destination, flight availability and other group booking conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I review different flight options before confirming my group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Once you share your travel requirements, our team will share a proposal where you can review the available options and finalize the one as per your travel plans."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/american-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/american-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/american-airlines-group-booking/",
+        "name": "American Airlines Group Booking & Reservations Support",
+        "headline": "American Airlines Group Flights",
+        "description": "Make your American Airlines group booking hassle-free. Explore multiple flight options, negotiated fares and dedicated booking assistance from Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/american-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/american-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/american-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/american-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "American Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/american-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/american-airlines-group-booking/#service",
+        "name": "American Airlines Group Booking",
+        "serviceType": "American Airlines Group Flight Booking",
+        "description": "Make your American Airlines group booking hassle-free. Explore multiple flight options, negotiated fares and dedicated booking assistance from Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/american-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/american-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/american-airlines-group-booking/",
+        "name": "American Airlines Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are American Airlines group fares cheaper than individual flight tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Group fares may have different pricing and booking conditions compared with individual tickets. Travelogroup lets you explore the most competitive group fare options based on your passenger count, destination and travel dates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I request a name change on an American Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Travelogroup allows passenger name change requests for American Airlines group bookings. Contact our travel agent for American Airlines on +1-888-608-7453 with the details to get assistance with the process."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel my American Airlines group booking made through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can request cancellation of your American Airlines group booking through Travelogroup. Our team will coordinate with the airline to update you regarding the refund, if applicable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the deposit for an American Airlines group booking refundable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The initial deposit received to confirm your American Airlines group travel through Travelogroup is non-refundable and is subject to the applicable booking terms and conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I include connecting flights in my American Airlines group itinerary?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can share your route preferences while submitting your enquiry. Our team will find suitable itinerary options based on flight availability and your group’s travel requirements."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/alaska-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/",
+        "name": "Alaska Airlines Group Travel, Group Booking Flights",
+        "headline": "Alaska Airlines Group Flights",
+        "description": "Organize your Alaska Airlines group travel booking with Travelogroup. Get access to competitive fares and flight options on your group travel.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Alaska Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/#service",
+        "name": "Alaska Airlines Group Booking",
+        "serviceType": "Alaska Airlines Group Flight Booking",
+        "description": "Organize your Alaska Airlines group travel booking with Travelogroup. Get access to competitive fares and flight options on your group travel.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/alaska-airlines-group-booking/",
+        "name": "Alaska Airlines Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What makes Alaska Airlines good for group travel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alaska Airlines is a good option for group travel as it offers competitive fares and flexible booking conditions. Booking through Travelogroup gives you access to suitable group flight options and personalised assistance making your group’s journey easier."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What deposit is required to confirm an Alaska Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount depends on the route, fares and applicable booking terms. Prior to your confirmation, our agent will share the deposit amount, payment deadlines and schedule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make changes to the passenger names after booking Alaska Airlines group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Passenger name changes can be done depending on the airline’s rules and departure dates. Speak to our agent to know the available options for your booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I review different flight options before confirming my group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Once you share your travel requirements, our team will share a proposal for you to review the available options and finalize the one as per your preferences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I book Alaska Airlines group flights through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Simply fill out the form available on our website with your basic travel details. You can also connect with our travel agent for Alaska Airlines on +1-888-608-7453."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/british-airways-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/british-airways-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/british-airways-group-travel/",
+        "name": "British Airways Group Bookings & Flight Reservations",
+        "headline": "British Airways Group Flights",
+        "description": "Book British Airways group tickets for 10 or more passengers. UK-bound corporate and leisure groups, transatlantic routes. Get a free group quote by phone.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/british-airways-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/british-airways-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/british-airways-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/british-airways-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "British Airways Group Travel",
+            "item": "https://travelogroup.com/group-booking/british-airways-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/british-airways-group-travel/#service",
+        "name": "British Airways Group Travel",
+        "serviceType": "British Airways Group Flight Booking",
+        "description": "Book British Airways group tickets for 10 or more passengers. UK-bound corporate and leisure groups, transatlantic routes. Get a free group quote by phone.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/british-airways-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/british-airways-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/british-airways-group-travel/",
+        "name": "British Airways Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I make changes to my British Airways group reservation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can place modifications or special requests with our team. However, the confirmation of any change is subject to the airline’s terms and conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does British Airways offer special fares for group bookings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For group bookings, flight fares are generally different from individual flight fares. With Travelogroup you can get access to special group flight fares for multiple airlines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we get a student discount on British Airways group registration?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Schools, colleges and educational institutions planning group travel can get access to cost-effective British Airways group booking fares through Travelogroup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is British Airways a good option for larger group travel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, its widespread route network, meal options and range of cabin options offer flexibility, making it a suitable option for larger group travel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should I book British Airways group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We advise group travellers to start planning their British Airways group journey at least 3–6 months before departure, especially if you are travelling during peak seasons."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/jetblue-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/jetblue-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/jetblue-group-booking/",
+        "name": "JetBlue Airlines Group Travel - Deals for Groups of 10+",
+        "headline": "Jet Blue Airways Group Flights",
+        "description": "Explore multiple flights options, exclusive fares and end to end professional support for Jet Blue Airways group booking through Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/jetblue-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/jetblue-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/jetblue-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/jetblue-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "JetBlue Group Booking",
+            "item": "https://travelogroup.com/group-booking/jetblue-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/jetblue-group-booking/#service",
+        "name": "JetBlue Group Booking",
+        "serviceType": "JetBlue Airways Group Flight Booking",
+        "description": "Explore multiple flights options, exclusive fares and end to end professional support for Jet Blue Airways group booking through Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/jetblue-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/jetblue-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/jetblue-group-booking/",
+        "name": "JetBlue Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I book domestic and international JetBlue Airline group flights through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can book both domestic and international group flights. Just share your destinations, dates, and travel requirements to explore available flight options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much deposit is required for a JetBlue Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount depends on the itinerary and applicable reservation conditions. Our agent will explain the amount and payment schedule before confirmation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can passenger names be changed after booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we allow flexibility in passenger details; however, it is subject to the airline’s applicable rules, fees, and deadlines. Connect to our agent to understand the available options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How early should I enquire about group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually early planning is advised to give you more time to compare fares, and explore flight options. The ideal timeline depends on your destination and travel dates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compare flight options before confirming?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can explore multiple flight options and fare proposals before selecting the itinerary that suits your group."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/emirates-group-travel-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/emirates-group-travel-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/emirates-group-travel-booking/",
+        "name": "Emirates Airline Group Booking, Travel & Flight Deals",
+        "headline": "Emirates Group Flights",
+        "description": "Choose Travelogroup for your next Emirates group travel booking. Explore connected routes, competitive fares and booking assistance throughout the process.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/emirates-group-travel-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/emirates-group-travel-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/emirates-group-travel-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/emirates-group-travel-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Emirates Group Travel Booking",
+            "item": "https://travelogroup.com/group-booking/emirates-group-travel-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/emirates-group-travel-booking/#service",
+        "name": "Emirates Group Travel Booking",
+        "serviceType": "Emirates Group Flight Booking",
+        "description": "Choose Travelogroup for your next Emirates group travel booking. Explore connected routes, competitive fares and booking assistance throughout the process.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/emirates-group-travel-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/emirates-group-travel-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/emirates-group-travel-booking/",
+        "name": "Emirates Group Travel Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I check the Emirates group flight availability and fares without making the booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you don’t need to confirm the booking to explore flight availability and fares. Just share your basic details with our agent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we get corporate discounts on Emirates group registration?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Corporates and businesses planning group travel can get access to exclusive Emirates Airlines group fares through Travelogroup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Emirates a good option for group travel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Emirates has an extensive global route network which makes it a great option for group travel, especially for international destinations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What deposit is required to confirm an Emirates group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount required for an Emirates Airlines group booking depends on the destination, fares and applicable booking terms. Before confirming your booking, our team will share the exact amount, payment deadlines and schedule with you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should I book Emirates group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We advise travellers to book in advance so that they have grace days for any last-minute changes."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/swiss-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/",
+        "name": "Swiss Air Group Booking - Reservations for 10+ Passengers",
+        "headline": "Swiss International Airlines Group Flights",
+        "description": "Looking for Swiss Airlines group booking? Get professional guidance and competitive fare options for Swiss Airlines group travel booking with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Swiss Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/#service",
+        "name": "Swiss Airlines Group Booking",
+        "serviceType": "Swiss International Air Lines Group Flight Booking",
+        "description": "Looking for Swiss Airlines group booking? Get professional guidance and competitive fare options for Swiss Airlines group travel booking with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/swiss-airlines-group-booking/",
+        "name": "Swiss Airlines Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are Swiss Airlines group fares cheaper than individual flight tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Group fares have different pricing and booking conditions compared with individual tickets. With Travelogroup, you can get access to the most competitive group fares based on your destination and travel dates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel my Swiss Airlines group booking made through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can request cancellation of your Swiss Airlines group booking through Travelogroup. Our team will coordinate with the airline to update you regarding the refund, if applicable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I request a name change on a Swiss Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Travelogroup allows passenger name change requests for group travellers. You just need to contact our travel agent for Swiss Airlines on +1-888-608-7453 with the details to get assistance with the process."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the deposit for a Swiss Airlines group booking refundable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit received to confirm your Swiss Air group booking online through Travelogroup is non-refundable and is subject to the booking terms and conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I make a Swiss Air group booking through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For a Swiss Air group booking online, you can fill out our form or give a call on +1-888-608-7453."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/frontier-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/",
+        "name": "Frontier Airlines Group Travel - Flights & Booking Deals",
+        "headline": "Frontier Airlines Group Flights",
+        "description": "Make your booking for Frontier Airlines group travel easier. Explore multiple flight options, compare fares and get booking assistance from Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Frontier Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/#service",
+        "name": "Frontier Airlines Group Booking",
+        "serviceType": "Frontier Airlines Group Flight Booking",
+        "description": "Make your booking for Frontier Airlines group travel easier. Explore multiple flight options, compare fares and get booking assistance from Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/frontier-airlines-group-booking/",
+        "name": "Frontier Airlines Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Frontier Airlines a good choice for group travel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Frontier Airlines offers affordable group fares and flexible baggage options, making it an ideal option. Through Travelogroup, you can explore available group flight options and receive personalized assistance for booking your flights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can passenger names be changed after booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Travelogroup allows passenger name changes subject to applicable airline conditions. Changes requested more than 60 days before departure may be permitted without a fee, while requests within 60 days may involve a nominal charge, subject to approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much deposit is required for a Frontier Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount and deadlines rely on the booking requirements and applicable conditions. Our agent will share the payment details and deadlines before confirmation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel part of my Frontier Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancellation requests can be submitted through your Travelogroup consultant. Refunds may be available for cancellations within the permitted 10% group limit, subject to airline conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I book Frontier Airlines group flights through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Just fill out the form available on our website with your basic travel details or connect with our travel agent to book Frontier Airlines on +1-888-608-7453."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/delta-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/delta-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/delta-airlines-group-booking/",
+        "name": "Delta Airlines Group Travel Discounts & Group Booking",
+        "headline": "Delta Airlines Group Flights",
+        "description": "Make your next Delta Airlines group bookings with Travelogroup. Access competitive flight fares, seat flexibility and booking assistance throughout the process.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/delta-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/delta-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/delta-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/delta-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Delta Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/delta-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/delta-airlines-group-booking/#service",
+        "name": "Delta Airlines Group Booking",
+        "serviceType": "Delta Airlines Group Flight Booking",
+        "description": "Make your next Delta Airlines group bookings with Travelogroup. Access competitive flight fares, seat flexibility and booking assistance throughout the process.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/delta-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/delta-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/delta-airlines-group-booking/",
+        "name": "Delta Airlines Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I book domestic and international Delta group flights through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Travelogroup accepts enquiries for both domestic and international group flight bookings. Just share your destination, travel dates and group requirements with our team to receive available flight options and a booking proposal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What deposit is required to confirm a Delta group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount required for Delta Airlines group bookings depends on the itinerary and applicable booking terms. Before confirming your reservation, our agent will share the exact deposit amount, payment deadlines and schedule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should I book Delta group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The advance booking period may differ depending on your travel dates, destination, flight availability and other group booking conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I review different flight options before confirming my group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Once your travel requirements have been discussed, our team will share a proposal where you can review the available options and finalize the one that best suits your travel plans."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/southwest-airlines-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/",
+        "name": "Southwest Airlines Group Booking & Group Travel Flights",
+        "headline": "Southwest Airlines Group Flights",
+        "description": "Discover exclusive fares, multiple flight options, and end to end professional guidance for Southwest Airlines group booking through Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Southwest Airlines Group Travel",
+            "item": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/#service",
+        "name": "Southwest Airlines Group Travel",
+        "serviceType": "Southwest Airlines Group Flight Booking",
+        "description": "Discover exclusive fares, multiple flight options, and end to end professional guidance for Southwest Airlines group booking through Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/southwest-airlines-group-travel/",
+        "name": "Southwest Airlines Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I book domestic and international Southwest Airlines group flights through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can book both domestic and international group flights. Just fill our form with your destinations, dates, and travel requirements or reach our travel agent for Southwest Airlines on +1-888-608-7453 to explore available flight options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much deposit is required for a Southwest Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount varies depending on the routes, fares and other applicable conditions. Our agent will disclose all amount and payment details before confirmation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can passenger names be changed after booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, passenger names can be changed; however, it is subject to the airline’s applicable rules, fees, and deadlines. Speak to our agent to understand the available options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How early should I enquire about group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Planning in advance is advised to give you buffer time to compare fares and explore flight options. The ideal timeline may vary depending on your destination and travel dates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compare flight options before confirming?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can go through the multiple flight options and fares after sharing your basic travel requirements with our team."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/lufthansa-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/lufthansa-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/lufthansa-group-booking/",
+        "name": "Lufthansa Group Booking - Group Flights for 10+ People",
+        "headline": "Lufthansa Group Booking for 10 or More Passengers",
+        "description": "Request Lufthansa group flights for 10+ travelers. Explore European connections, group fare options, cabin availability, and booking assistance.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/lufthansa-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/lufthansa-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/lufthansa-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/lufthansa-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Lufthansa Group Booking",
+            "item": "https://travelogroup.com/group-booking/lufthansa-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/lufthansa-group-booking/#service",
+        "name": "Lufthansa Group Booking",
+        "serviceType": "Lufthansa Group Flight Booking",
+        "description": "Request Lufthansa group flights for 10+ travelers. Explore European connections, group fare options, cabin availability, and booking assistance.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/lufthansa-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/lufthansa-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/lufthansa-group-booking/",
+        "name": "Lufthansa Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many passengers qualify for Lufthansa group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Group travel generally starts at 10 passengers travelling together on the same itinerary, subject to applicable conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Lufthansa group flights connect through Frankfurt or Munich?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Connecting flights through Frankfurt or Munich may be available depending on your destination, dates, and flight schedule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are group fares cheaper than booking individual tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always. Group fares are calculated separately and may be higher than individual fares available online."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we request Economy, Premium Economy or Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cabin options depend on the route and available seats. The preferred cabin can be included in your group fare enquiry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can passenger names be submitted after the group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Name submission deadlines depend on the booking conditions. Confirm the deadline when accepting the group fare."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/el-al-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/",
+        "name": "EL AL Airlines Group Booking - 10 or More People",
+        "headline": "El Al Airlines Group Flights",
+        "description": "Plan your EL AL Airlines group booking with Travelogroup. Explore available flight options, compare fares and get personalized booking assistance for your group’s journey.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "EL AL Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/#service",
+        "name": "EL AL Airlines Group Booking",
+        "serviceType": "EL AL Israel Airlines Group Flight Booking",
+        "description": "Plan your EL AL Airlines group booking with Travelogroup. Explore available flight options, compare fares and get personalized booking assistance for your group’s journey.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/el-al-airlines-group-booking/",
+        "name": "EL AL Airlines Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I review multiple flight options before confirming EL AL Airlines group travel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can explore multiple flight options as per your route, destination and fare preferences by submitting your basic travel details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I book an EL AL Airlines group flight booking through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To book an EL AL Airlines group flight, visit our website and fill the form with your travel requirements, or you can also call our travel agent to book EL AL Airlines on +1-888-608-7453."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make changes to the passenger names after booking EL AL Airlines group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Passenger name changes can be done depending on the airline’s rules and departure dates. Speak to our agent to know the available options for your booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the deposit amount needed to pay to confirm an EL AL group flight booking through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount for any group flight booking depends on the destination, route and fare. Our agent will inform you of all the necessary details before confirmation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I request special assistance for passengers travelling in an EL AL group?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Special assistance requests can be communicated during the booking process. Their availability and confirmation are subject to EL AL’s policies and operational arrangements."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/copa-airlines-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/copa-airlines-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/copa-airlines-group-travel/",
+        "name": "Copa Airlines Group Booking, Flights & Travel Deals",
+        "headline": "Copa Airlines Group Flights",
+        "description": "Ready to book your Copa Airlines travel with Travelogroup? Enjoy competitive fares, multiple flight options and professional booking guidance throughout.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/copa-airlines-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/copa-airlines-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/copa-airlines-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/copa-airlines-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Copa Airlines Group Travel",
+            "item": "https://travelogroup.com/group-booking/copa-airlines-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/copa-airlines-group-travel/#service",
+        "name": "Copa Airlines Group Travel",
+        "serviceType": "Copa Airlines Group Flight Booking",
+        "description": "Ready to book your Copa Airlines travel with Travelogroup? Enjoy competitive fares, multiple flight options and professional booking guidance throughout.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/copa-airlines-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/copa-airlines-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/copa-airlines-group-travel/",
+        "name": "Copa Airlines Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can I make a Copa Airlines group booking through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To book Copa Airlines group flights online, you can fill out the enquiry form or give a call to our travel agent for Copa Airlines on +1-888-608-7453. One of our agents will connect with you to discuss further details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel my Copa Airlines group booking and seek a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travellers may place cancellation requests for their Copa Airlines group flights. However, cancellation and refunds rely on the terms and conditions offered to the group while booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I check and track my Copa Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travelogroup keeps your group travel organized through a single PNR, which allows you to track your booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Copa a budget airline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, Copa is not a low-cost airline. It’s a full-fledged airline based in Panama which offers different travel classes, including Economy and Business Class."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How big is Copa Airlines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Copa Airlines is a mid-sized airline with a fleet of around 119 aircraft, having Tocumen International Airport in Panama City as its main hub."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/ita-airways-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/ita-airways-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/ita-airways-group-booking/",
+        "name": "ITA Airways Group Booking | Group Flights & Tickets",
+        "headline": "ITA Airways Group Booking: Travel to Italy Together",
+        "description": "Plan ITA Airways group travel for 10 or more passengers. Explore Italian destinations, Rome connections, onboard dining, group fares and booking assistance.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/ita-airways-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/ita-airways-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/ita-airways-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/ita-airways-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "ITA Airways Group Booking",
+            "item": "https://travelogroup.com/group-booking/ita-airways-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/ita-airways-group-booking/#service",
+        "name": "ITA Airways Group Booking",
+        "serviceType": "ITA Airways Group Flight Booking",
+        "description": "Plan ITA Airways group travel for 10 or more passengers. Explore Italian destinations, Rome connections, onboard dining, group fares and booking assistance.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/ita-airways-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/ita-airways-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/ita-airways-group-booking/",
+        "name": "ITA Airways Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many passengers are required for an ITA Airways group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Generally, at least 10 passengers must travel together on an eligible ITA Airways-operated flight segment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ITA Airways group travel include connecting flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Connecting itineraries depend on group eligibility, route requirements and the operating airline’s conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are group fares cheaper than individual tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always. Prices depend on dates, route, availability and the group booking conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When do passenger names need to be submitted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The passenger name deadline is specified in the group offer and may vary by itinerary and contract."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ITA Airways group tickets be cancelled?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancellation requests can be submitted. Refund approval and charges depend on the airline’s rules and group contract."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/air-france-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/air-france-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/air-france-group-booking/",
+        "name": "Air France Group Booking & Travel - Fares for 10+ Passengers",
+        "headline": "Air France Group Booking – Plan Your Group Journey with Travelogroup",
+        "description": "Arrange an Air France group booking with Travelogroup. Explore group flight options, fare conditions, booking requirements and international travel arrangements.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/air-france-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/air-france-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/air-france-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/air-france-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Air France Group Booking",
+            "item": "https://travelogroup.com/group-booking/air-france-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/air-france-group-booking/#service",
+        "name": "Air France Group Booking",
+        "serviceType": "Air France Group Flight Booking",
+        "description": "Arrange an Air France group booking with Travelogroup. Explore group flight options, fare conditions, booking requirements and international travel arrangements.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/air-france-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/air-france-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/air-france-group-booking/",
+        "name": "Air France Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many passengers are required for Air France group travel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Air France generally accepts group requests for ten or more passengers travelling together. Requirements may vary depending on the departure market and itinerary."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I request a quotation without providing passenger names?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can generally begin with your route, travel dates and passenger count. Final names must be submitted within the deadline mentioned in the offer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are Air France group fares cheaper than individual tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Group fares depend on availability, travel dates and booking conditions. Compare the complete quotation with individual fares before deciding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel an Air France group reservation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancellation depends on the confirmed fare conditions. Refunds require airline approval, and applicable cancellation charges may apply."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/japan-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/japan-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/japan-airlines-group-booking/",
+        "name": "Japan Airlines Group Booking & Flights Deals",
+        "headline": "Japan Airlines Group Flights",
+        "description": "Book Japan Airlines group travel with Travelogroup. Explore multiple flight options and get personalized assistance for your group booking.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/japan-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/japan-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/japan-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/japan-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Japan Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/japan-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/japan-airlines-group-booking/#service",
+        "name": "Japan Airlines Group Booking",
+        "serviceType": "Japan Airlines Group Flight Booking",
+        "description": "Book Japan Airlines group travel with Travelogroup. Explore multiple flight options and get personalized assistance for your group booking.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/japan-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/japan-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/japan-airlines-group-booking/",
+        "name": "Japan Airlines Group Booking Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I book domestic and international Japan Airlines group flights through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, just share your Japan Airlines travel dates, destination and basic details; our team will share a proposal with all the available options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much deposit is required for a Japan Airlines group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount depends on the itinerary and applicable booking conditions. Our team will share the deposit requirement, payment schedule and other details before you confirm your booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can passenger names be changed after booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, name changes can be done but they are subject to the applicable airline conditions. Contact your Travelogroup consultant to confirm the available options and request a modification."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How early should I enquire about Japan Airlines group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is advisable to enquire well in advance, particularly during busy seasons, so that you get more time to review available flight options and coordinate everyone’s travel details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compare flight options before confirming my group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can review the available flight options and fares given in your travel proposal before deciding which itinerary works best for your group."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/united-airlines-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/united-airlines-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/united-airlines-business-class/",
+        "name": "United Airlines Business Class International Flights | Travelogroup",
+        "headline": "United Airlines — United Polaris",
+        "description": "Discover United Airlines Business Class flights benefits, fares, baggage allowance, and upgrades. Book through Travelogroup to get professional guidance.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/united-airlines-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/united-airlines-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/united-airlines-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/united-airlines-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "United Airlines Business Class",
+            "item": "https://travelogroup.com/premium-class/united-airlines-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/united-airlines-business-class/#service",
+        "name": "United Airlines Business Class Booking",
+        "serviceType": "United Airlines Business Class Flight Booking",
+        "description": "Discover United Airlines Business Class flights benefits, fares, baggage allowance, and upgrades. Book through Travelogroup to get professional guidance.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/united-airlines-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/united-airlines-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/united-airlines-business-class/",
+        "name": "United Airlines Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How to book a United Airlines Business Class with Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To make a booking, please fill out the form with your basic travel details or contact our team at +1-888-608-7453. Our team will reach out to you with a proposal matching your travel dates, route preferences and destination."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Business Class always offer a lie-flat seat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Fully flat beds are common on many long-haul aircraft like United Airlines Polaris, but some short-haul route aircraft offer reclining seats instead. Check the aircraft and seat configuration beforehand."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can United Airlines Business Class passengers check in extra baggage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Business Class often includes a higher baggage allowance than Economy. However, the permitted number of bags and maximum weight depend on the airline, route and ticket conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are meals and drinks included in Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, United Airlines Business Class services include meals and beverages, particularly on long-haul flights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use frequent-flyer miles to upgrade to Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, with United Airlines eligible passengers can use miles or points for upgrades, subject to availability."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/american-airlines-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/american-airlines-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/american-airlines-business-class/",
+        "name": "American Airlines Business Class Flights - Tickets & Deals",
+        "headline": "American Airlines — American Flagship Business",
+        "description": "Book your American Airlines business class flights with Travelogroup. Learn about seating options, baggage allowance, upgrades and benefits.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/american-airlines-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/american-airlines-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/american-airlines-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/american-airlines-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "American Airlines Business Class",
+            "item": "https://travelogroup.com/premium-class/american-airlines-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/american-airlines-business-class/#service",
+        "name": "American Airlines Business Class Booking",
+        "serviceType": "American Airlines Business Class Flight Booking",
+        "description": "Book your American Airlines business class flights with Travelogroup. Learn about seating options, baggage allowance, upgrades and benefits.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/american-airlines-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/american-airlines-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/american-airlines-business-class/",
+        "name": "American Airlines Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is included with business class on American Airlines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "American Airlines Business travel booking typically includes wide recliner seats with lie-flat beds on international routes, priority check-in and boarding, extra baggage allowance, lounge access on eligible routes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What kind of food is served in American Airlines business class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "American Airlines Business Class offers rotating, chef-curated menus with complimentary alcoholic and non-alcoholic drinks which may vary as per route and aircraft."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I book an urgent business class with American Airlines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! You can book American Airlines Business Class at short notice, however the confirmation is subject to seat availability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the best way to find American Airlines Business Class flight deals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travelogroup allows the travellers to explore different flight options and cabin preferences before the confirmation. We aim to bring you the most negotiated fares for American Airlines when you book directly from us."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/lufthansa-airlines-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/",
+        "name": "Lufthansa Airlines Business Class Flights - Review & Support",
+        "headline": "Lufthansa — Lufthansa Business Class",
+        "description": "Looking for Lufthansa Business Class Flights? Explore its premium services, seating options, airport services and baggage allowance through Travelogroup",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Lufthansa Airlines Business Class",
+            "item": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/#service",
+        "name": "Lufthansa Airlines Business Class Booking",
+        "serviceType": "Lufthansa Airlines Business Class Flight Booking",
+        "description": "Looking for Lufthansa Business Class Flights? Explore its premium services, seating options, airport services and baggage allowance through Travelogroup",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/lufthansa-airlines-business-class/",
+        "name": "Lufthansa Airlines Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is business class in Lufthansa worth it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For those who value comfort and privacy while travelling, Lufthansa Business class is totally worth it, especially the Allegris cabin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Lufthansa have flatbeds in business class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Lufthansa Business Class does offer fully flat beds on its long-haul routes, though seat layout and privacy vary by aircraft and cabin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What kind of food is served in Lufthansa Airlines business class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lufthansa Business Class provides multi-course dining with a selection of international and regional dishes, desserts and breakfast on selected flights and routes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are meals and drinks included in Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Lufthansa offers a wide selection of alcoholic and non-alcoholic beverages which may include champagne, wine, soft drinks, tea and coffee. Moreover, Lufthansa also offers a Pre-Select service on eligible flights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which seats are best in Lufthansa Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The best seats in Lufthansa Business Class depend on which aircraft you are flying. Usually, Allegris cabin offers the most comfortable seats and diverse seating options."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/delta-airlines-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/delta-airlines-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/delta-airlines-business-class/",
+        "name": "Delta Air Lines Business Class Flights & Tickets",
+        "headline": "Delta Airlines — Delta One",
+        "description": "Planning to book Delta Airlines Business Class flights? Explore seating, baggage allowance, upgrade options and booking tips with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/delta-airlines-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/delta-airlines-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/delta-airlines-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/delta-airlines-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Delta Airlines Business Class",
+            "item": "https://travelogroup.com/premium-class/delta-airlines-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/delta-airlines-business-class/#service",
+        "name": "Delta Airlines Business Class Booking",
+        "serviceType": "Delta Airlines Business Class Flight Booking",
+        "description": "Planning to book Delta Airlines Business Class flights? Explore seating, baggage allowance, upgrade options and booking tips with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/delta-airlines-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/delta-airlines-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/delta-airlines-business-class/",
+        "name": "Delta Airlines Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which routes are flown with Delta One cabins?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can book Delta Business Class seats on select long-haul international and domestic routes from key Delta hubs. To book your Delta Airlines business class tickets, you can reach out to our team at +1-888-608-7453."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the best way to find Delta One business class flight deals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travelogroup allows travellers to explore different flight options as per their destination and cabin preferences before finalising the booking. We are committed to offering you the most exclusive fares for Delta flights when you book directly with us."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the onboard dining experience like in Delta One?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Delta One treats you to chef-curated meals along with a fine selection of drinks, making your air travel an experience worth remembering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the sleep experience like in Delta One?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Delta Airlines focuses on providing its passengers with utmost comfort. On selected aircraft, the seats can transform into a 180-degree flat bed, giving you the space to stretch out and enjoy a more restful journey."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Delta Business Class always offer a lie-flat seat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Not all Delta premium-cabin seats are lie-flat. Delta One offers fully flat-bed seats on equipped aircraft, while Delta First offers spacious reclining seats with extra legroom."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/alaska-airlines-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/alaska-airlines-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/alaska-airlines-business-class/",
+        "name": "Alaska Airlines Business Class Flights & First Class Seats",
+        "headline": "Alaska Airlines — Alaska First Class",
+        "description": "Learn about Alaska Airlines Business Class flights – airport lounge access, priority services and upgrade options through Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/alaska-airlines-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/alaska-airlines-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/alaska-airlines-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/alaska-airlines-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Alaska Airlines Business Class",
+            "item": "https://travelogroup.com/premium-class/alaska-airlines-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/alaska-airlines-business-class/#service",
+        "name": "Alaska Airlines Business Class Booking",
+        "serviceType": "Alaska Airlines Business Class Flight Booking",
+        "description": "Learn about Alaska Airlines Business Class flights – airport lounge access, priority services and upgrade options through Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/alaska-airlines-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/alaska-airlines-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/alaska-airlines-business-class/",
+        "name": "Alaska Airlines Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Alaska Airlines business class good?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, especially Alaska Airlines Business Class Suites Boeing 787-9 Dreamliners are generally good and competitive with other U.S. carriers for long-haul flights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is business class the same as first class on Alaska Airlines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, both are different. Alaska Airlines First Class is available for domestic and short-haul flights featuring recliner seats. While business class offers fully lie-flat seats in private suites with direct aisle access on long-haul aircrafts like Boeing 787."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Premium Class on Alaska Airlines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On Alaska Airlines, premium class is an extra-legroom economy seating section located near the cabin, offering complimentary beer, wine, and cocktails on most flights over 350 miles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Alaska Airlines offer lie-flat seats?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Alaska Airlines does offer lie-flat business class seats on its Boeing 787-9 Dreamliners for long-haul international flights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are meals and drinks included in Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. In Alaska Airlines International Business Class meals and drinks are included. Passengers can enjoy multi-course meals, a selection of alcoholic and non-alcoholic beverages, and dessert options."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/christmas-flights-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/christmas-flights-deals/#webpage",
+        "url": "https://travelogroup.com/deals/christmas-flights-deals/",
+        "name": "Christmas Day Group Flight Deals - Vacation Packages",
+        "headline": "Christmas Flights 2026: Plan Your Holiday Journey with Travelogroup",
+        "description": "Group fares for family reunions and holiday travel around Christmas week.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/christmas-flights-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/christmas-flights-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/christmas-flights-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/christmas-flights-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Christmas Flights Deals",
+            "item": "https://travelogroup.com/deals/christmas-flights-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/christmas-flights-deals/#service",
+        "name": "Christmas Flights Deals",
+        "serviceType": "Christmas Flights Deals Group Flight Booking",
+        "description": "Group fares for family reunions and holiday travel around Christmas week.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/christmas-flights-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      }
+    ]
+  },
+  "/deals/martin-luther-king-weekend-travel-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/#webpage",
+        "url": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/",
+        "name": "MLK Weekend Group Flight Bookings & Ticket Discounts",
+        "headline": "MLK Weekend Travel Deals: Book Group Flights",
+        "description": "Martin Luther King Weekend deals with group flight options for families, schools and teams. Call Travelogroup to check the routes and fares.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "MLK Weekend Travel Deals",
+            "item": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/#service",
+        "name": "MLK Weekend Travel Deals",
+        "serviceType": "MLK Weekend Travel Deals Group Flight Booking",
+        "description": "Martin Luther King Weekend deals with group flight options for families, schools and teams. Call Travelogroup to check the routes and fares.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/#faq",
+        "url": "https://travelogroup.com/deals/martin-luther-king-weekend-travel-deals/",
+        "name": "MLK Weekend Travel Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When should I book my flights for MLK weekend?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enquire a month in advance, if at all possible. That gives you the opportunity to compare schedules and fares (though of course the prices aren’t guaranteed)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I find any cheap flights for the MLK weekend for a group?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Options will vary according to route, dates, inventory and passenger numbers. You’ll need to compare group and individual fares and check the ticket conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are last-minute MLK weekend travel deals available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some options may still be available but can be quite limited, and fares are liable to change. It’s worth asking a specialist to look at the flexible dates and routes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will asking for a quote confirm our group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, a quote is not a booking. Confirmation comes only after the airline has accepted it, payment has been received, and the ticket has been issued."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/new-year-flight-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/new-year-flight-deals/#webpage",
+        "url": "https://travelogroup.com/deals/new-year-flight-deals/",
+        "name": "New Year Group Flight Deals & Cheap Airline Tickets",
+        "headline": "New Year Group Flight Deals for Your Celebration",
+        "description": "New Year flight deals for family holidays, the festive break and group travel. Plan your December and January flights with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/new-year-flight-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/new-year-flight-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/new-year-flight-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/new-year-flight-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "New Year Flight Deals",
+            "item": "https://travelogroup.com/deals/new-year-flight-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/new-year-flight-deals/#service",
+        "name": "New Year Flight Deals",
+        "serviceType": "New Year Flight Deals Group Flight Booking",
+        "description": "New Year flight deals for family holidays, the festive break and group travel. Plan your December and January flights with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/new-year-flight-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/new-year-flight-deals/#faq",
+        "url": "https://travelogroup.com/deals/new-year-flight-deals/",
+        "name": "New Year Flight Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many passengers are required for a New Year group flight booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travelogroup accepts group flight booking enquiries for 10 or more passengers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I book flights for New Year celebrations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It’s best to enquire early as December and January are busy travel periods and flight availability may be limited."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I book group flights for December 31 and January 1?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can share your preferred travel dates, destination and group size to explore available flight options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are last-minute New Year group flight deals available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can still enquire about last-minute bookings, but fares and availability may vary depending on the route and travel date."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/corporate-flight-booking-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/corporate-flight-booking-deals/#webpage",
+        "url": "https://travelogroup.com/deals/corporate-flight-booking-deals/",
+        "name": "Corporate Group Travel Flights & Booking Services",
+        "headline": "Corporate Flight Booking Deals That Fit Your Business Schedule",
+        "description": "Find Corporate Flight Booking options for employee travel, meetings and business events. Request a group flight quote from Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/corporate-flight-booking-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/corporate-flight-booking-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/corporate-flight-booking-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/corporate-flight-booking-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Corporate Flight Booking Deals",
+            "item": "https://travelogroup.com/deals/corporate-flight-booking-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/corporate-flight-booking-deals/#service",
+        "name": "Corporate Flight Booking Deals",
+        "serviceType": "Corporate Flight Booking Deals Group Flight Booking",
+        "description": "Find Corporate Flight Booking options for employee travel, meetings and business events. Request a group flight quote from Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/corporate-flight-booking-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/corporate-flight-booking-deals/#faq",
+        "url": "https://travelogroup.com/deals/corporate-flight-booking-deals/",
+        "name": "Corporate Flight Booking Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is corporate flight booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It’s booking flights for employees travelling for meetings, conferences, office visits or company events, all in one place."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many passengers do we need for a group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can send us a group enquiry for 10 or more passengers. Just share your travel dates, cities and passenger count, and we’ll get you a quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What details do you need for a quote?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tell us how many people are travelling, where they’re flying from and to, your dates, return details and baggage needs. If employees are leaving from different cities, share those too."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we make changes after the booking is confirmed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Possibly, but it depends on the airline’s fare rules. Name changes, cancellations and date changes can each have different conditions, so check them before you confirm."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/memorial-day-flight-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/memorial-day-flight-deals/#webpage",
+        "url": "https://travelogroup.com/deals/memorial-day-flight-deals/",
+        "name": "Memorial Day Weekend Flight Deals - Vacation Tours",
+        "headline": "Memorial Day Flight Deals: Plan Your Group Journey with Travelogroup",
+        "description": "Find Memorial Day weekend flight deals with Travelogroup. Compare group fares, plan your holiday travel and request flight options for your group.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/memorial-day-flight-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/memorial-day-flight-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/memorial-day-flight-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/memorial-day-flight-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Memorial Day Flight Deals",
+            "item": "https://travelogroup.com/deals/memorial-day-flight-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/memorial-day-flight-deals/#service",
+        "name": "Memorial Day Flight Deals",
+        "serviceType": "Memorial Day Flight Deals Group Flight Booking",
+        "description": "Find Memorial Day weekend flight deals with Travelogroup. Compare group fares, plan your holiday travel and request flight options for your group.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/memorial-day-flight-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/memorial-day-flight-deals/#faq",
+        "url": "https://travelogroup.com/deals/memorial-day-flight-deals/",
+        "name": "Memorial Day Flight Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When should I be asking for the Memorial Day group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start as soon as your dates and passenger numbers are known. Early enquiries give you more time to compare the options (though of course availability and fares are subject to change)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a group booking for 10 or more passengers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can have a group flight booked for 10 or more passengers by simply providing us with your route, dates and number of passengers. Group eligibility and conditions will be subject to the airline’s group rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are Memorial Day fares always discounted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Memorial Day flight deals will vary from route to route, from day to day and from airline to airline. You should always check the full fare and restrictions rather than expecting a discount."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What information is required in order to put together a group quotation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Give us the departure and arrival cities, travel dates, number of passengers, type of trip and baggage requirements. Names and payment details may be required at a later stage under the offer’s deadlines."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/destination-wedding-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/destination-wedding-deals/#webpage",
+        "url": "https://travelogroup.com/deals/destination-wedding-deals/",
+        "name": "Destination Wedding Group Flights Deals - Booking & Packages",
+        "headline": "Destination Wedding Deals: Bring Your Guests Together",
+        "description": "Explore all inclusive destination wedding packages, group flight discounts, and wedding travel deals. Coordinate guest flights and request your quotation.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/destination-wedding-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/destination-wedding-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/destination-wedding-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/destination-wedding-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Destination Wedding Deals",
+            "item": "https://travelogroup.com/deals/destination-wedding-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/destination-wedding-deals/#service",
+        "name": "Destination Wedding Deals",
+        "serviceType": "Destination Wedding Deals Group Flight Booking",
+        "description": "Explore all inclusive destination wedding packages, group flight discounts, and wedding travel deals. Coordinate guest flights and request your quotation.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/destination-wedding-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/destination-wedding-deals/#faq",
+        "url": "https://travelogroup.com/deals/destination-wedding-deals/",
+        "name": "Destination Wedding Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many passengers qualify for wedding group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Group enquiries typically start at 10 passengers. Airline requirements will vary depending on the itinerary."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can guests travel from different departure cities?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, different departure cities could be considered. The right arrangement would depend on the available flight options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are group flight discounts for weddings guaranteed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, the discounts depend on availability and airline conditions. The quote will vary depending on the route and dates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can guests have different return dates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Different return dates may be possible. This depends on the itinerary and booking conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we request all inclusive destination wedding packages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travelogroup can look at further travel arrangements. The package inclusions will be dependent on the services you have selected."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should we request wedding group flight quotations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start as soon as your destination and dates are confirmed. Early planning gives you more time."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/president-day-weekend-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/president-day-weekend-deals/#webpage",
+        "url": "https://travelogroup.com/deals/president-day-weekend-deals/",
+        "name": "Group Cheap Flights for Presidents Day Weekend - Travelogroup",
+        "headline": "Presidents’ Day 2027 Travel Deals: Plan a Long Weekend Away",
+        "description": "Presidents Day 2027 travel deals, group flights and weekend break ideas. Compare the best fares, book hassle-free and get your holiday organised.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/president-day-weekend-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/president-day-weekend-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/president-day-weekend-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/president-day-weekend-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Presidents' Day Weekend Deals",
+            "item": "https://travelogroup.com/deals/president-day-weekend-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/president-day-weekend-deals/#service",
+        "name": "Presidents' Day Weekend Deals",
+        "serviceType": "Presidents' Day Weekend Deals Group Flight Booking",
+        "description": "Presidents Day 2027 travel deals, group flights and weekend break ideas. Compare the best fares, book hassle-free and get your holiday organised.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/president-day-weekend-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/president-day-weekend-deals/#faq",
+        "url": "https://travelogroup.com/deals/president-day-weekend-deals/",
+        "name": "Presidents' Day Weekend Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When is Presidents’ Day in 2027?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It’s celebrated on Monday 15th February 2027. Washington’s Birthday is the official federal holiday."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do airlines run any Presidents Day sales?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some airlines or booking sites may be running promotions, but that in no way guarantees a sale. The offers will almost certainly be subject to route, date and fare conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are group bookings cheaper for the holiday weekend?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Get a group rate and then compare the individual rates (including the change and payment deadlines as well as baggage)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I go about finding a last minute flight at a reasonable price?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Have a good look at the local airports and dates, the service charges and all the various departure times. Take a close look at the baggage and cancellation policies before you book."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/easter-flight-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/easter-flight-deals/#webpage",
+        "url": "https://travelogroup.com/deals/easter-flight-deals/",
+        "name": "Easter Flight Deals & Cheap Group Holiday Airfare",
+        "headline": "Easter Flight Deals 2027: Plan Your Group Journey with Travelogroup",
+        "description": "Easter Weekend flight deals with Travelogroup. Compare group fares, check out the flight options and plan your family, church or spring break travel.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/easter-flight-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/easter-flight-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/easter-flight-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/easter-flight-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Easter Flight Deals",
+            "item": "https://travelogroup.com/deals/easter-flight-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/easter-flight-deals/#service",
+        "name": "Easter Flight Deals",
+        "serviceType": "Easter Flight Deals Group Flight Booking",
+        "description": "Easter Weekend flight deals with Travelogroup. Compare group fares, check out the flight options and plan your family, church or spring break travel.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/easter-flight-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/easter-flight-deals/#faq",
+        "url": "https://travelogroup.com/deals/easter-flight-deals/",
+        "name": "Easter Flight Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When is Easter in 2027?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Western Easter Sunday is 28th March 2027. Good Friday is the 26th and Easter Monday is the 29th. Some of the Orthodox churches will be celebrating Easter on a different day."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I book my Easter group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Once your date and passenger numbers are clear, you can start. Early enquiries, of course, give you more time to compare (the fares and seats will be different)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a group ask to sit together?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can request adjacent seats. Availability depends on aircraft configuration, fare conditions and when you make the request."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are group fares always a cheaper option than individual tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Compare the full group quote with the individual fares (including baggage, payment deadlines, changes and cancellation conditions)."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/black-friday-flight-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/black-friday-flight-deals/#webpage",
+        "url": "https://travelogroup.com/deals/black-friday-flight-deals/",
+        "name": "Black Friday Flight Deals - Booking Discount",
+        "headline": "Black Friday Flight Deals: Book Your Group Airfare with Travelogroup",
+        "description": "Explore Black Friday Flight Deals for group travel. Compare seasonal fares, routes and booking conditions with Travelogroup. Call today.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/black-friday-flight-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/black-friday-flight-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/black-friday-flight-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/black-friday-flight-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Black Friday Flight Deals",
+            "item": "https://travelogroup.com/deals/black-friday-flight-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/black-friday-flight-deals/#service",
+        "name": "Black Friday Flight Deals",
+        "serviceType": "Black Friday Flight Deals Group Flight Booking",
+        "description": "Explore Black Friday Flight Deals for group travel. Compare seasonal fares, routes and booking conditions with Travelogroup. Call today.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/black-friday-flight-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/black-friday-flight-deals/#faq",
+        "url": "https://travelogroup.com/deals/black-friday-flight-deals/",
+        "name": "Black Friday Flight Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Any black friday deals on flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some airlines do run limited time promotions but these will vary from route to route, date to date and will of course be subject to availability. Always check fare conditions prior to booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the Delta Black Friday flight deals apply to every route?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Destinations, dates, booking periods and fare classes are all subject to restriction. Please confirm the offer against your itinerary."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I find any Black Friday flight deals on American Airlines for group travel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some promotions may be available but the group terms can be different. Get a quote and compare the final terms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the Black Friday flight sale always the cheapest time to book?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Prices vary with demand and inventory. It’s better to compare total cost and ticket rules rather than assume that a sale will give you the best fare."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/religious-groups-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/religious-groups-deals/#webpage",
+        "url": "https://travelogroup.com/deals/religious-groups-deals/",
+        "name": "Religious Group Flight Deals - Travelogroup",
+        "headline": "Religious Group Flight Deals for Your Next Gathering",
+        "description": "Find Religious Group Flight Deals for church trips, pilgrimages and faith gatherings. Get your group airfare arranged with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/religious-groups-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/religious-groups-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/religious-groups-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/religious-groups-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Religious Group Flight Deals",
+            "item": "https://travelogroup.com/deals/religious-groups-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/religious-groups-deals/#service",
+        "name": "Religious Group Flight Deals",
+        "serviceType": "Religious Group Flight Deals Group Flight Booking",
+        "description": "Find Religious Group Flight Deals for church trips, pilgrimages and faith gatherings. Get your group airfare arranged with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/religious-groups-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/religious-groups-deals/#faq",
+        "url": "https://travelogroup.com/deals/religious-groups-deals/",
+        "name": "Religious Group Flight Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many people can book religious group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Group enquiries usually start at 10. The airline’s requirements will vary."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we get a group flight sorted for the church members?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Travelogroup will assist with flight enquiries for church groups."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are religious group flight discounts guaranteed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Fares are dependent on the dates and airline availability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can members travel from different cities?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Different departure cities could be an option. Options depend on the available routes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we ask for help for older passengers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Please let us know if you have any assistance requirements during the enquiry. Airline services and availability are subject to change."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can our group book flights for a pilgrimage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Let us know where you’re going and when your trip is, and we can then look at group flight options."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/tokyo-group-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/tokyo-group-deals/#webpage",
+        "url": "https://travelogroup.com/deals/tokyo-group-deals/",
+        "name": "Tokyo Group Flights Booking & Tours Packages",
+        "headline": "Tokyo Group Deals: Plan Your Group Flights to Japan",
+        "description": "Tokyo Group Deals for group flights, group tickets and group travel packages. Compare Narita and Haneda routes with Travelogroup. Call us today.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/tokyo-group-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/tokyo-group-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/tokyo-group-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/tokyo-group-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Tokyo Group Deals",
+            "item": "https://travelogroup.com/deals/tokyo-group-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/tokyo-group-deals/#service",
+        "name": "Tokyo Group Deals",
+        "serviceType": "Tokyo Group Deals Group Flight Booking",
+        "description": "Tokyo Group Deals for group flights, group tickets and group travel packages. Compare Narita and Haneda routes with Travelogroup. Call us today.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/tokyo-group-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/tokyo-group-deals/#faq",
+        "url": "https://travelogroup.com/deals/tokyo-group-deals/",
+        "name": "Tokyo Group Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which airports do group flights use to get to Tokyo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "International groups normally arrive at Narita or Haneda. Check the airport on your ticket before you book any onward transport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should we be asking for the Tokyo Group tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start early (especially if you’re travelling in spring or autumn). Early booking gives you more time to compare the options, though doesn’t necessarily lock you in to a particular fare."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Travelogroup arrange Tokyo Group Travel Packages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The team can go over your travel requirements and the various flight options available. You’ll need to confirm separately whether hotels, transfers and/or tours are included in any particular package."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are the Tokyo multi-day tour packages included with the group airfare?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Always ask for a clear list of inclusions, exclusions, providers and terms before booking any additional services."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/deals/independence-day-flight-deals/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/deals/independence-day-flight-deals/#webpage",
+        "url": "https://travelogroup.com/deals/independence-day-flight-deals/",
+        "name": "Independence Day Flight Deals - Ticket & Offers",
+        "headline": "Independence Day Flight Deals: Travel Together This July 4",
+        "description": "Planning a July 4 trip with 10 or more? Get group airfare quotes from Travelogroup for your 4th of July travel.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/deals/independence-day-flight-deals/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/deals/independence-day-flight-deals/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/deals/independence-day-flight-deals/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/deals/independence-day-flight-deals/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Deals",
+            "item": "https://travelogroup.com/deals/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Independence Day Flight Deals",
+            "item": "https://travelogroup.com/deals/independence-day-flight-deals/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/deals/independence-day-flight-deals/#service",
+        "name": "Independence Day Flight Deals",
+        "serviceType": "Independence Day Flight Deals Group Flight Booking",
+        "description": "Planning a July 4 trip with 10 or more? Get group airfare quotes from Travelogroup for your 4th of July travel.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/deals/independence-day-flight-deals/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/deals/independence-day-flight-deals/#faq",
+        "url": "https://travelogroup.com/deals/independence-day-flight-deals/",
+        "name": "Independence Day Flight Deals Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When is Independence Day in 2027?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "July 4 falls on Sunday. The federal holiday is observed on Monday, July 5."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many passengers are needed to qualify for a group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travelogroup handles group airfare queries for 10 or more passengers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get 4th of July group flight deals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Send us your route and dates and we’ll put together a quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can passengers depart from different cities?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Provide each departure city so we can review the itinerary requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can group tickets be cancelled?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancellation and refund terms will of course vary from airline to airline and from booking to booking."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

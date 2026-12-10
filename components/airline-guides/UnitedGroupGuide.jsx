@@ -83,22 +83,18 @@ const terms = (
   </>
 );
 
-// Banner (page header) text: replaces the airline-data text for this page.
+// This page's own title and paragraph; shown under "Group travel guide" (banner heading is in data/bannerHeadings.js).
 const hero = {
   title: 'United Airlines Group Flights',
   body: 'United Airlines is a strong choice offering a wide range of flight connections across the United States and beyond. Its wide network is supported by major US hubs, offering multiple routing options for domestic and international group travels.',
-  meta: [
-    ['Main Hubs', 'Chicago O’Hare, Denver, Houston, Newark and San Francisco'],
-    ['Alliance', 'Star Alliance'],
-    ['Fleet', 'Boeing 737 aircraft for domestic routes and 787 Dreamliners for longer routes.'],
-  ],
 };
 
-export default function UnitedGroupGuide({ lead, sidebar }) {
+export default function UnitedGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <AirlineGuideLayout
       boldPattern={BOLD}
       guideLabel
+      guideIntro={guideIntro}
       lead={lead}
       sidebar={sidebar}
       why={{

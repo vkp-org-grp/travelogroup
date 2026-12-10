@@ -80,13 +80,14 @@ const terms = (
   </>
 );
 
-export default function FrontierGroupGuide({ lead, sidebar }) {
+export default function FrontierGroupGuide({ lead, sidebar, guideIntro }) {
   return (
     <AirlineGuideLayout
       lead={lead}
       sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
+      guideIntro={guideIntro}
       why={{
         heading: 'Your Frontier Airlines Group Travel, Made Easier with Travelogroup!',
         intro:
