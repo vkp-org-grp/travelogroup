@@ -86,7 +86,6 @@ export default function JapanGroupGuide({ lead, sidebar, guideIntro }) {
         benefits,
       }}
       beforeProcess={payment}
-      processHeading="Step-by-Step Guide to Book Japan Airlines Group Flights"
       termsFirst
       termsHeading="Terms and Conditions for Japan Airlines Group Travel"
       terms={terms}

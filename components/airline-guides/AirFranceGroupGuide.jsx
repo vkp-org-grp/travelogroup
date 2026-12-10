@@ -40,14 +40,6 @@ const features = [
   ['Partner airlines', 'Selected itineraries include connections with airlines such as KLM and Delta Airlines.'],
 ];
 
-const steps = [
-  ['Step 1: Submit your enquiry', 'Share your departure city, destination, preferred dates and total passenger count.'],
-  ['Step 2: Explain your requirements', 'Mention preferred flight timings, cabin class, connecting flights and any special requirements.'],
-  ['Step 3: Review the quotation', 'Compare the proposed fares, flight schedules, baggage conditions and payment deadlines.'],
-  ['Step 4: Submit passenger information', 'Provide the required passenger details within the deadline mentioned in your booking offer.'],
-  ['Step 5: Complete the payment', 'Follow the agreed payment schedule and obtain your booking confirmation and itinerary.'],
-];
-
 const faqs = [
   ['1. How many passengers are required for Air France group travel?', 'Air France generally accepts group requests for ten or more passengers travelling together. Requirements may vary depending on the departure market and itinerary.'],
   ['2. Can I request a quotation without providing passenger names?', 'Yes. You can generally begin with your route, travel dates and passenger count. Final names must be submitted within the deadline mentioned in the offer.'],
@@ -157,20 +149,6 @@ export default function AirFranceGroupGuide({ lead, sidebar, guideIntro }) {
               its attractions, cafés and culture. However, accommodation and sightseeing require separate arrangements.
               Always check visa and transit requirements before confirming your travel plans.
             </p>
-          </Reveal>
-
-          <Reveal className="mt-10">
-            <h2 className={H2}>How to Request Air France Group Flights Through Travelogroup</h2>
-            <p className="mt-6">The booking process becomes easier when you have your travel information ready.</p>
-            <div className="mt-8 grid gap-8 sm:grid-cols-2">
-              {steps.map(([title, text]) => (
-                <div key={title}>
-                  <h3>{title}</h3>
-                  <p>{text}</p>
-                </div>
-              ))}
-            </div>
-            <p className="mt-8">Travelogroup can assist with your enquiry and explain the available options.</p>
           </Reveal>
         </div>
       </section>

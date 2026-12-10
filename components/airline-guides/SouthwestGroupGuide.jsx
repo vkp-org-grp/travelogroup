@@ -86,7 +86,6 @@ export default function SouthwestGroupGuide({ lead, sidebar, guideIntro }) {
         benefits,
       }}
       beforeProcess={payment}
-      processHeading="Southwest Airlines Group Booking Process"
       termsFirst
       termsHeading="Terms and Conditions for Southwest Airlines Group Flight"
       terms={terms}

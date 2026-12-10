@@ -2,7 +2,7 @@ export default function ArticleGroupReservationsBusinessTravel() {
   return (
     <>
       <p>Business travel is a crucial part of any company&rsquo;s growth and success, whether the purpose is building client relationships, attending important meetings or exploring new opportunities. However, arranging and managing travel for business can be very challenging and tedious, especially for a big organisation. Exploring multiple flights, finding affordable fares and handling passenger details turns out to be time-consuming and expensive if not planned well.</p>
-      <p>That&rsquo;s where <a href="/group-booking/united-airlines-group-booking/">United Airlines group travel</a> comes in as a smarter way to save money as well as time and effort.</p>
+      <p>That&rsquo;s where a group booking comes as a smarter way to save on money as well as time and effort.</p>
       <h2>1. Better Savings</h2>
       <p>The primary advantage of United Airlines group reservations is the reduced fares. Booking multiple seats provides access to special group fares and negotiated discounts as compared to individual booking, reducing your travel expenses.</p>
       <h2>2. Simplified Management</h2>

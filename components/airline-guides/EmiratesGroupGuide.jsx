@@ -69,7 +69,6 @@ export default function EmiratesGroupGuide({ lead, sidebar, guideIntro }) {
         checklist: true,
         benefits,
       }}
-      processHeading="How to Book Emirates Group Travel Flights"
       audienceHeading="Groups We Cater for Emirates Group Travel"
       audiences={audiences}
       termsHeading="What to Know Before Emirates Airlines Group Booking"

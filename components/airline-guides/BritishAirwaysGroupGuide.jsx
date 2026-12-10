@@ -101,7 +101,6 @@ export default function BritishAirwaysGroupGuide({ lead, sidebar, guideIntro }) 
       termsHeading="What to Know Before Confirming Your British Airways Group Reservations"
       terms={terms}
       processAfterTerms
-      processHeading="Steps to Book British Airways Group Travel Flights"
       faqHeading="Frequently Asked Questions for British Airways Flight Reservations"
       faqs={faqs}
       closing={{

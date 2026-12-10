@@ -105,7 +105,6 @@ export default function AlaskaGroupGuide({ lead, sidebar, guideIntro }) {
       audienceHeading="Who Benefits from Alaska Airlines Group Flight Booking?"
       audiences={audiences}
       processAfterAudience
-      processHeading="Alaska Airlines Group Booking Process"
       termsHeading="Booking Policies for Alaska Airlines Group Travel"
       terms={terms}
       faqHeading="Frequently Asked Questions About Alaska Airlines Group Booking"

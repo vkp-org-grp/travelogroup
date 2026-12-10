@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { Check, Users } from 'lucide-react';
+import { Users } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import GroupTravelGuide from '@/components/GroupTravelGuide';
 import DeltaGroupGuide from '@/components/airline-guides/DeltaGroupGuide';
@@ -79,46 +79,32 @@ export default function AirlinePage({ params }) {
   const quickFacts = CustomGuide?.quickFacts;
   const cta = CustomGuide?.cta;
 
-  const leadBlock = (
+  // Guides with a facts block show it first; the others show only the group size card.
+  const leadBlock = quickFacts ? (
     <>
-        <p className="eyebrow">Why book {a.short} as a group</p>
-        <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy">{quickFacts?.heading ?? `Group perks on ${a.short}`}</h2>
-        {quickFacts ? (
-          <dl className="mt-8 space-y-3">
-            {quickFacts.items.map(([k, v]) => (
-              <div key={k} className="rounded-xl border border-navy/8 bg-paper px-5 py-3 text-[15px] leading-relaxed">
-                <dt className="inline font-bold text-navy">{k}: </dt>
-                <dd className="inline text-navy/70">{v}</dd>
-              </div>
-            ))}
-          </dl>
-        ) : (
-          <>
-          <ul className="mt-8 space-y-4">
-            {a.perks.map((p) => (
-              <li key={p} className="flex items-start gap-3">
-                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-sky/10 text-sky">
-                  <Check size={13} strokeWidth={3} />
-                </span>
-                <span className="text-[15px] leading-relaxed text-navy/70">{p}</span>
-              </li>
-            ))}
-          </ul>
-  
-          <div className="mt-10 rounded-2xl border border-navy/8 bg-paper p-6">
-            <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-navy/45">
-              <Users size={13} />
-              Minimum group size
-            </p>
-            <p className="mt-2 font-display text-2xl font-extrabold">{site.minGroupSize}+ passengers</p>
-            <p className="mt-2 text-sm text-navy/55">
-              Below {site.minGroupSize} travelers, an individual fare on {a.short} is usually cheaper — the desk
-              will tell you honestly if that applies to your trip.
-            </p>
+      <p className="eyebrow">Why book {a.short} as a group</p>
+      <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy">{quickFacts.heading}</h2>
+      <dl className="mt-8 space-y-3">
+        {quickFacts.items.map(([k, v]) => (
+          <div key={k} className="rounded-xl border border-navy/8 bg-paper px-5 py-3 text-[15px] leading-relaxed">
+            <dt className="inline font-bold text-navy">{k}: </dt>
+            <dd className="inline text-navy/70">{v}</dd>
           </div>
-          </>
-        )}
+        ))}
+      </dl>
     </>
+  ) : (
+    <div className="rounded-2xl border border-navy/8 bg-paper p-6">
+      <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-navy/45">
+        <Users size={13} />
+        Minimum group size
+      </p>
+      <p className="mt-2 font-display text-2xl font-extrabold">{site.minGroupSize}+ passengers</p>
+      <p className="mt-2 text-sm text-navy/55">
+        Below {site.minGroupSize} travelers, an individual fare on {a.short} is usually cheaper — the desk
+        will tell you honestly if that applies to your trip.
+      </p>
+    </div>
   );
   const formBlock = <SearchWidget compact title={`Get ${/^(?!uni)[aeiou]/i.test(a.short) ? 'an' : 'a'} ${a.short} group quote`} />
 

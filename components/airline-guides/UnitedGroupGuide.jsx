@@ -104,7 +104,6 @@ export default function UnitedGroupGuide({ lead, sidebar, guideIntro }) {
           'Booking United Airlines group flights for 10 or more passengers involves much more than just confirming the tickets. From comparing fares to coordinating flight schedules and passenger details, there are various aspects to consider. Travelogroup aims to simplify this process by providing dedicated assistance with booking through each stage of your United Airlines group reservation.',
         benefits,
       }}
-      processHeading="How to Book United Airlines Group Flights"
       audienceHeading="Who Do We Arrange United Airlines Group Travel For?"
       audiences={audiences}
       termsHeading="Terms and Conditions for United Airlines Group Flights Booking"

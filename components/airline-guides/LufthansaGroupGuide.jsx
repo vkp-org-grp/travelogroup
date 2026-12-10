@@ -35,13 +35,6 @@ const BODY =
   'text-[16px] leading-relaxed text-navy/70 [&_a]:font-semibold [&_a]:text-navy [&_a]:underline [&_h3]:font-display [&_h3]:text-xl [&_h3]:font-extrabold [&_h3]:text-navy [&_h3]:mb-2 [&_p+p]:mt-4';
 const CELL = 'border border-navy/10 px-4 py-3 text-left align-top';
 
-const steps = [
-  ['Step 1: Send your itinerary', 'Share the departure airport, destination, travel dates, return date, and total number of passengers.'],
-  ['Step 2: Review the quote', 'Compare available flights, connections, cabins, and fare details.'],
-  ['Step 3: Confirm the booking requirements', 'Review the payment deadline, passenger name submission, cancellation terms, and other conditions.'],
-  ['Step 4: Proceed with confirmation', 'Complete the required payment and booking steps for the selected itinerary.'],
-];
-
 const fareRows = [
   ['Generally intended for groups of 10 or more', 'Usually booked separately for individual passengers'],
   ['Quoted according to group size, route and dates', 'Price depends on the available fare at the time of booking'],
@@ -160,18 +153,6 @@ export default function LufthansaGroupGuide({ lead, sidebar, guideIntro }) {
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
-            <h2 className={H2}>Lufthansa Group Booking Reservations: How to Arrange Your Flights</h2>
-            <div className="mt-8 grid gap-8 sm:grid-cols-2">
-              {steps.map(([title, text]) => (
-                <div key={title}>
-                  <h3>{title}</h3>
-                  <p>{text}</p>
-                </div>
-              ))}
-            </div>
-          </Reveal>
-
-          <Reveal className="mt-10">
             <h2 className={H2}>What to Confirm Before Paying</h2>
             <p className="mt-6">
               Before confirming a group booking, review the baggage allowance, connection times, payment deadline, and

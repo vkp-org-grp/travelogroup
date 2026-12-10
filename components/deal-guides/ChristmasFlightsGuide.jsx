@@ -13,7 +13,7 @@ const hero = {
 // Replaces the "The details / How it works" block under the banner.
 const whoWeHelp = {
   label: 'Who we help',
-  links: [['group flight deals', '/deals/martin-luther-king-weekend-travel-deals/']],
+  links: [['group flight deals', '/']],
   heading: 'Christmas Group Flight Deals for Families and Groups',
   imageAfter: 1, // the page image (data/pageImages.js) goes below this paragraph (0 = first)
   paragraphs: [

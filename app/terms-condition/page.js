@@ -4,7 +4,6 @@ import { site } from '@/data/site';
 export const metadata = {
   title: 'Terms & Conditions',
   description: 'Terms and conditions for using the Travelogroup website and booking group air travel through our team.',
-  robots: { index: false, follow: true },
 };
 
 export default function Terms() {

@@ -43,13 +43,6 @@ const fareRows = [
   ['Group conditions are provided for the reservation', 'Separate reservations may require additional coordination'],
 ];
 
-const steps = [
-  ['Share your travel details', 'Provide departure airport, destination, travel dates, return journey and passenger count.'],
-  ['Review flight options', 'Check proposed schedules, routes, quotations and available arrangements.'],
-  ['Confirm group conditions', 'Review payment deadlines, passenger name submission, cancellation rules and ticket issuance.'],
-  ['Complete the booking', 'Submit the passenger details and payment within the agreed timeframe.'],
-];
-
 const audiences = [
   ['Corporate trips', 'Flights for teams attending exhibitions, trade fairs, business meetings and conferences in Rome or Milan.'],
   ['Educational travel', 'University visits, academic programmes, student tours and cultural exchanges involving students and accompanying staff.'],
@@ -163,24 +156,6 @@ export default function ItaGroupGuide({ lead, sidebar, guideIntro }) {
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>
           <Reveal>
-            <h2 className={H2}>How to Arrange ITA Airways Group Flights</h2>
-            <p className="mt-6">
-              Start with your itinerary and the number of passengers travelling. Then review flight options and the
-              applicable group quotation before confirming.
-            </p>
-            <div className="mt-8 grid gap-8 sm:grid-cols-2">
-              {steps.map(([title, text], i) => (
-                <div key={title}>
-                  <h3>
-                    {i + 1}. {title}
-                  </h3>
-                  <p>{text}</p>
-                </div>
-              ))}
-            </div>
-          </Reveal>
-
-          <Reveal className="mt-10">
             <h2 className={H2}>Additional Travel Services for Your Journey</h2>
             <div className="mt-8 space-y-8">
               <div>

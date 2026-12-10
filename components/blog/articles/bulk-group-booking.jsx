@@ -1,3 +1,5 @@
+import TextLink from '@/components/TextLink';
+
 export default function ArticleBulkGroupBooking() {
   return (
     <>
@@ -5,10 +7,10 @@ export default function ArticleBulkGroupBooking() {
       <p>Bulk flight booking allows you to arrange air tickets for multiple passengers under a single booking request, streamlining the whole process.</p>
       <p>If you are travelling soon and looking for ways to reduce airfare while keeping your travel plans organised, look no further than a bulk group booking.</p>
       <h2>What Is Bulk Air Ticket Booking?</h2>
-      <p>Bulk air ticket booking implies blocking multiple flight seats for a group travelling together under a single agreement. Airlines and travel service providers offer discounted airfares and flexible booking options for group travel, depending on the airline, route, travel dates, and number of passengers.</p>
+      <p><TextLink href="/">Bulk air ticket booking</TextLink> implies blocking multiple flight seats for a group travelling together under a single agreement. Airlines and travel service providers offer discounted airfares and flexible booking options for group travel, depending on the airline, route, travel dates, and number of passengers.</p>
       <p>Unlike individual reservations, group bookings can make it easier to coordinate passenger details, travel schedules, and ticketing requirements.</p>
       <h2>What Makes Group Travel Booking a Better Choice</h2>
-      <p>Whether it is a corporate trip or a family tour, group travel is meant to be fun and hassle-free. Bulk flight booking offers several major benefits to make planning your journey easier, more organised, and convenient for everyone travelling together.</p>
+      <p>Whether it is a <TextLink href="/deals/corporate-flight-booking-deals/">corporate trip</TextLink> or a family tour, group travel is meant to be fun and hassle-free. Bulk flight booking offers several major benefits to make planning your journey easier, more organised, and convenient for everyone travelling together.</p>
       <h3>1. Savings on Airfare</h3>
       <p>One of the best advantages of making a bulk booking is the opportunity to access exclusive group fares on multiple flight options. Depending on the airline, number of passengers, destination and dates, group reservations receive competitive pricing compared to individual tickets.</p>
       <h3>2. Convenient Management</h3>

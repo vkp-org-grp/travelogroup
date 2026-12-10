@@ -95,7 +95,6 @@ export default function FrontierGroupGuide({ lead, sidebar, guideIntro }) {
         checklist: '☑️',
         benefits,
       }}
-      processHeading="Frontier Airlines Group Booking Process"
       afterProcess={payment}
       termsFirst
       termsHeading="Terms and Conditions for Frontier Airlines Group Flights"

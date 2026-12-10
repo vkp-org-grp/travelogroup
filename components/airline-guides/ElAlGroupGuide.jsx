@@ -91,7 +91,6 @@ export default function ElAlGroupGuide({ lead, sidebar, guideIntro }) {
         heading: 'Group Travel with EL AL Airlines, Made Easier',
         benefits,
       }}
-      processHeading="EL AL Airlines Group Booking Process"
       termsFirst
       termsHeading="Terms & Conditions for EL AL Airlines Group Reservations"
       terms={terms}

@@ -105,7 +105,6 @@ export default function DeltaGroupGuide({ lead, sidebar, guideIntro }) {
           'Whether it’s a trip of 10 people or a large organization, arranging group travel requires coordinating across flight schedules, comparing fares and last minute changes. Travelogroup simplifies the process of booking group travel with Delta Airlines through personalized reservation support to ease your entire journey.',
         benefits,
       }}
-      processHeading="Delta Airlines Group Booking Process"
       audienceHeading="Who Do We Arrange Delta Airlines Group Travel For?"
       audiences={audiences}
       termsHeading="Delta Airlines Group Flights Booking Terms and Conditions"

@@ -6,19 +6,6 @@ import { Reveal } from '@/components/Motion';
 // Shared layout for airlines that have their own guide copy.
 // The copy itself lives in <Airline>GroupGuide.jsx.
 
-const steps = [
-  [
-    'Submit Your Enquiry',
-    <>
-      Fill out the form with your basic travel details, or you may also contact us at{' '}
-      <a href={site.phoneHref}>{site.phone}</a>.
-    </>,
-  ],
-  ['Receive a Call', 'Our group travel agents will contact you within 24 hours to discuss your requirements.'],
-  ['Review Your Travel Proposal', 'Receive a proposal outlining the available flight options, fares and other necessary details.'],
-  ['Finalize the Booking', 'Review the proposal and select the option that best matches your travel schedule and budget.'],
-];
-
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
   'text-[16px] leading-relaxed text-navy/70 [&_a]:font-semibold [&_a]:text-navy [&_a]:underline [&_h3]:font-display [&_h3]:text-xl [&_h3]:font-extrabold [&_h3]:text-navy [&_h3]:mb-2 [&_li]:mb-2 [&_ul]:list-disc [&_ul]:pl-5 [&_p+p]:mt-4';
@@ -35,7 +22,6 @@ export default function AirlineGuideLayout({
   intro,
   facts,
   why,
-  processHeading,
   audienceHeading,
   audiences,
   termsHeading,
@@ -55,22 +41,6 @@ export default function AirlineGuideLayout({
   sidebar,
 }) {
   const b = (text) => emphasize(text, boldPattern);
-
-  const processBlock = (
-    <Reveal>
-      <h2 className={H2}>{processHeading}</h2>
-      <div className="mt-8 grid gap-8 sm:grid-cols-2">
-        {steps.map(([title, text], i) => (
-          <div key={title}>
-            <h3>
-              {i + 1}. {title}
-            </h3>
-            <p>{text}</p>
-          </div>
-        ))}
-      </div>
-    </Reveal>
-  );
 
   const audienceSection = (
     <section className={`${termsFirst ? 'bg-white' : 'bg-paper'} py-20`}>
@@ -200,7 +170,6 @@ export default function AirlineGuideLayout({
               </Reveal>
 
               {beforeProcess && <Reveal className="mt-10">{beforeProcess}</Reveal>}
-              {!processAfterAudience && !processAfterTerms && <div className="mt-10">{processBlock}</div>}
               {afterProcess && <Reveal className="mt-10">{afterProcess}</Reveal>}
 
               {termsFirst ? (
@@ -211,9 +180,7 @@ export default function AirlineGuideLayout({
               ) : (
                 <>
                   <div className="mt-10">{audienceBlock}</div>
-                  {processAfterAudience && <div className="mt-10">{processBlock}</div>}
                   <div className="mt-10">{termsBlock}</div>
-                  {processAfterTerms && <div className="mt-10">{processBlock}</div>}
                 </>
               )}
             </div>
@@ -288,7 +255,6 @@ export default function AirlineGuideLayout({
 
           {beforeProcess && <Reveal className="mt-10">{beforeProcess}</Reveal>}
 
-          {!processAfterAudience && !processAfterTerms && <div className="mt-10">{processBlock}</div>}
 
           {afterProcess && <Reveal className="mt-10">{afterProcess}</Reveal>}
         </div>
@@ -302,17 +268,7 @@ export default function AirlineGuideLayout({
       ) : (
         <>
           {audienceSection}
-          {processAfterAudience && (
-            <section className="bg-white py-20">
-              <div className={`wrap ${BODY}`}>{processBlock}</div>
-            </section>
-          )}
           {termsSection}
-          {processAfterTerms && (
-            <section className="bg-paper py-20">
-              <div className={`wrap ${BODY}`}>{processBlock}</div>
-            </section>
-          )}
         </>
       )}
 

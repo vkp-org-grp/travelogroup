@@ -124,7 +124,6 @@ export default function AmericanGroupGuide({ lead, sidebar, guideIntro }) {
           'Let our group travel specialist guide you throughout the booking process, from comparing flight fares to airport assistance and last-minute queries.',
         benefits,
       }}
-      processHeading="How to Book American Airlines Group Flights"
       audienceHeading="Who Benefits from Travelogroup American Airlines Group Bookings"
       audiences={audiences}
       termsHeading="American Airlines Group Flight Booking Guidelines"

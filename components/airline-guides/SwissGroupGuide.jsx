@@ -100,7 +100,6 @@ export default function SwissGroupGuide({ lead, sidebar, guideIntro }) {
         checklist: true,
         benefits,
       }}
-      processHeading="Swiss Airlines Group Flights Booking Process"
       termsFirst
       termsHeading="Guidelines for Swiss Airlines Group Travel"
       terms={terms}

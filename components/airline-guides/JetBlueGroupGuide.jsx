@@ -106,7 +106,6 @@ export default function JetBlueGroupGuide({ lead, sidebar, guideIntro }) {
           'Planning a group trip requires juggling between multiple travel schedules, comparing flight fares and managing passenger requirements. Having the right booking guidance can not only simplify the whole process but also keep your entire journey well organized. That’s where Travelogroup comes to streamline the Jet Blue Airways flight booking by providing:',
         benefits,
       }}
-      processHeading="Process to Book JetBlue Airlines Group Flights"
       termsFirst
       termsHeading="JetBlue Airlines Group Travel: Booking Policies"
       terms={terms}

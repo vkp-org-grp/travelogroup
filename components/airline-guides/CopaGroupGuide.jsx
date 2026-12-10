@@ -99,7 +99,6 @@ export default function CopaGroupGuide({ lead, sidebar, guideIntro }) {
         heading: 'Why Book Copa Airlines Group Travel from Travelogroup?',
         benefits,
       }}
-      processHeading="How to Book Copa Airlines Group Flights"
       audienceHeading="Explore Copa Airlines Group Travel Options"
       audiences={audiences}
       termsHeading="Copa Airlines Group Flights Booking Terms and Conditions"

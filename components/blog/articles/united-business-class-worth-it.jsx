@@ -1,12 +1,14 @@
+import TextLink from '@/components/TextLink';
+
 export default function ArticleUnitedBusinessClassWorthIt() {
   return (
     <>
       <p>Air travel is not just about faster travel; it&rsquo;s a whole experience of comfort, convenience and luxury, especially when you are travelling business class.</p>
-      <p>There is something about travelling on a wide and comfortable seat with exquisite meal options and an array of amenities that makes <a href="/premium-class/united-airlines-business-class/">United Airlines Business Class</a> (United Polaris) a must-have experience.</p>
+      <p>There is something about traveling on a wide &amp; comfortable seat with exquisite meals options and an array of amenities, that makes United Airlines (United Polaris) travel a must have experience.</p>
       <p>From fully lie-flat beds to larger entertainment screens, United Polaris focuses on making long-distance travel an opulent experience.</p>
       <p>In May 2025, United Airlines announced a new addition to Business Class, the United Polaris Studio, which took its first international passenger flight, scheduled from San Francisco to Singapore, on April 22, 2026. The suites offer 25% more space than standard Polaris seats, fully lie-flat beds, privacy doors, and exclusive dining options.</p>
       <h2>1. VIP Onboarding</h2>
-      <p>A premium business class experience starts way before the departure. With United Polaris Studio, passengers can access the United Polaris&reg; lounge to enjoy exclusive amenities and relax before the flight with bar service and sit-down meals. Priority boarding, fast check-ins and a generous baggage allowance make United Airlines Business Class worth considering for those who prioritise time and convenience.</p>
+      <p>A <TextLink href="/premium-class/united-airlines-business-class/">premium business class</TextLink> experience starts way before the departure. With United Polaris Studio, passengers can access the United Polaris&reg; lounge to enjoy exclusive amenities and relax before the flight with bar service and sit-down meals. Priority boarding, fast check-ins and a generous baggage allowance make United Airlines Business Class worth considering for those who prioritise time and convenience.</p>
       <h2>2. Fully Lie-Flat Seats</h2>
       <p>What&rsquo;s better than travelling around the world within the comfort of fully lie-flat seating?</p>
       <p>Unlike regular economy seats, which offer limited reclining space, Polaris seats convert into flat beds along with cooling gel pillows and Saks Fifth Avenue day blankets, allowing passengers to stretch out and get deep rest during long-haul flights.</p>
