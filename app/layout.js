@@ -53,7 +53,7 @@ export const metadata = {
     images: [{ url: '/images/1436491865332-7a61a109cc05.jpg', width: 1920, height: 1275, alt: 'Travelogroup group air travel' }],
   },
   twitter: { card: 'summary_large_image' },
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
   verification: {
     google: 'eI5w84KxJ3jc1cq46ONo-d6TJd8NEkDRYBOXPXuqhTY',
   },

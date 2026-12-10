@@ -61,7 +61,6 @@ export const airlines = [
     bestFor: 'Budget-conscious domestic groups and short-notice travel',
     fleet: 'All-Boeing 737 fleet, point-to-point routing',
     perks: [
-      'Two checked bags free per passenger — meaningful savings for large groups',
       'No change fees on most fares, useful when group plans shift',
       'Simple point-to-point network keeps connections short',
       'Group desk handles bulk seat assignment requests',
