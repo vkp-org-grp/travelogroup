@@ -7,6 +7,7 @@ import PageHero from '@/components/PageHero';
 import { Reveal } from '@/components/Motion';
 import PhoneField from '@/components/PhoneField';
 import ThankYouModal from '@/components/ThankYouModal';
+import useSpamTrap from '@/components/useSpamTrap';
 import { site } from '@/data/site';
 import { isValidEmail, isValidPassengerCount, MIN_PASSENGERS } from '@/lib/validators';
 
@@ -19,6 +20,7 @@ export default function Contact() {
   const [emailTouched, setEmailTouched] = useState(false);
   const [form, setForm] = useState(emptyForm);
   const [refNo, setRefNo] = useState(null);
+  const [trap, spamFields] = useSpamTrap();
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
 
   const closeModal = () => {
@@ -50,10 +52,13 @@ export default function Contact() {
       const res = await fetch('/api/contact/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
+        body: JSON.stringify({ ...form, ...spamFields() }),
       });
-      if (!res.ok) throw new Error('Failed to send');
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setError(data.userMessage || 'Something went wrong. Please call us instead.');
+        return;
+      }
       setRefNo(data.refNo ?? null);
       setSent(true);
     } catch {
@@ -110,6 +115,7 @@ export default function Contact() {
           <Reveal delay={0.1}>
             <div className="card p-6 sm:p-9">
               <form onSubmit={submit}>
+                {trap}
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div>
                     <label className="field-label" htmlFor="first">First name</label>

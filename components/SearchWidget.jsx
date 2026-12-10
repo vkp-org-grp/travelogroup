@@ -8,6 +8,7 @@ import { site } from '@/data/site';
 import AirportField from '@/components/AirportField';
 import PhoneField from '@/components/PhoneField';
 import ThankYouModal from '@/components/ThankYouModal';
+import useSpamTrap from '@/components/useSpamTrap';
 import { isValidEmail, isValidPassengerCount, MIN_PASSENGERS } from '@/lib/validators';
 
 const TABS = [
@@ -37,6 +38,7 @@ export default function SearchWidget({ compact = false, title }) {
   const [legs, setLegs] = useState([{ ...emptyLeg }, { ...emptyLeg }]);
   const [emailTouched, setEmailTouched] = useState(false);
   const [refNo, setRefNo] = useState(null);
+  const [trap, spamFields] = useSpamTrap();
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
 
   const closeModal = () => {
@@ -100,6 +102,7 @@ export default function SearchWidget({ compact = false, title }) {
       cabin: form.cabin,
       phone: form.phone,
       email: form.email,
+      ...spamFields(),
       ...(tab === 'multi' ? { legs } : { from: form.from, to: form.to, depart: form.depart, ret: form.ret }),
     };
 
@@ -109,8 +112,11 @@ export default function SearchWidget({ compact = false, title }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
-      if (!res.ok) throw new Error('Failed to send');
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setError(data.userMessage || 'Something went wrong. Please call us instead.');
+        return;
+      }
       setRefNo(data.refNo ?? null);
       setSent(true);
     } catch {
@@ -152,6 +158,7 @@ export default function SearchWidget({ compact = false, title }) {
       </div>
 
       <form onSubmit={submit}>
+        {trap}
         <AnimatePresence mode="wait" initial={false}>
           {tab === 'multi' ? (
             <motion.div key="multi-legs" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.2 }} className="space-y-3">

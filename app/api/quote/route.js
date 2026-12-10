@@ -4,15 +4,16 @@ import { getTransporter, escapeHtml, autoReplyHtml } from '@/lib/mailer';
 import { isValidEmail, isValidPassengerCount, MIN_PASSENGERS } from '@/lib/validators';
 import { getNextRefNumber } from '@/lib/refNumber';
 import { site } from '@/data/site';
+import { readFormBody, checkRateLimit, allowAutoReply } from '@/lib/spamGuard';
 
 const TRIP_LABELS = { round: 'Round Trip', oneway: 'One Way', multi: 'Multi-City' };
 
 function routeRows(body) {
   if (body.tripType === 'multi') {
-    return (body.legs || [])
+    return (Array.isArray(body.legs) ? body.legs.slice(0, 5) : [])
       .map(
         (leg, i) =>
-          `<p><strong>Leg ${i + 1}:</strong> ${escapeHtml(leg.from)} &rarr; ${escapeHtml(leg.to)} on ${escapeHtml(leg.date)}</p>`
+          `<p><strong>Leg ${i + 1}:</strong> ${escapeHtml(leg?.from)} &rarr; ${escapeHtml(leg?.to)} on ${escapeHtml(leg?.date)}</p>`
       )
       .join('');
   }
@@ -25,7 +26,9 @@ function routeRows(body) {
 }
 
 export async function POST(request) {
-  const body = await request.json();
+  const { body, response } = await readFormBody(request);
+  if (response) return response;
+
   const { tripType, passengers, cabin, phone, email } = body;
 
   if (!phone || !email || !passengers) {
@@ -41,12 +44,15 @@ export async function POST(request) {
     return NextResponse.json({ error: `Minimum ${MIN_PASSENGERS} passengers required` }, { status: 400 });
   }
 
+  const limited = checkRateLimit(request);
+  if (limited) return limited;
+
   const transporter = getTransporter();
   const from = `"${site.name} Website" <${process.env.SMTP_USER}>`;
   const refNo = await getNextRefNumber();
 
   try {
-    await Promise.all([
+    const mails = [
       transporter.sendMail({
         from,
         to: process.env.SUPPORT_EMAIL,
@@ -62,13 +68,20 @@ export async function POST(request) {
           <p><strong>Email:</strong> ${escapeHtml(email)}</p>
         `,
       }),
-      transporter.sendMail({
-        from: `"${site.name}" <${process.env.SMTP_USER}>`,
-        to: email,
-        subject: `We received your message (Ref. No: ${refNo})`,
-        html: autoReplyHtml(refNo),
-      }),
-    ]);
+    ];
+
+    if (allowAutoReply(email)) {
+      mails.push(
+        transporter.sendMail({
+          from: `"${site.name}" <${process.env.SMTP_USER}>`,
+          to: email,
+          subject: `We received your message (Ref. No: ${refNo})`,
+          html: autoReplyHtml(refNo),
+        })
+      );
+    }
+
+    await Promise.all(mails);
 
     return NextResponse.json({ ok: true, refNo });
   } catch (err) {
