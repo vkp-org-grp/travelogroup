@@ -60,7 +60,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4 className="font-mono text-[10px] uppercase tracking-[0.24em] text-gold">Explore</h4>
+          <p className="font-mono text-[13px] uppercase tracking-[0.24em] text-gold">Explore</p>
           <ul className="mt-5 space-y-3">
             {footerLinks.company.map((l) => (
               <li key={l.label}>
@@ -83,7 +83,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4 className="font-mono text-[10px] uppercase tracking-[0.24em] text-gold">Legal</h4>
+          <p className="font-mono text-[13px] uppercase tracking-[0.24em] text-gold">Legal</p>
           <ul className="mt-5 space-y-3">
             {footerLinks.legal.map((l) => (
               <li key={l.label}>
@@ -96,7 +96,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4 className="font-mono text-[10px] uppercase tracking-[0.24em] text-gold">Contact</h4>
+          <p className="font-mono text-[13px] uppercase tracking-[0.24em] text-gold">Contact</p>
           <ul className="mt-5 space-y-3 text-sm text-white/85">
             {site.address.map((l) => (
               <li key={l}>{l}</li>

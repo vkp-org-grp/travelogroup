@@ -25,6 +25,7 @@ import { site } from '@/data/site';
 import { getSeoMeta } from '@/data/seoMeta';
 import { getBreadcrumb } from '@/components/Breadcrumbs';
 import { bannerHeadings } from '@/data/bannerHeadings';
+import { pageImages } from '@/data/pageImages';
 import PageSchema from '@/components/PageSchema';
 
 // Airlines with their own guide copy; the others use the shared GroupTravelGuide.
@@ -126,7 +127,7 @@ export default function AirlinePage({ params }) {
   const heading = bannerHeadings[a.slug];
   const breadcrumb = heading && getBreadcrumb('Group Bookings', '/group-booking/', heading);
   // With a banner heading, the guide shows the page's own title and text under "Group travel guide".
-  const guideIntro = heading ? { heading: pageTitle, body: pageBody } : undefined;
+  const guideIntro = heading ? { heading: pageTitle, body: pageBody, image: pageImages[a.slug] } : undefined;
 
   return (
     <>

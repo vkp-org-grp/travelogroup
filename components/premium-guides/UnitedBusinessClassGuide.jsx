@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -110,7 +111,7 @@ export default function UnitedBusinessClassGuide({ lead, sidebar }) {
           <Reveal>
             <h2 className={H2}>United Airlines Business Class Baggage: What Can You Carry?</h2>
             <p className="mt-6">
-              Booking United Airlines business class flights typically comes with added baggage allowance, giving
+              Unlike <TextLink href="/group-booking/united-airlines-group-booking/">United Airlines Group Travel</TextLink> economy class, business class flights typically come with added baggage allowance, giving
               passengers a lot of flexibility while packing their luggage. However, the permitted number of bags and
               weight limits vary as per the aircraft and route.
             </p>

@@ -1,4 +1,5 @@
 import AirlineGuideLayout from './AirlineGuideLayout';
+import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the airline-data text for this page.
 const hero = {
@@ -84,8 +85,7 @@ const terms = (
     <div>
       <h3>Baggage Allowances</h3>
       <p>
-        Baggage allowances for Delta group bookings may depend on the route, fare type, cabin, and airline
-        policies. To avoid last minute confusion, check the baggage allowance associated with your specific
+        Baggage allowances for Delta group bookings may depend on the route, fare type, cabin, and airline policies. Usually, for <TextLink href="/premium-class/delta-airlines-business-class/">Delta Airlines Business Class</TextLink> Flights, baggage allowance is generous as compared to economy. To avoid last minute confusion, check the baggage allowance associated with your specific
         itinerary with your group travel agent.
       </p>
     </div>

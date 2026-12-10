@@ -3,6 +3,7 @@ import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
@@ -15,6 +16,7 @@ const hero = {
 const whoWeHelp = {
   label: 'The details: Presidents Day travel',
   heading: 'What makes a Presidents Day weekend a good time to travel?',
+  imageAfter: 0, // the page image (data/pageImages.js) goes below this paragraph
   paragraphs: [
     'The holiday enables you to take a short break without using up a whole lot of leave days. A Presidents Day weekend getaway could be a family visit, a city break, a beach trip or an outdoor adventure.',
     'Flights and hotels can get very busy. It’s worth looking at flight deals in February early and checking out the other airports in the vicinity. Be flexible. A low fare may well exclude baggage, seat selection and changes, so be sure to check the full price.',
@@ -111,7 +113,7 @@ export default function PresidentsDayGuide({ lead, sidebar }) {
               lead you to some useful weekend flight deals.
             </p>
             <p>
-              For the discounted Presidents Day flights, check whether the fare includes carry-on bags, checked baggage
+              For the <TextLink href="/deals/martin-luther-king-weekend-travel-deals/">discounted Presidents Day flights</TextLink>, check whether the fare includes carry-on bags, checked baggage
               and seat selection. Always look at the total checkout price, not just the advertised price.
             </p>
           </Reveal>

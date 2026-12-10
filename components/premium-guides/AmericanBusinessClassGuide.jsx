@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -145,7 +146,7 @@ export default function AmericanBusinessClassGuide({ lead, sidebar }) {
             <Reveal className="mt-10">
               <h2 className={H2}>Looking to Upgrade Your Cabin?</h2>
               <p className="mt-6">
-                Passengers who have already purchased an economy American Airlines ticket and are willing to move to a
+                Passengers who have already purchased an <TextLink href="/group-booking/american-airlines-group-booking/">economy American Airlines ticket</TextLink> and are willing to move to a
                 higher cabin may have the following options:
               </p>
               <Items items={upgrades} />

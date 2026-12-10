@@ -3,6 +3,7 @@ import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
@@ -124,7 +125,7 @@ export default function EasterGuide({ lead, sidebar }) {
           <Reveal className="mt-8">
             <h3>Check This Deal for Your Route</h3>
             <p>
-              Compare Easter group flight deals by route and date to see what each offer contains. A low fare could well
+              Compare <TextLink href="/">Easter group flight deals</TextLink> by route and date to see what each offer contains. A low fare could well
               be devoid of baggage, seat selection and flexible changes.
             </p>
             <p>

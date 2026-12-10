@@ -13,7 +13,9 @@ const hero = {
 // Replaces the "The details / How it works" block under the banner.
 const whoWeHelp = {
   label: 'Who we help',
+  links: [['group flight deals', '/deals/martin-luther-king-weekend-travel-deals/']],
   heading: 'Christmas Group Flight Deals for Families and Groups',
+  imageAfter: 1, // the page image (data/pageImages.js) goes below this paragraph (0 = first)
   paragraphs: [
     'A group holiday will generally involve far more planning than an individual booking. You’ll need to get the names of the passengers, the times they’re all departing, their baggage requirements and the payment arrangements all sorted.',
     'We take group flight enquiries (10 or more passengers). That’s useful for family groups, friends travelling together, student groups, company trips, wedding parties and the like.',

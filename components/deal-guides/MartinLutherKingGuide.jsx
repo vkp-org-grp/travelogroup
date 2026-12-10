@@ -3,6 +3,7 @@ import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
@@ -15,6 +16,7 @@ const hero = {
 const whoWeHelp = {
   label: 'Martin Luther King Weekend',
   heading: 'How It Works',
+  imageAfter: 0, // the page image (data/pageImages.js) goes below this paragraph
   paragraphs: [
     'Martin Luther King Jr. Day creates a three-day weekend for short breaks and group visits. Families, school groups and church groups can all go together, of course, but getting the passengers all coordinated is a bit of a job, particularly when you’ve got to get everyone to the same place on time.',
     'Martin Luther King Weekend Deals will help you to look at your flight options for your route and dates. Fares and conditions will vary by airline, number of passengers and availability. A quote is not a booking, and seats and prices are subject to airline confirmation. Group requests may also have a separate payment deadline or a separate passenger name submission process, so please ask for these details prior to accepting the itinerary.',
@@ -95,7 +97,7 @@ export default function MartinLutherKingGuide({ lead, sidebar }) {
                 schedules, their passenger details and their budgets.
               </p>
               <p>
-                Travelogroup can help with group flight enquiries, itinerary comparisons and the coordination of bookings.
+                <TextLink href="/">Travelogroup</TextLink> can help with group flight enquiries, itinerary comparisons and the coordination of bookings.
                 Just let us know your destination, dates, number of passengers and preferred cabin class, and we’ll go
                 through the options. Before you get in touch with the team, we would need you to agree a preferred budget
                 and arrival window as this will help to focus the search and make it far more practical to compare
@@ -125,7 +127,7 @@ export default function MartinLutherKingGuide({ lead, sidebar }) {
                 travel is feasible.
               </p>
               <p>
-                Flex is useful when checking out the Last Minute MLK Weekend travel deals. By the time you’re at the point
+                Flex is useful when checking out the <TextLink href="/deals/martin-luther-king-weekend-travel-deals/">Last Minute MLK Weekend travel deals</TextLink>. By the time you’re at the point
                 of departure, you may have very few options and prices can of course vary. Share with us any acceptable
                 alternatives so that a specialist can then check availability. Fares and seats are not guaranteed until you
                 receive your booking confirmation.

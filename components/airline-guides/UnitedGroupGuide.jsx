@@ -1,5 +1,6 @@
 import AirlineGuideLayout from './AirlineGuideLayout';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(United Airlines (?:group (?:flights|flight|reservation|fares|travel|bookings)|flight bookings))\b/gi;
@@ -76,7 +77,7 @@ const terms = (
       <h3>Baggage Allowances</h3>
       <p>
         Baggage restrictions and allowances for <strong>United Airlines group bookings</strong> may differ as per the route, fare
-        type, cabin, and airline policies. You are advised to check the baggage allowance associated with your
+        type, cabin, and airline policies. For instance, baggage allowance for <TextLink href="/premium-class/united-airlines-business-class/">United Airlines Business Class</TextLink> flights is more than for passengers travelling in economy. You are advised to check the baggage allowance associated with your
         itinerary by contacting our travel agent for United Airlines on <a href={site.phoneHref}>{site.phone}</a>.
       </p>
     </div>

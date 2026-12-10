@@ -82,7 +82,7 @@ body {
   }
 
   .field-label {
-    @apply mb-1.5 block font-mono text-[10px] uppercase tracking-[0.18em] text-navy/45;
+    @apply mb-1.5 block font-mono text-[10px] uppercase tracking-[0.18em] text-navy/75;
   }
 
   .card {

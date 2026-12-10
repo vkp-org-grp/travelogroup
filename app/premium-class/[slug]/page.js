@@ -15,6 +15,7 @@ import { getSeoMeta } from '@/data/seoMeta';
 import MovedIntro from '@/components/MovedIntro';
 import { getBreadcrumb, BreadcrumbJsonLd } from '@/components/Breadcrumbs';
 import { bannerHeadings } from '@/data/bannerHeadings';
+import { pageImages } from '@/data/pageImages';
 import PageSchema, { hasPageSchema } from '@/components/PageSchema';
 
 // Premium pages with their own guide copy; the rest use the shared PremiumClassGuide.
@@ -78,7 +79,7 @@ export default function PremiumClassPage({ params }) {
                 .
               </p>
             )}
-            {heading && <MovedIntro heading={pageTitle} body={b.highlight} />}
+            {heading && <MovedIntro heading={pageTitle} body={b.highlight} image={pageImages[b.slug]} />}
     </>
   );
   const formBlock = <SearchWidget compact title={`Get ${/^(?!uni)[aeiou]/i.test(b.cabin) ? 'an' : 'a'} ${b.cabin} group quote`} />;

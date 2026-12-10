@@ -3,6 +3,7 @@ import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
+import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
@@ -71,7 +72,7 @@ export default function CorporateFlightGuide({ lead, sidebar }) {
               time and planning.
             </p>
             <p>
-              If you’re enquiring about corporate flight booking deals, then just let us know your destination, your dates
+              If you’re enquiring about <TextLink href="/group-booking/united-airlines-group-booking/">Corporate Flight Booking Deals</TextLink>, then just let us know your destination, your dates
               and your group size. Our team will then look at the available airline options.
             </p>
             <p>

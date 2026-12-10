@@ -1,3 +1,4 @@
+import { linkText } from '@/components/TextLink';
 import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
@@ -252,7 +253,7 @@ export default function DestinationWeddingGuide({ lead, sidebar }) {
             <div className="mt-8 space-y-6">
               {faqs.map(([q, a]) => (
                 <div key={q}>
-                  <h3>{q}</h3>
+                  <h3>{linkText(q, [['destination wedding packages', '/']])}</h3>
                   <p>{a}</p>
                 </div>
               ))}

@@ -3,6 +3,7 @@ import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
@@ -117,7 +118,7 @@ export default function MemorialDayGuide({ lead, sidebar }) {
               ))}
             </ul>
             <p className="mt-4">
-              These steps will help you evaluate group flight deals without necessarily just going for the lowest
+              These steps will help you evaluate <TextLink href="/group-booking/">group flight deals</TextLink> without necessarily just going for the lowest
               advertised price.
             </p>
           </Reveal>

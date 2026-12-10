@@ -10,7 +10,7 @@ export default function Refund() {
   return (
     <LegalPage title="Refund policy" updated="July 2026">
       <p>
-        Refunds on group air tickets are governed by the group fare contract issued by the airline. {site.name}
+        Refunds on group air tickets are governed by the group fare contract issued by the airline. {site.name}{' '}
         files and follows the request; the airline decides the outcome and holds the funds until it does.
       </p>
       <div>

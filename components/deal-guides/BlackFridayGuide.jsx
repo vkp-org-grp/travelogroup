@@ -3,6 +3,7 @@ import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
@@ -93,7 +94,7 @@ export default function BlackFridayGuide({ lead, sidebar }) {
                 come into it.
               </p>
               <p>
-                Travelogroup can help with flight enquiries, group bookings and itinerary comparisons. Just let us know your
+                <TextLink href="/contact/">Travelogroup</TextLink> can help with flight enquiries, group bookings and itinerary comparisons. Just let us know your
                 destination, dates and number of passengers and a specialist will look at the options available for your
                 group. For larger groups you can ask whether it’s a requirement that everyone travels on the same flight and
                 whether the airline will hold seats in the meantime. That will in turn affect how quickly your organiser
@@ -108,7 +109,7 @@ export default function BlackFridayGuide({ lead, sidebar }) {
                 airlines, routes, schedules and fares.
               </p>
               <p>
-                Travellers looking at Delta Black Friday flight deals should check the eligible routes, dates and fare
+                Travellers looking at <TextLink href="/group-booking/delta-airlines-group-booking/">Delta</TextLink> Black Friday flight deals should check the eligible routes, dates and fare
                 conditions. A promotional fare may be subject to restrictions and may not be applicable to all passengers.
                 The same applies to Black Friday flight deals found via American Airlines searches (i.e. they may only show
                 selected fares and not a discount on every route). Always check the final price prior to payment. Be sure to
@@ -153,7 +154,7 @@ export default function BlackFridayGuide({ lead, sidebar }) {
                 </table>
               </div>
               <p className="mt-6">
-                When you’re comparing Delta Black Friday flight deals or Black Friday flight deals for American Airlines,
+                When you’re comparing Delta Black Friday flight deals or <TextLink href="/deals/black-friday-flight-deals/">Black Friday flight deals for American Airlines</TextLink>,
                 look at the full itinerary rather than just the headline price. The airline offers and group terms will be
                 different. Group fares aren’t necessarily cheaper than individual tickets and promotional discounts won’t
                 necessarily stack.

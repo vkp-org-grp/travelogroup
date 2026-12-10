@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { notFound } from 'next/navigation';
 import { Check } from 'lucide-react';
 import PageHero from '@/components/PageHero';
@@ -21,8 +22,10 @@ import { Reveal } from '@/components/Motion';
 import { deals, getDeal } from '@/data/deals';
 import { getSeoMeta } from '@/data/seoMeta';
 import MovedIntro from '@/components/MovedIntro';
+import { linkText } from '@/components/TextLink';
 import { getBreadcrumb, BreadcrumbJsonLd } from '@/components/Breadcrumbs';
 import { bannerHeadings } from '@/data/bannerHeadings';
+import { pageImages } from '@/data/pageImages';
 import PageSchema, { hasPageSchema } from '@/components/PageSchema';
 
 // Deals with their own page copy. A guide can export `hero`, `whoWeHelp` and `cta` to replace the default text.
@@ -74,15 +77,24 @@ export default function DealPage({ params }) {
 
   const path = `/deals/${d.slug}/`;
 
+  // the page image sits inside the intro paragraphs when the guide says where, otherwise below the moved intro
+  const image = pageImages[d.slug];
+  const inlineImage = intro?.imageAfter === undefined ? undefined : image;
+
   const leadBlock = (
     <>
             {intro ? (
               <>
                 <p className="eyebrow">{intro.label}</p>
                 <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">{intro.heading}</h2>
-                <div className="mt-6 max-w-[64ch] space-y-4 text-[16px] leading-relaxed text-navy/70">
-                  {intro.paragraphs?.map((t) => (
-                    <p key={t}>{t}</p>
+                <div className="mt-6 space-y-4 text-[16px] leading-relaxed text-navy/70">
+                  {intro.paragraphs?.map((t, i) => (
+                    <Fragment key={t}>
+                      <p className={`max-w-[64ch] ${inlineImage && i === intro.imageAfter + 1 ? '!mt-10' : ''}`}>{linkText(t, intro.links)}</p>
+                      {inlineImage && i === intro.imageAfter && (
+                        <img {...inlineImage} loading="lazy" decoding="async" className="!mt-10 h-auto w-full rounded-2xl shadow-card" />
+                      )}
+                    </Fragment>
                   ))}
                 </div>
                 {intro.facts && (
@@ -120,7 +132,7 @@ export default function DealPage({ params }) {
                 </ul>
               </>
             )}
-            {heading && !CustomGuide?.hasTitleHeading && <MovedIntro heading={pageTitle} body={pageBody} />}
+            {heading && !CustomGuide?.hasTitleHeading && <MovedIntro heading={linkText(pageTitle, hero?.titleLinks)} body={linkText(pageBody, hero?.links)} image={inlineImage ? undefined : image} />}
     </>
   );
   const formBlock = <SearchWidget compact title={`Get ${/^[aeiou]/i.test(d.name) ? 'an' : 'a'} ${d.name} group quote`} />;

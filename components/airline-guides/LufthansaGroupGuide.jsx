@@ -81,7 +81,10 @@ export default function LufthansaGroupGuide({ lead, sidebar, guideIntro }) {
               major European cities and international destinations, with Economy, Premium Economy and Business Class
               available on selected routes.
             </p>
-            <p>
+            {guideIntro?.image && (
+              <img {...guideIntro.image} loading="lazy" decoding="async" className="mt-10 h-auto w-full rounded-2xl shadow-card" />
+            )}
+            <p className={guideIntro?.image ? 'mt-10' : 'mt-4'}>
               Lufthansa group travel is suitable for corporate teams, student groups, families, wedding guests and
               sports or event travellers. The booking process includes requesting a group quote, reviewing flight
               options, confirming passenger details and understanding payment deadlines, cancellation terms and name

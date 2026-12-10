@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -129,8 +130,7 @@ export default function DeltaBusinessClassGuide({ lead, sidebar }) {
           <Reveal>
             <h2 className={H2}>Packing for Your Delta Business Class Flights</h2>
             <p className="mt-6">
-              Delta One and Delta First passengers receive a generous baggage allowance compared with Delta Airlines
-              group bookings in economy class, making it easier to travel with additional luggage.
+              Delta One and Delta First passengers receive a generous baggage allowance as compared to <TextLink href="/group-booking/delta-airlines-group-booking/">Delta Airlines group booking</TextLink> in economy class, making it easier to travel with additional luggage.
             </p>
             <div className="mt-6 max-w-[760px] overflow-x-auto">
               <table className="w-full border-collapse text-[15px]">

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -212,7 +213,7 @@ export default function LufthansaBusinessClassGuide({ lead, sidebar }) {
             <Reveal className="mt-10">
               <h2 className={H2}>Already Booked a Lufthansa Ticket? Check Your Upgrade Possibilities</h2>
               <p className="mt-6">
-                Passengers who have already booked a Lufthansa airlines group travel may have an opportunity to move to
+                Passengers who have already booked a <TextLink href="/group-booking/lufthansa-group-booking/">Lufthansa airlines group travel</TextLink> may have an opportunity to move to
                 Business Class, depending on their booking class and flight availability. The possible upgrade methods
                 available are cash payment, Miles &amp; More programme, ongoing special offers.
               </p>

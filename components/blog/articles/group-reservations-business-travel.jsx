@@ -9,7 +9,7 @@ export default function ArticleGroupReservationsBusinessTravel() {
       <p>Individual travel arrangements require handling everything separately, which increases the chances of confusion and mistakes. Making a United Airlines group booking with a dedicated agent like Travelogroup brings the whole booking under a single PNR. This sorted reservation system removes unnecessary administrative work, allowing you to track your whole booking at once.</p>
       <h2>3. Flexible Booking</h2>
       <p>Business plans come with uncertainties and can change at short notice &ndash; rescheduled meetings, changes in member details or other last-minute changes can occur.</p>
-      <p>Group reservations offer flexibility in group travel arrangements, subject to the airline, route or destination. This helps businesses manage unexpected changes more effectively while keeping travel plans organised.</p>
+      <p><a href="/group-booking/united-airlines-group-booking/">United Airlines group travel</a> booking offers flexibility in group travel arrangements subject to the aircraft, route or destination. This helps businesses manage unexpected changes more effectively while keeping travel plans organised.</p>
       <h2>4. Better Coordination</h2>
       <p>When employees or business partners travel together, coordinating travel schedules becomes much easier. Group reservations help businesses keep team members on similar travel arrangements, reducing management gaps and making it easier to plan meetings, events, and exhibitions.</p>
       <p>This is particularly useful when teams are travelling for conferences, corporate events, training programmes, or important business meetings.</p>

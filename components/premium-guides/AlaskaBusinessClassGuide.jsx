@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -163,7 +164,7 @@ export default function AlaskaBusinessClassGuide({ lead, sidebar }) {
             <Reveal className="mt-10">
               <h2 className={H2}>How to Upgrade from Economy to Business Class on Alaska Airlines</h2>
               <p className="mt-6">
-                Passengers who have already booked Alaska Airlines group travel in economy class and are willing to upgrade
+                Passengers who have already booked <TextLink href="/group-booking/alaska-airlines-group-booking/">Alaska Airlines group travel</TextLink> in economy class and are willing to upgrade
                 to a higher cabin have the following options, subject to airline conditions and availability of seats.
               </p>
               <Items items={upgrades} />

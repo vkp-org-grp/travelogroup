@@ -3,6 +3,7 @@ import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
+import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
@@ -14,6 +15,7 @@ const hero = {
 const whoWeHelp = {
   label: 'The details',
   heading: 'How New Year Group Bookings Work',
+  imageAfter: 0, // the page image (data/pageImages.js) goes below this paragraph
   paragraphs: [
     'Group travel generally involves more than just picking a destination. You’re likely to have people coming from all over the place with all sorts of bags and all sorts of return dates.',
     'With a New Year group flight booking for 10 people, you can discuss your travel requirements in one place. Our team can look at the airline options and can advise you on the booking process.',
@@ -163,7 +165,7 @@ export default function NewYearGuide({ lead, sidebar }) {
           <Reveal className="mt-10">
             <h3>When Plans Come Together Late</h3>
             <p>
-              Sometimes a New Year group trip only comes up a few weeks before you actually go. You can still enquire about
+              Sometimes the <TextLink href="/">New Year Group Flight Deals</TextLink> trip only comes up a few weeks before you actually go. You can still enquire about
               last-minute New Year group airline tickets (although of course availability will be very limited on busy
               dates).
             </p>

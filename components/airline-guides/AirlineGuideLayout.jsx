@@ -171,6 +171,10 @@ export default function AirlineGuideLayout({
                   <div className="mb-10">
                     <h2 className={`${H2} mt-4`}>{guideIntro.heading}</h2>
                     <p className="mt-6">{b(guideIntro.body)}</p>
+                    {guideIntro.image && (
+                      // same 40px gap above and below (the wrapper's mb-10)
+                      <img {...guideIntro.image} loading="lazy" decoding="async" className="mt-10 h-auto w-full rounded-2xl shadow-card" />
+                    )}
                   </div>
                 )}
                 <h2 className={guideLabel && !guideIntro ? `${H2} mt-4` : H2}>{why.heading}</h2>

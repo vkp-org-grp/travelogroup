@@ -81,7 +81,10 @@ export default function ItaGroupGuide({ lead, sidebar, guideIntro }) {
               areas of Milan and the historic streets of Rome. The network of ITA Airways serves Italy’s domestic,
               European and international destinations with Rome Fiumicino as its main hub.
             </p>
-            <p>
+            {guideIntro?.image && (
+              <img {...guideIntro.image} loading="lazy" decoding="async" className="mt-10 h-auto w-full rounded-2xl shadow-card" />
+            )}
+            <p className={guideIntro?.image ? 'mt-10' : 'mt-4'}>
               ITA Airways group booking provides a specialised solution to manage the needs of group passengers if they
               belong to a specific category. Travelogroup can help with flight enquiries, quotations and itinerary
               booking coordination, helping groups plan their travels around their travel dates and destination.

@@ -8,6 +8,7 @@ import { site } from '@/data/site';
 const hero = {
   label: 'Faith-based group travel',
   title: 'Religious Group Flight Deals for Your Next Gathering',
+  titleLinks: [['Group Flight', '/']],
   body: 'A shared journey can bring your congregation much closer. It makes a difference whether you’re going to a holy place or to a conference; getting everyone there is the key. Travelogroup assists churches and faith-based groups with their flight bookings. Let us know about your trip and number of passengers.',
 };
 

@@ -1,4 +1,5 @@
 import AirlineGuideLayout from './AirlineGuideLayout';
+import TextLink from '@/components/TextLink';
 
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(Alaska Airlines group (?:travel|flights|booking|reservations))\b/gi;
@@ -75,7 +76,7 @@ const terms = (
     <div>
       <h3>Baggage Allowances</h3>
       <p>
-        You can connect with our team to go through Alaska Airlines&apos; baggage guidelines prior to departure to
+        Passengers travelling in <TextLink href="/premium-class/alaska-airlines-business-class/">Alaska Airlines Business Class</TextLink> flights are typically entitled to a higher baggage allowance than those flying in Economy. You can connect with our team to go through Alaska Airlines&apos; baggage guidelines prior to departure to
         avoid last-minute complications at the airport.
       </p>
       <p>

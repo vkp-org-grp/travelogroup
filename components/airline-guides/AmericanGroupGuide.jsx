@@ -1,4 +1,5 @@
 import AirlineGuideLayout from './AirlineGuideLayout';
+import TextLink from '@/components/TextLink';
 
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(American Airlines group (?:travel|booking|flight bookings))\b/gi;
@@ -102,7 +103,7 @@ const terms = (
     <div>
       <h3>4. Baggage Allowances</h3>
       <p>
-        For <strong>American Airlines group travel</strong>, baggage allowance may depend on the route and airline policies. For a
+        For <strong>American Airlines group travel</strong>, baggage allowance may depend on the route and airline policies. Passengers traveling in <TextLink href="/premium-class/american-airlines-business-class/">American Airlines Business Class</TextLink> Flights are offered a generous allowance in terms of baggage. For a
         smooth check-in experience, check the baggage restrictions with the group travel agent beforehand.
       </p>
     </div>
