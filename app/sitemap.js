@@ -5,63 +5,42 @@ import { deals } from '@/data/deals';
 import { destinations } from '@/data/destinations';
 import { getAllPosts } from '@/lib/blog';
 
+// Follows Google's sitemap guidelines: absolute canonical URLs with an accurate <lastmod>.
+// Google ignores <priority> and <changefreq>, so they are left out.
+//
+// Google only trusts <lastmod> while it is true: change a date here when that page's text, links or
+// structured data change (not for styling). Blog posts use `modified` from data/blogPosts.js.
+const CONTENT_UPDATED = '2026-12-10'; // home, about, contact, group booking, premium class, deals
+const DESTINATIONS_UPDATED = '2026-09-06';
+const LEGAL_UPDATED = '2026-11-26';
+
 export default function sitemap() {
-  const now = new Date();
-
-  const staticRoutes = [
-    { url: '/', priority: 1 },
-    { url: '/about', priority: 0.7 },
-    { url: '/contact', priority: 0.6 },
-    { url: '/group-booking', priority: 0.9 },
-    { url: '/premium-class', priority: 0.8 },
-    { url: '/deals', priority: 0.8 },
-    { url: '/destinations', priority: 0.7 },
-    { url: '/blog', priority: 0.7 },
-    { url: '/privacy-policy', priority: 0.3 },
-    { url: '/refund-policy', priority: 0.3 },
-    { url: '/terms-condition', priority: 0.3 },
-  ].map((r) => ({
-    url: r.url === '/' ? `${site.url}/` : `${site.url}${r.url}/`,
-    lastModified: now,
-    priority: r.priority,
-  }));
-
-  const airlineRoutes = airlines.map((a) => ({
-    url: `${site.url}/group-booking/${a.slug}/`,
-    lastModified: now,
-    priority: 0.8,
-  }));
-
-  const businessRoutes = businessClass.map((b) => ({
-    url: `${site.url}/premium-class/${b.slug}/`,
-    lastModified: now,
-    priority: 0.7,
-  }));
-
-  const dealRoutes = deals.map((d) => ({
-    url: `${site.url}/deals/${d.slug}/`,
-    lastModified: now,
-    priority: 0.6,
-  }));
-
-  const destinationRoutes = destinations.map((d) => ({
-    url: `${site.url}/destinations/${d.slug}/`,
-    lastModified: now,
-    priority: 0.6,
-  }));
-
-  const blogRoutes = getAllPosts().map((p) => ({
-    url: `${site.url}/blog/${p.slug}/`,
-    lastModified: p.modified ? new Date(p.modified) : now,
-    priority: 0.6,
-  }));
+  const page = (path, lastModified) => ({ url: `${site.url}${path}`, lastModified });
+  const posts = getAllPosts();
+  const latestPost = posts.map((p) => p.modified).sort().at(-1);
 
   return [
-    ...staticRoutes,
-    ...airlineRoutes,
-    ...businessRoutes,
-    ...dealRoutes,
-    ...destinationRoutes,
-    ...blogRoutes,
+    page('/', CONTENT_UPDATED),
+    page('/about/', CONTENT_UPDATED),
+    page('/contact/', CONTENT_UPDATED),
+
+    page('/group-booking/', CONTENT_UPDATED),
+    ...airlines.map((a) => page(`/group-booking/${a.slug}/`, CONTENT_UPDATED)),
+
+    page('/premium-class/', CONTENT_UPDATED),
+    ...businessClass.map((b) => page(`/premium-class/${b.slug}/`, CONTENT_UPDATED)),
+
+    page('/deals/', CONTENT_UPDATED),
+    ...deals.map((d) => page(`/deals/${d.slug}/`, CONTENT_UPDATED)),
+
+    page('/destinations/', DESTINATIONS_UPDATED),
+    ...destinations.map((d) => page(`/destinations/${d.slug}/`, DESTINATIONS_UPDATED)),
+
+    page('/blog/', latestPost),
+    ...posts.map((p) => page(`/blog/${p.slug}/`, p.modified)),
+
+    page('/privacy-policy/', LEGAL_UPDATED),
+    page('/refund-policy/', LEGAL_UPDATED),
+    page('/terms-condition/', LEGAL_UPDATED),
   ];
 }
