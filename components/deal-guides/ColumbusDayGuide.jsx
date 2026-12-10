@@ -69,20 +69,8 @@ const faqs = [
 ];
 
 export default function ColumbusDayGuide({ lead, sidebar }) {
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(([q, a]) => ({
-      '@type': 'Question',
-      name: q.replace(/^\d+\.\s*/, ''),
-      acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-
       <GuideSplit lead={lead} sidebar={sidebar}>
       <section className="bg-paper py-20">
         <div className={`wrap ${BODY}`}>

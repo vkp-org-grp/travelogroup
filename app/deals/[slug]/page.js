@@ -23,10 +23,10 @@ import { deals, getDeal } from '@/data/deals';
 import { getSeoMeta } from '@/data/seoMeta';
 import MovedIntro from '@/components/MovedIntro';
 import { linkText } from '@/components/TextLink';
-import { getBreadcrumb, BreadcrumbJsonLd } from '@/components/Breadcrumbs';
+import { getBreadcrumb } from '@/components/Breadcrumbs';
 import { bannerHeadings } from '@/data/bannerHeadings';
 import { pageImages } from '@/data/pageImages';
-import PageSchema, { hasPageSchema } from '@/components/PageSchema';
+import PageSchema from '@/components/PageSchema';
 
 // Deals with their own page copy. A guide can export `hero`, `whoWeHelp` and `cta` to replace the default text.
 const customGuides = {
@@ -140,7 +140,6 @@ export default function DealPage({ params }) {
   return (
     <>
       <PageSchema path={path} />
-      {breadcrumb && !hasPageSchema(path) && <BreadcrumbJsonLd trail={breadcrumb} path={path} />}
       <PageHero
         eyebrow={hero?.label ?? d.tag}
         title={heading ?? pageTitle}

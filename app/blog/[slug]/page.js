@@ -43,25 +43,8 @@ export default function BlogPost({ params }) {
   const allPosts = getAllPosts();
   const related = allPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
 
-  const url = `${site.url}/blog/${post.slug}/`;
-
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: post.title,
-    description: post.seoDescription,
-    image: `${site.url}${post.image}`,
-    mainEntityOfPage: url,
-    author: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
-    datePublished: post.date,
-    dateModified: post.modified,
-    publisher: { '@type': 'Organization', name: site.name },
-  };
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-
       <article className="bg-navy pb-16 pt-[132px] text-white">
         <div className="wrap">
           <Link href="/blog" className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50 hover:text-white">

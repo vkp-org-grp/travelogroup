@@ -13,10 +13,10 @@ import { businessClass, getBusinessClass } from '@/data/businessClass';
 import { getAirline } from '@/data/airlines';
 import { getSeoMeta } from '@/data/seoMeta';
 import MovedIntro from '@/components/MovedIntro';
-import { getBreadcrumb, BreadcrumbJsonLd } from '@/components/Breadcrumbs';
+import { getBreadcrumb } from '@/components/Breadcrumbs';
 import { bannerHeadings } from '@/data/bannerHeadings';
 import { pageImages } from '@/data/pageImages';
-import PageSchema, { hasPageSchema } from '@/components/PageSchema';
+import PageSchema from '@/components/PageSchema';
 
 // Premium pages with their own guide copy; the rest use the shared PremiumClassGuide.
 const customGuides = {
@@ -87,7 +87,6 @@ export default function PremiumClassPage({ params }) {
   return (
     <>
       <PageSchema path={path} />
-      {breadcrumb && !hasPageSchema(path) && <BreadcrumbJsonLd trail={breadcrumb} path={path} />}
       <PageHero
         eyebrow="Premium flights"
         title={heading ?? pageTitle}

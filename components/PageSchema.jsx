@@ -6,5 +6,3 @@ export default function PageSchema({ path, data = pageSchema[path] }) {
   const json = JSON.stringify(data).replace(/</g, '\\u003c');
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />;
 }
-
-export const hasPageSchema = (path) => path in pageSchema;
