@@ -3,12 +3,12 @@ import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
-import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
   label: 'Group booking',
   title: 'Independence Day Flight Deals: Travel Together This July 4',
+  links: [['Travelogroup', '/']],
   body: `Flying with family, friends or colleagues on the 4th of July? Travelogroup is here to assist with group airfare enquiries for group holidays, reunions and summer trips. Call ${site.phone} to talk through your route, dates and number of passengers.`,
   meta: [
     ['Holiday', 'United States Independence Day'],
@@ -191,7 +191,7 @@ export default function IndependenceDayGuide({ lead, sidebar }) {
         <div className="wrap">
           <Reveal>
             <p className="eyebrow">Who we help</p>
-            <h2 className={`${H2} mt-4`}>Group Travel for Different <TextLink href="/">Independence Day Plans</TextLink></h2>
+            <h2 className={`${H2} mt-4`}>Group Travel for Different Independence Day Plans</h2>
           </Reveal>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {audiences.map(([title, text], i) => (

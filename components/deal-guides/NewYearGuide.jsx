@@ -8,6 +8,7 @@ import TextLink from '@/components/TextLink';
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
   title: 'New Year Group Flight Deals for Your Celebration',
+  links: [['Travelogroup', '/']],
   body: 'New Year plans always begin with the question of where we are going to be celebrating. A few friends may be keen to watch the countdown. A family may be on the move to spend the holidays with their relatives. Some of the staff may be planning a break after a very busy year. Getting everyone on the same flight can be a bit of a job. Travelogroup can help groups out with their flight options for their New Year getaways. Whether you are flying across the country or flying abroad, we can help you to book.',
 };
 
@@ -157,7 +158,7 @@ export default function NewYearGuide({ lead, sidebar }) {
             <h3>Corporate Group Travel</h3>
             <p>Companies can also arrange year-end get-togethers, team breaks or travel for staff attending the event.</p>
             <p>
-              Corporate group flights in the new year can have different departure points and different return schedules.
+              <TextLink href="/deals/corporate-flight-booking-deals/">Corporate group flights</TextLink> in the new year can have different departure points and different return schedules.
               It’s all down to keeping that information in order so the booking process can go as smoothly as possible.
             </p>
           </Reveal>
@@ -165,7 +166,7 @@ export default function NewYearGuide({ lead, sidebar }) {
           <Reveal className="mt-10">
             <h3>When Plans Come Together Late</h3>
             <p>
-              Sometimes the <TextLink href="/">New Year Group Flight Deals</TextLink> trip only comes up a few weeks before you actually go. You can still enquire about
+              Sometimes the New Year Group Flight Deals trip only comes up a few weeks before you actually go. You can still enquire about
               last-minute New Year group airline tickets (although of course availability will be very limited on busy
               dates).
             </p>

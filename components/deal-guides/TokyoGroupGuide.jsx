@@ -94,7 +94,7 @@ export default function TokyoGroupGuide({ lead, sidebar }) {
                 the co-ordination of schedules, budgets and passenger details.
               </p>
               <p>
-                Travelogroup can help with <TextLink href="/deals/tokyo-group-deals/">Tokyo Group flight bookings</TextLink> by comparing the routes and arranging the booking
+                Travelogroup can help with Tokyo Group flight bookings by comparing the routes and arranging the booking
                 details. For Tokyo Group travel packages, just let us know your wider plans. Flights and land services can
                 be with separate providers and will have separate costs, so be sure to check what is included in each quote.
               </p>
@@ -109,7 +109,7 @@ export default function TokyoGroupGuide({ lead, sidebar }) {
               </p>
               <p>
                 For Tokyo Group tickets, you need to provide a passenger estimate and confirm that everyone is travelling on
-                the same dates. You also need to know how long the fare is held for and when the names are due. Group fares
+                the same dates. You also need to know how long the fare is held for and when the names are due. <TextLink href="/">Group fares</TextLink>
                 are not necessarily cheaper than individual tickets.
               </p>
             </Reveal>

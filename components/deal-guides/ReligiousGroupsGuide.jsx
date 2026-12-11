@@ -2,13 +2,13 @@ import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
+import TextLink from '@/components/TextLink';
 import { site } from '@/data/site';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
   label: 'Faith-based group travel',
   title: 'Religious Group Flight Deals for Your Next Gathering',
-  titleLinks: [['Group Flight', '/']],
   body: 'A shared journey can bring your congregation much closer. It makes a difference whether you’re going to a holy place or to a conference; getting everyone there is the key. Travelogroup assists churches and faith-based groups with their flight bookings. Let us know about your trip and number of passengers.',
 };
 
@@ -187,7 +187,7 @@ export default function ReligiousGroupsGuide({ lead, sidebar }) {
                   prior to registration.
                 </p>
                 <p>
-                  Travelogroup can help with group flight enquiries. Just give us the conference venue and the expected
+                  <TextLink href="/">Travelogroup can help with group flight</TextLink> enquiries. Just give us the conference venue and the expected
                   arrival date.
                 </p>
               </div>

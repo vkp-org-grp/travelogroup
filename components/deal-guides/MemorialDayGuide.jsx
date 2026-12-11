@@ -118,7 +118,7 @@ export default function MemorialDayGuide({ lead, sidebar }) {
               ))}
             </ul>
             <p className="mt-4">
-              These steps will help you evaluate <TextLink href="/group-booking/">group flight deals</TextLink> without necessarily just going for the lowest
+              These steps will help you evaluate <TextLink href="/">group flight deals</TextLink> without necessarily just going for the lowest
               advertised price.
             </p>
           </Reveal>

@@ -94,7 +94,7 @@ export default function BlackFridayGuide({ lead, sidebar }) {
                 come into it.
               </p>
               <p>
-                <TextLink href="/contact/">Travelogroup</TextLink> can help with flight enquiries, group bookings and itinerary comparisons. Just let us know your
+                Travelogroup can help with flight enquiries, group bookings and itinerary comparisons. Just let us know your
                 destination, dates and number of passengers and a specialist will look at the options available for your
                 group. For larger groups you can ask whether it’s a requirement that everyone travels on the same flight and
                 whether the airline will hold seats in the meantime. That will in turn affect how quickly your organiser
@@ -109,9 +109,9 @@ export default function BlackFridayGuide({ lead, sidebar }) {
                 airlines, routes, schedules and fares.
               </p>
               <p>
-                Travellers looking at <TextLink href="/group-booking/delta-airlines-group-booking/">Delta</TextLink> Black Friday flight deals should check the eligible routes, dates and fare
+                Travellers looking at Delta Black Friday flight deals should check the eligible routes, dates and fare
                 conditions. A promotional fare may be subject to restrictions and may not be applicable to all passengers.
-                The same applies to Black Friday flight deals found via American Airlines searches (i.e. they may only show
+                The same applies to Black Friday flight deals found via <TextLink href="/group-booking/american-airlines-group-booking/">American Airlines</TextLink> searches (i.e. they may only show
                 selected fares and not a discount on every route). Always check the final price prior to payment. Be sure to
                 read the written quote thoroughly and keep a copy of the confirmed itinerary for each traveller prior to
                 payment.
@@ -175,7 +175,7 @@ export default function BlackFridayGuide({ lead, sidebar }) {
                 inventory.
               </p>
               <p>
-                If you’re planning a group trip during the Black Friday Flight Deals, just request a quote with your
+                If you’re <TextLink href="/">planning a group trip</TextLink> during the Black Friday Flight Deals, just request a quote with your
                 destination, dates and number of passengers. You can then compare the options and go ahead and confirm when
                 the terms are right for your group.
               </p>

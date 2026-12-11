@@ -3,12 +3,12 @@ import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
-import TextLink from '@/components/TextLink';
 
 // Banner (page header) text: replaces the deal-data text for this page.
 const hero = {
   label: 'Corporate group travel',
   title: 'Corporate Flight Booking Deals That Fit Your Business Schedule',
+  links: [['Travelogroup', '/']],
   body: 'When a company sends a group on a trip, the booking has to be carefully coordinated, as everyone is likely to have a meeting to attend, a client to visit, or an event to get to. The travel co-ordinator will be dealing with the back end of all this: flight times, passenger names, baggage, return dates and so on. Travelogroup assists businesses with arranging group air travel for groups of 10 or more. Whether it’s for a conference or for a visit to another office, we can help you look at the flight options for that trip.',
 };
 
@@ -72,7 +72,7 @@ export default function CorporateFlightGuide({ lead, sidebar }) {
               time and planning.
             </p>
             <p>
-              If you’re enquiring about <TextLink href="/group-booking/united-airlines-group-booking/">Corporate Flight Booking Deals</TextLink>, then just let us know your destination, your dates
+              If you’re enquiring about Corporate Flight Booking Deals, then just let us know your destination, your dates
               and your group size. Our team will then look at the available airline options.
             </p>
             <p>

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
+import TextLink from '@/components/TextLink';
 import { site } from '@/data/site';
 
 // Banner (page header) text: replaces the deal-data text for this page.
@@ -149,7 +150,7 @@ export default function LabourDayGuide({ lead, sidebar }) {
             </p>
             <p>
               When you’re booking flights for families, be mindful of arrival times, baggage and the location of the hotel.
-              If you’re booking for a group of 10 or more, then make sure that compatible dates are available.
+              If you’re <TextLink href="/">booking for a group of 10 or more</TextLink>, then make sure that compatible dates are available.
             </p>
           </Reveal>
 

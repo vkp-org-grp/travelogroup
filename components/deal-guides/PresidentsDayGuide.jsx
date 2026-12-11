@@ -113,7 +113,7 @@ export default function PresidentsDayGuide({ lead, sidebar }) {
               lead you to some useful weekend flight deals.
             </p>
             <p>
-              For the <TextLink href="/deals/martin-luther-king-weekend-travel-deals/">discounted Presidents Day flights</TextLink>, check whether the fare includes carry-on bags, checked baggage
+              For the discounted Presidents Day flights, check whether the fare includes carry-on bags, checked baggage
               and seat selection. Always look at the total checkout price, not just the advertised price.
             </p>
           </Reveal>
@@ -132,7 +132,7 @@ export default function PresidentsDayGuide({ lead, sidebar }) {
             </p>
             <p>
               When you’re booking group flights for Presidents Day, please provide the route, preferred times and cabin
-              requirements. Group fares may have separate payment deadlines, name rules and change conditions. They are
+              requirements. <TextLink href="/">Group fares</TextLink> may have separate payment deadlines, name rules and change conditions. They are
               not necessarily more affordable than individual tickets, so you need to look at the total cost before you
               accept any offer.
             </p>

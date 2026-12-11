@@ -127,7 +127,7 @@ export default function MartinLutherKingGuide({ lead, sidebar }) {
                 travel is feasible.
               </p>
               <p>
-                Flex is useful when checking out the <TextLink href="/deals/martin-luther-king-weekend-travel-deals/">Last Minute MLK Weekend travel deals</TextLink>. By the time you’re at the point
+                Flex is useful when checking out the Last Minute MLK Weekend travel deals. By the time you’re at the point
                 of departure, you may have very few options and prices can of course vary. Share with us any acceptable
                 alternatives so that a specialist can then check availability. Fares and seats are not guaranteed until you
                 receive your booking confirmation.

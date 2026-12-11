@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
+import TextLink from '@/components/TextLink';
 import { site } from '@/data/site';
 
 // Banner (page header) text: replaces the deal-data text for this page.
@@ -152,7 +153,7 @@ export default function ColumbusDayGuide({ lead, sidebar }) {
               </table>
             </div>
             <p className="mt-6">
-              Ask about group airfare discounts and compare the full quotation against individual ticket prices prior to
+              Ask about <TextLink href="/">group airfare discounts</TextLink> and compare the full quotation against individual ticket prices prior to
               making up your mind.
             </p>
           </Reveal>

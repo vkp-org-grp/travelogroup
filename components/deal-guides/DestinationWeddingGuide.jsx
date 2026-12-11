@@ -1,4 +1,4 @@
-import { linkText } from '@/components/TextLink';
+import TextLink from '@/components/TextLink';
 import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
@@ -198,7 +198,7 @@ export default function DestinationWeddingGuide({ lead, sidebar }) {
                   and availability. Airline conditions and available seats determine the quotation.
                 </p>
                 <p>
-                  Get in touch with Travelogroup to discuss your travel requirements, as they can advise you on the
+                  <TextLink href="/contact/">Get in touch with Travelogroup</TextLink> to discuss your travel requirements, as they can advise you on the
                   available booking options.
                 </p>
               </div>
@@ -253,7 +253,7 @@ export default function DestinationWeddingGuide({ lead, sidebar }) {
             <div className="mt-8 space-y-6">
               {faqs.map(([q, a]) => (
                 <div key={q}>
-                  <h3>{linkText(q, [['destination wedding packages', '/']])}</h3>
+                  <h3>{q}</h3>
                   <p>{a}</p>
                 </div>
               ))}
