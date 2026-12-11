@@ -109,7 +109,7 @@ export default function TokyoGroupGuide({ lead, sidebar }) {
               </p>
               <p>
                 For Tokyo Group tickets, you need to provide a passenger estimate and confirm that everyone is travelling on
-                the same dates. You also need to know how long the fare is held for and when the names are due. <TextLink href="/">Group fares</TextLink>
+                the same dates. You also need to know how long the fare is held for and when the names are due. <TextLink href="/">Group fares</TextLink>{' '}
                 are not necessarily cheaper than individual tickets.
               </p>
             </Reveal>
