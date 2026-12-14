@@ -10,6 +10,15 @@ import { homeFaqs } from '@/data/content';
 import PageSchema from '@/components/PageSchema';
 import pageSchema from '@/data/pageSchema.json';
 
+// Bing site verification, home page only. A page's `verification` replaces the layout's,
+// so the Google code from app/layout.js is repeated here.
+export const metadata = {
+  verification: {
+    google: 'eI5w84KxJ3jc1cq46ONo-d6TJd8NEkDRYBOXPXuqhTY',
+    other: { 'msvalidate.01': 'CE5A481DBEF3FD80BAD9EF19A3E58088' },
+  },
+};
+
 // The FAQ entry is built from the questions shown on the page, so the two cannot drift apart.
 const schema = {
   ...pageSchema['/'],

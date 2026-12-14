@@ -7,6 +7,12 @@ import AmericanBusinessClassGuide from '@/components/premium-guides/AmericanBusi
 import LufthansaBusinessClassGuide from '@/components/premium-guides/LufthansaBusinessClassGuide';
 import AlaskaBusinessClassGuide from '@/components/premium-guides/AlaskaBusinessClassGuide';
 import DeltaBusinessClassGuide from '@/components/premium-guides/DeltaBusinessClassGuide';
+import AeromexicoBusinessClassGuide from '@/components/premium-guides/AeromexicoBusinessClassGuide';
+import BritishAirwaysBusinessClassGuide from '@/components/premium-guides/BritishAirwaysBusinessClassGuide';
+import EmiratesBusinessClassGuide from '@/components/premium-guides/EmiratesBusinessClassGuide';
+import KlmBusinessClassGuide from '@/components/premium-guides/KlmBusinessClassGuide';
+import AirFranceBusinessClassGuide from '@/components/premium-guides/AirFranceBusinessClassGuide';
+import TurkishBusinessClassGuide from '@/components/premium-guides/TurkishBusinessClassGuide';
 import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';
 import { businessClass, getBusinessClass } from '@/data/businessClass';
@@ -25,6 +31,12 @@ const customGuides = {
   'american-airlines-business-class': AmericanBusinessClassGuide,
   'alaska-airlines-business-class': AlaskaBusinessClassGuide,
   'lufthansa-airlines-business-class': LufthansaBusinessClassGuide,
+  'aeromexico-business-class': AeromexicoBusinessClassGuide,
+  'british-airways-business-class': BritishAirwaysBusinessClassGuide,
+  'emirates-business-class': EmiratesBusinessClassGuide,
+  'klm-airlines-business-class': KlmBusinessClassGuide,
+  'air-france-business-class': AirFranceBusinessClassGuide,
+  'turkish-airlines-business-class': TurkishBusinessClassGuide,
 };
 
 export function generateStaticParams() {
@@ -54,12 +66,17 @@ export default function PremiumClassPage({ params }) {
   const heading = bannerHeadings[b.slug];
   const breadcrumb = heading && getBreadcrumb('Premium Class', '/premium-class/', heading);
 
+  // A guide may set its own banner label, title and text, the features label, heading and note,
+  // the form title, content above the features, and the intro under them (or hide it).
+  const hero = CustomGuide?.hero;
+
   const path = `/premium-class/${b.slug}/`;
 
   const leadBlock = (
     <>
-            <p className="eyebrow">What&apos;s included</p>
-            <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">Cabin features</h2>
+            {CustomGuide?.topContent?.(pageImages[b.slug])}
+            <p className="eyebrow">{CustomGuide?.featuresLabel ?? 'What’s included'}</p>
+            <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">{CustomGuide?.featuresHeading ?? 'Cabin features'}</h2>
             <ul className="mt-8 space-y-4">
               {b.features.map((f) => (
                 <li key={f} className="flex items-start gap-3">
@@ -70,6 +87,9 @@ export default function PremiumClassPage({ params }) {
                 </li>
               ))}
             </ul>
+            {CustomGuide?.featuresNote && (
+              <p className="mt-8 max-w-[64ch] text-[16px] leading-relaxed text-navy/70">{CustomGuide.featuresNote}</p>
+            )}
             {airline && (
               <p className="mt-8 text-sm text-navy/55">
                 Looking for standard group Economy on {b.name} instead?{' '}
@@ -79,20 +99,19 @@ export default function PremiumClassPage({ params }) {
                 .
               </p>
             )}
-            {heading && <MovedIntro heading={pageTitle} body={b.highlight} image={pageImages[b.slug]} />}
+            {heading && !CustomGuide?.hideIntro && <MovedIntro heading={CustomGuide?.introHeading ?? pageTitle} body={b.highlight} image={pageImages[b.slug]} />}
     </>
   );
-  const formBlock = <SearchWidget compact title={`Get ${/^(?!uni)[aeiou]/i.test(b.cabin) ? 'an' : 'a'} ${b.cabin} group quote`} />;
+  const formBlock = <SearchWidget compact title={CustomGuide?.formTitle ?? `Get ${/^(?!uni)[aeiou]/i.test(b.cabin) ? 'an' : 'a'} ${b.cabin} group quote`} />;
 
   return (
     <>
       <PageSchema path={path} />
       <PageHero
-        eyebrow="Premium flights"
-        title={heading ?? pageTitle}
+        eyebrow={hero?.eyebrow ?? 'Premium flights'}
+        title={hero?.title ?? heading ?? pageTitle}
         breadcrumb={breadcrumb}
-        body={heading ? '' : b.highlight}
-        img={b.img}
+        body={hero?.body ?? (heading ? '' : b.highlight)}
       />
 
       {CustomGuide ? <CustomGuide lead={leadBlock} sidebar={formBlock} /> : <PremiumClassGuide lead={leadBlock} sidebar={formBlock} />}

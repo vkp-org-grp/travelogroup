@@ -123,7 +123,6 @@ export default function AirlinePage({ params }) {
         title={heading ?? pageTitle}
         breadcrumb={breadcrumb}
         body={heading ? '' : pageBody}
-        img={a.img}
       />
 
       {CustomGuide ? (

@@ -1,6 +1,72 @@
 // Content image per page, keyed by page slug. Shown under the page's intro paragraph.
 // Files live in public/images/; width and height are the file's real size (reserves space while loading).
 export const pageImages = {
+  'thanksgiving-day-flights': {
+    src: '/images/thanksgiving-day-group-flights.webp',
+    alt: 'Multi-generational family in autumn sweaters walking with luggage through an airport terminal for Thanksgiving Day group flights',
+    width: 2100,
+    height: 1080,
+  },
+  'veterans-day-flight-deals': {
+    src: '/images/veterans-day-group-flights.webp',
+    alt: 'Group of veterans walking together with duffle bags and rolling luggage in an airport terminal for Veterans Day group flights',
+    width: 2100,
+    height: 1080,
+  },
+  'large-exhibitions-deals': {
+    src: '/images/exhibition-group-flight-booking.webp',
+    alt: 'Trade show and exhibition attendees wearing lanyards with poster tubes and rolling luggage in an airport terminal for exhibition group flight booking',
+    width: 2100,
+    height: 1080,
+  },
+  'upgraded-cabin-deals': {
+    src: '/images/group-cabin-upgrade-flight-deals.webp',
+    alt: 'Spacious dark navy two-by-two upgraded premium cabin seats with pillows and blankets for group cabin upgrade flight deals',
+    width: 2100,
+    height: 1080,
+  },
+  'sports-group-deals': {
+    src: '/images/sports-team-group-flight-booking.webp',
+    alt: 'Sports team athletes and coach in matching navy tracksuits walking with duffle bags through an airport terminal for sports team group flight booking',
+    width: 2100,
+    height: 1080,
+  },
+  'turkish-airlines-business-class': {
+    src: '/images/turkish-airlines-business-class.webp',
+    alt: 'Luxury cream quilted leather and walnut wood Turkish Airlines Business Class private suite with flight map display and tablet',
+    width: 2100,
+    height: 1080,
+  },
+  'klm-airlines-business-class': {
+    src: '/images/klm-royal-dutch-airlines-business-class.webp',
+    alt: 'Commercial passenger aircraft parked at an airport boarding gate in daylight for KLM Royal Dutch Airlines Business Class travel',
+    width: 2100,
+    height: 1080,
+  },
+  'emirates-business-class': {
+    src: '/images/emirates-business-class-flights.webp',
+    alt: 'Widebody commercial aircraft parked at an international airport terminal jetbridge at sunset for Emirates Business Class flights',
+    width: 2100,
+    height: 1080,
+  },
+  'british-airways-business-class': {
+    src: '/images/british-airways-business-class-flights.webp',
+    alt: 'Private navy and walnut wood British Airways Business Class suite featuring a flight map display, coffee, and reclining seat',
+    width: 2100,
+    height: 1080,
+  },
+  'air-france-business-class': {
+    src: '/images/air-france-business-class-flights.webp',
+    alt: 'Cabin crew in dark navy uniforms and silk scarves welcoming a passenger at the aircraft boarding door for Air France Business Class flights',
+    width: 2100,
+    height: 1080,
+  },
+  'aeromexico-business-class': {
+    src: '/images/aeromexico-business-class-flights.webp',
+    alt: 'Luxury cream leather executive cabin seats with wood dining tables and floral arrangement for Aeromexico Business Class flights',
+    width: 2100,
+    height: 1080,
+  },
   'united-airlines-group-booking': {
     src: '/images/united-airlines-group-booking-passengers-boarding.webp',
     alt: 'Group of ten travelers with rolling luggage walking across the tarmac to board a United Airlines group flight',

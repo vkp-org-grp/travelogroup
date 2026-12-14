@@ -82,6 +82,24 @@ const seo = {
     title: 'Lufthansa Airlines Business Class Flights - Review & Support',
     keywords: 'Lufthansa Airlines Business Class Flights, lufthansa airlines business class seats, Lufthansa Corporate Flight Booking, Lufthansa Business Class Tickets for Groups',
   },
+  'aeromexico-business-class': {
+    title: 'Aeromexico Business Class Flights & Deals - Travelogroup',
+  },
+  'british-airways-business-class': {
+    title: 'British Airways Business Class Flights | 777 & A380',
+  },
+  'emirates-business-class': {
+    title: 'Flight Emirates Business Class - Booking Process',
+  },
+  'klm-airlines-business-class': {
+    title: 'KLM Royal Dutch Airlines Business Class - Tickets & Deals',
+  },
+  'air-france-business-class': {
+    title: 'Air France A350 Business Class Flights - Support & Offers',
+  },
+  'turkish-airlines-business-class': {
+    title: 'Turkish Airlines Business Class Flights - Review & Offers',
+  },
   'delta-airlines-business-class': {
     title: 'Delta Air Lines Business Class Flights & Tickets',
     keywords: 'Delta Airlines Business Class Flights, Delta Business Class seats, Delta One Business Class Seats, Delta Airlines Business Class Deals, Delta Corporate Flight Booking & Deals, Business Class booking for corporate travel, Delta Business Class Group Booking, Delta Business Class Tickets for Groups',
@@ -145,6 +163,22 @@ const seo = {
   },
   'columbus-day-flight-deals': {
     title: 'Columbus Day Group Flight Deals - Booking & Packages',
+  },
+  'large-exhibitions-deals': {
+    title: 'Exhibition Group Flight Booking - Trade Show Travel Deals',
+  },
+  'sports-group-deals': {
+    title: 'Sports Team Group Flight Booking - Airfare Tickets',
+    keywords: 'Sports Team Group Flight Booking, Sports Event Travel Deals, Special sports travel flight offers, Sports Group Flight Deals, Group Flights for Sports Clubs, Group flights for Sport events',
+  },
+  'upgraded-cabin-deals': {
+    title: 'Group Cabin Upgrade Deals - Travelogroup',
+  },
+  'veterans-day-flight-deals': {
+    title: 'Veterans Day Group Flights Deals & Discount Offers',
+  },
+  'thanksgiving-day-flights': {
+    title: 'Thanksgiving Day Group Flights - Tours Packages',
   },
 };
 

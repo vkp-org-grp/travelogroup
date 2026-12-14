@@ -154,6 +154,61 @@ export const deals = [
       'Ask about flexible name changes on the booking, since final guest counts often shift closer to the wedding',
     ],
   },
+  {
+    slug: 'large-exhibitions-deals',
+    name: 'Large Exhibitions Deals',
+    tag: 'Corporate',
+    summary: 'Group fares for exhibitors, staff and attendees travelling to trade shows and exhibitions.',
+    body: 'Large shows bring exhibitors, booth teams, company staff and attendees into one city, often within a tight travel window. A group request keeps the routes, dates and passenger details in one place.',
+    tips: [
+      'Confirm the exhibition move-in and move-out dates prior to selecting your flights',
+      'Request options as soon as the event dates and size of the delegation are known',
+    ],
+  },
+  {
+    slug: 'sports-group-deals',
+    name: 'Sports Group Deals',
+    tag: 'Sports',
+    summary: 'Group fares for teams, coaches and fans travelling to tournaments, competitions and training camps.',
+    body: 'Sports travel takes in players, coaches, staff and families, along with equipment and baggage. A group request keeps the routes, dates and passenger details in one place.',
+    tips: [
+      'Confirm the sports equipment and baggage rules before you select a fare',
+      'Get the group options as soon as the tournament dates are in',
+    ],
+  },
+  {
+    slug: 'upgraded-cabin-deals',
+    name: 'Group Cabin Upgrade Deals',
+    tag: 'Premium',
+    summary: 'Compare premium cabins, fares and upgrade conditions for your group.',
+    body: 'Cabin upgrades depend on the airline, route, fare type and number of passengers. A group request keeps the routes, dates and preferred cabin in one place.',
+    tips: [
+      'Decide which passengers you are going to upgrade before you ask for prices',
+      'Check the baggage, lounge and change conditions',
+    ],
+  },
+  {
+    slug: 'veterans-day-flight-deals',
+    name: 'Veterans Day Flight Deals',
+    tag: 'Seasonal',
+    summary: 'Group flights for families, friends, colleagues and military groups travelling around Veterans Day.',
+    body: 'A group request for Veterans Day keeps the routes, dates and passenger details in one place. Fares depend on route, demand and airline availability.',
+    tips: [
+      'Confirm the number of passengers before you request fares',
+      'Check baggage rules, payment deadlines and ticket conditions',
+    ],
+  },
+  {
+    slug: 'thanksgiving-day-flights',
+    name: 'Thanksgiving Day Flights',
+    tag: 'Seasonal',
+    summary: 'Group flights for families, friends and colleagues travelling over the Thanksgiving holiday.',
+    body: 'Thanksgiving brings families and friends together, and the days around the holiday are very busy. A group request keeps the routes, dates and passenger details in one place.',
+    tips: [
+      'Set a realistic budget and confirm each traveller’s dates',
+      'Check payment deadlines and passenger name requirements',
+    ],
+  },
 ];
 
 export function getDeal(slug) {

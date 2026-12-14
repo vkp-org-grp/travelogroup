@@ -17,6 +17,11 @@ import MartinLutherKingGuide from '@/components/deal-guides/MartinLutherKingGuid
 import BlackFridayGuide from '@/components/deal-guides/BlackFridayGuide';
 import TokyoGroupGuide from '@/components/deal-guides/TokyoGroupGuide';
 import CorporateFlightGuide from '@/components/deal-guides/CorporateFlightGuide';
+import LargeExhibitionsGuide from '@/components/deal-guides/LargeExhibitionsGuide';
+import SportsGroupGuide from '@/components/deal-guides/SportsGroupGuide';
+import ThanksgivingGuide from '@/components/deal-guides/ThanksgivingGuide';
+import CabinUpgradeGuide from '@/components/deal-guides/CabinUpgradeGuide';
+import VeteransDayGuide from '@/components/deal-guides/VeteransDayGuide';
 import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';
 import { deals, getDeal } from '@/data/deals';
@@ -44,6 +49,11 @@ const customGuides = {
   'labour-day-flight-deals': LabourDayGuide,
   'new-year-flight-deals': NewYearGuide,
   'corporate-flight-booking-deals': CorporateFlightGuide,
+  'large-exhibitions-deals': LargeExhibitionsGuide,
+  'sports-group-deals': SportsGroupGuide,
+  'thanksgiving-day-flights': ThanksgivingGuide,
+  'upgraded-cabin-deals': CabinUpgradeGuide,
+  'veterans-day-flight-deals': VeteransDayGuide,
 };
 
 export function generateStaticParams() {
@@ -97,6 +107,18 @@ export default function DealPage({ params }) {
                     </Fragment>
                   ))}
                 </div>
+                {intro.list && (
+                  <ul className="mt-8 space-y-4">
+                    {intro.list.map((t) => (
+                      <li key={t} className="flex items-start gap-3">
+                        <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-sky/10 text-sky">
+                          <Check size={13} strokeWidth={3} />
+                        </span>
+                        <span className="text-[15px] leading-relaxed text-navy/70">{t}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {intro.facts && (
                   <dl className="mt-8 space-y-3">
                     {intro.facts.map(([k, v]) => (

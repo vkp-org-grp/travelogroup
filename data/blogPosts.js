@@ -2,6 +2,17 @@
 // in components/blog/articles/ (registered in its index.js).
 export const blogPosts = [
   {
+    "slug": "book-flights-with-multiple-stops",
+    "title": "A Guide to Book Flights With Multiple Stops",
+    "excerpt": "Planning a trip that includes multiple destinations can be exciting, especially when you want to explore different cities or countries in one journey…",
+    "date": "2026-12-11T10:00:00",
+    "modified": "2026-12-11T10:00:00",
+    "image": "/images/blog/2026-12-multi-city-flights.jpg",
+    "imageAlt": "Travellers checking the departure boards at an airport terminal before their flights",
+    "seoTitle": "Book Flights With Multiple Stops: Multi-City Guide",
+    "seoDescription": "Planning a multi-city group travel? Explore how to book flights with multiple stops and what to check before confirming your itinerary."
+  },
+  {
     "slug": "american-airlines-group-rates",
     "title": "Do American Airlines Offer Group Rates?",
     "excerpt": "Planning a trip consumes a lot of time and energy, especially with a big group — coordinating everyone’s travel plans, finding suitable flights and comparing airfares…",

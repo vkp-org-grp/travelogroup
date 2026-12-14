@@ -25,6 +25,12 @@ export const bannerHeadings = {
   'lufthansa-airlines-business-class': 'Lufthansa Airlines Business Class',
   'delta-airlines-business-class': 'Delta Air Lines Business Class',
   'alaska-airlines-business-class': 'Alaska Airlines Business Class Flights',
+  'aeromexico-business-class': 'Aeroméxico Airlines Business Class',
+  'british-airways-business-class': 'British Airways Business Class',
+  'emirates-business-class': 'Emirates Business Class',
+  'turkish-airlines-business-class': 'Turkish Airlines Business Class',
+  'air-france-business-class': 'Air France Business Class International Flights',
+  'klm-airlines-business-class': 'KLM Royal Dutch Airlines Business Class',
 
   // Special offers
   'christmas-flights-deals': 'Christmas Group Flights Deals',
@@ -41,4 +47,9 @@ export const bannerHeadings = {
   'independence-day-flight-deals': 'Independence Day Flight Deals',
   'labour-day-flight-deals': 'Cheap Flights Labor Day Weekend',
   'columbus-day-flight-deals': 'Columbus Day Group Flight Deals',
+  'large-exhibitions-deals': 'Large Exhibitions Deals',
+  'sports-group-deals': 'Sports Group Deals',
+  'veterans-day-flight-deals': 'Veterans Day Flight Deals',
+  'upgraded-cabin-deals': 'Group Cabin Upgrade Deals',
+  'thanksgiving-day-flights': 'Thanksgiving Day Flights',
 };
