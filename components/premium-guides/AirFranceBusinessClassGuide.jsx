@@ -13,7 +13,7 @@ const metaDescription =
   'Air France Business Class flights booking & deals, premium seats and corporate travel with Travelogroup.';
 
 const hero = {
-  body: 'Compare premium cabin comfort, services and group booking options for your next international trip.',
+  body: '',
 };
 
 const beforeDeparture = [
