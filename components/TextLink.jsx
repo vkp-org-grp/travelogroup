@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 
 // Internal link inside body text. Carries its own styles because not every content block styles links.
 export default function TextLink({ href, children }) {

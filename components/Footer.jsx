@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import Image from 'next/image';
 import { Facebook, Instagram, Linkedin, Twitter } from 'lucide-react';
 import { footerLinks, site } from '@/data/site';

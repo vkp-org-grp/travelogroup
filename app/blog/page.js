@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import PageHero from '@/components/PageHero';
 import { Reveal } from '@/components/Motion';
 import { getAllPosts } from '@/lib/blog';

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 import PageHero from '@/components/PageHero';

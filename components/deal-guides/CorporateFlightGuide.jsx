@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 import GuideSplit from '@/components/GuideSplit';

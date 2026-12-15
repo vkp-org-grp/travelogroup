@@ -1,5 +1,5 @@
 import TextLink from '@/components/TextLink';
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';

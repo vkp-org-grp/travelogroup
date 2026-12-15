@@ -1,5 +1,5 @@
 import GuideSplit from '@/components/GuideSplit';
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';

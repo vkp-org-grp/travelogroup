@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { deals } from '@/data/deals';

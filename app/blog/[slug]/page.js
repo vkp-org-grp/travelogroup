@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import { ArrowLeft } from 'lucide-react';
 import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';

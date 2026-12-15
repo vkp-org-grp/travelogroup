@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 
