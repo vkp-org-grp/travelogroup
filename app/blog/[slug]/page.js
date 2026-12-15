@@ -14,7 +14,8 @@ export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const post = getPostBySlug(params.slug);
   if (!post) return {};
   return {
@@ -35,7 +36,8 @@ function formatDate(d) {
   return new Date(d).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 }
 
-export default function BlogPost({ params }) {
+export default async function BlogPost(props) {
+  const params = await props.params;
   const post = getPostBySlug(params.slug);
   const ArticleBody = articles[params.slug];
   if (!post || !ArticleBody) notFound();

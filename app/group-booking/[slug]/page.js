@@ -52,7 +52,8 @@ export function generateStaticParams() {
   return airlines.map((a) => ({ slug: a.slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const a = getAirline(params.slug);
   if (!a) return {};
   const seo = getSeoMeta(a.slug);
@@ -69,7 +70,8 @@ export function generateMetadata({ params }) {
   };
 }
 
-export default function AirlinePage({ params }) {
+export default async function AirlinePage(props) {
+  const params = await props.params;
   const a = getAirline(params.slug);
   if (!a) notFound();
   const CustomGuide = customGuides[a.slug];

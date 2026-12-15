@@ -43,7 +43,8 @@ export function generateStaticParams() {
   return businessClass.map((b) => ({ slug: b.slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const b = getBusinessClass(params.slug);
   if (!b) return {};
   const seo = getSeoMeta(b.slug);
@@ -56,7 +57,8 @@ export function generateMetadata({ params }) {
   };
 }
 
-export default function PremiumClassPage({ params }) {
+export default async function PremiumClassPage(props) {
+  const params = await props.params;
   const b = getBusinessClass(params.slug);
   if (!b) notFound();
   const airline = b.airlineSlug ? getAirline(b.airlineSlug) : null;

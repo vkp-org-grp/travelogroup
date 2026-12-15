@@ -26,7 +26,7 @@ const validPaths = new Set([
 // Without this, an address that does not exist (/tags/anything) was first redirected (308) to
 // /tags/anything/ and only then answered 404, which Google reports as a broken redirect.
 // Now a real page without the slash is redirected, and anything else gets the 404 straight away.
-export function middleware(request) {
+export function proxy(request) {
   const { pathname } = request.nextUrl;
   const withSlash = pathname.endsWith('/') ? pathname : `${pathname}/`;
 

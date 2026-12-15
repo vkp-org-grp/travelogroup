@@ -60,7 +60,8 @@ export function generateStaticParams() {
   return deals.map((d) => ({ slug: d.slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const d = getDeal(params.slug);
   if (!d) return {};
   const seo = getSeoMeta(d.slug);
@@ -72,7 +73,8 @@ export function generateMetadata({ params }) {
   };
 }
 
-export default function DealPage({ params }) {
+export default async function DealPage(props) {
+  const params = await props.params;
   const d = getDeal(params.slug);
   if (!d) notFound();
   const CustomGuide = customGuides[d.slug];
