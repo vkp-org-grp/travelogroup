@@ -8,6 +8,15 @@ const nextConfig = {
       { protocol: 'https', hostname: 'images.unsplash.com' },
     ],
   },
+  // HSTS: tells browsers to always use https (covers www too, including its redirect)
+  async headers() {
+    return [
+      {
+        source: '/:path*',
+        headers: [{ key: 'Strict-Transport-Security', value: 'max-age=31536000' }],
+      },
+    ];
+  },
   async redirects() {
     return [
       // renamed blog articles: keep the old addresses working
@@ -26,24 +35,12 @@ const nextConfig = {
         destination: '/blog/group-reservations-business-travel/',
         permanent: true,
       },
-      // www -> non-www, same path
-      {
-        source: '/',
-        has: [{ type: 'host', value: 'www.travelogroup.com' }],
-        destination: 'https://travelogroup.com/',
-        permanent: true,
-      },
-      // files (sitemap.xml, robots.txt, images…) keep no trailing slash
+      // www -> non-www for files (sitemap.xml, robots.txt, images...); pages are handled in proxy.js,
+      // because a redirect made here does not get the HSTS header
       {
         source: '/:file(.+\\.[a-zA-Z0-9]+)',
         has: [{ type: 'host', value: 'www.travelogroup.com' }],
         destination: 'https://travelogroup.com/:file',
-        permanent: true,
-      },
-      {
-        source: '/:path+',
-        has: [{ type: 'host', value: 'www.travelogroup.com' }],
-        destination: 'https://travelogroup.com/:path+/',
         permanent: true,
       },
     ];

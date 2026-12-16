@@ -30,6 +30,10 @@ export function proxy(request) {
   const { pathname } = request.nextUrl;
   const withSlash = pathname.endsWith('/') ? pathname : `${pathname}/`;
 
+  // www -> non-www, same path
+  if (request.headers.get('host') === 'www.travelogroup.com') {
+    return NextResponse.redirect(new URL(`https://travelogroup.com${withSlash}${request.nextUrl.search}`), 308);
+  }
   if (!validPaths.has(withSlash)) {
     // renders app/not-found.js with a real 404 status, no redirect first
     return NextResponse.rewrite(new URL('/not-found-404/', request.url));
