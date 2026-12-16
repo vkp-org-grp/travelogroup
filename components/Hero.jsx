@@ -2,17 +2,59 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
-import Image from 'next/image';
+import { getImageProps } from 'next/image';
 import { Phone, Users } from 'lucide-react';
 import { site } from '@/data/site';
 import SearchWidget from '@/components/SearchWidget';
 
+// each slide has a desktop file and a lighter "-mob" file for phones
 const SLIDES = [
-  '/images/1436491865332-7a61a109cc05.jpg',
-  '/images/1544620347-c4fd4a3d5957.jpg',
-  '/images/1569154941061-e231b4725ef1.jpg',
-  '/images/1503437313881-503a91226402.jpg',
+  {
+    name: 'group-flight-booking',
+    alt: 'Group of travelers boarding an aircraft via airstairs together under a group flight booking',
+  },
+  {
+    name: 'group-travel-airfare',
+    alt: 'Widebody passenger jet soaring above sunlit clouds on a route offering group travel airfare',
+  },
+  {
+    name: 'airlines-group-travel',
+    alt: 'Commercial airliner accelerating down a sunlit runway at takeoff for airlines group travel',
+  },
+  {
+    name: 'group-airlines-tickets',
+    alt: 'Commercial passenger jet waiting on a sunny airport runway for travelers booking group airlines tickets',
+  },
+  {
+    name: 'booking-group-airlines-tickets',
+    alt: 'Illuminated commercial aircraft preparing for a night departure after booking group airlines tickets',
+  },
 ];
+
+// <picture> makes the browser download only the file that fits the screen
+function SlideImage({ name, alt, first }) {
+  const common = { alt, sizes: '100vw' };
+  const {
+    props: { srcSet: desktop },
+  } = getImageProps({ ...common, src: `/images/${name}.webp`, width: 2100, height: 1080 });
+  const {
+    props: { srcSet: mobile, ...img },
+  } = getImageProps({ ...common, src: `/images/${name}-mob.webp`, width: 840, height: 432 });
+
+  return (
+    <picture>
+      <source media="(min-width: 768px)" srcSet={desktop} sizes="100vw" />
+      <img
+        {...img}
+        srcSet={mobile}
+        alt={alt}
+        loading="eager"
+        fetchpriority={first ? 'high' : 'auto'}
+        className="absolute inset-0 h-full w-full object-cover"
+      />
+    </picture>
+  );
+}
 
 const SLIDE_INTERVAL = 7000; // slow autoplay
 
@@ -57,7 +99,7 @@ export default function Hero() {
       className="relative overflow-hidden bg-navy pb-20 pt-[124px] text-white sm:pb-28 sm:pt-[150px]"
     >
       {/* Background slider */}
-      <div className="absolute inset-0" aria-hidden>
+      <div className="absolute inset-0">
         <AnimatePresence initial={false}>
           <motion.div
             key={index}
@@ -73,14 +115,7 @@ export default function Hero() {
               animate={reduce ? { scale: 1 } : { scale: 1.12 }}
               transition={{ duration: (SLIDE_INTERVAL + 1800) / 1000, ease: 'linear' }}
             >
-              <Image
-                src={SLIDES[index]}
-                alt=""
-                fill
-                priority={index === 0}
-                sizes="100vw"
-                className="object-cover"
-              />
+              <SlideImage {...SLIDES[index]} first={index === 0} />
             </motion.div>
           </motion.div>
         </AnimatePresence>
