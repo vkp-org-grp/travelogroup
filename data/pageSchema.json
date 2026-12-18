@@ -582,26 +582,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I book domestic and international group flights through Travelogroup?",
+            "name": "Is United considered a high-end airline?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Travelogroup accepts enquiries for both domestic and international group flight bookings for United Airlines. Submit your details such as destination, travel dates and group requirements with our team to receive a group flight booking proposal."
+              "text": "United Airlines comes in a mainstream carrier category, though it offers higher cabin options like Polaris business class and Polaris lounges."
             }
           },
           {
             "@type": "Question",
-            "name": "What deposit is required to confirm a group booking?",
+            "name": "What rank is United Airlines?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The deposit amount required for a booking depends on the itinerary and applicable booking terms. Before confirming your booking, our agent will provide the exact deposit amount, payment deadlines and schedule."
+              "text": "United Airlines lands in the upper-middle to top tier in terms of scale and loyalty."
             }
           },
           {
             "@type": "Question",
-            "name": "How far in advance should I book group flights?",
+            "name": "How big are United Airlines economy seats?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The advance booking period depends on your travel dates, destination, flight availability and other group booking conditions."
+              "text": "The standard economy seats are around 16–18.4 inches in width and 30–32 inches in pitch, though exact measurements vary as per the aircraft."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I upgrade my seat on United Airlines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes United Airlines allow cabin upgrades through MileagePlus miles, or by paying cash."
             }
           },
           {
@@ -1478,10 +1486,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I book domestic and international Delta group flights through Travelogroup?",
+            "name": "What is included in Delta basic economy?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Travelogroup accepts enquiries for both domestic and international group flight bookings. Just share your destination, travel dates and group requirements with our team to receive available flight options and a booking proposal."
+              "text": "The standard economy seats include, inflight entertainment, free snacks & beverages and carry-on bag and one personal item for free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we get lounge access in economy tickets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, Delta Airlines do not provide Delta Sky Club access for economy passengers."
             }
           },
           {
@@ -1489,15 +1505,15 @@
             "name": "What deposit is required to confirm a Delta group booking?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The deposit amount required for Delta Airlines group bookings depends on the itinerary and applicable booking terms. Before confirming your reservation, our agent will share the exact deposit amount, payment deadlines and schedule."
+              "text": "The deposit amount depends on the itinerary and applicable booking terms. Before confirming your reservation, our agent will share the exact deposit amount, payment deadlines and schedule."
             }
           },
           {
             "@type": "Question",
-            "name": "How far in advance should I book Delta group flights?",
+            "name": "Is the Delta economy good?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The advance booking period may differ depending on your travel dates, destination, flight availability and other group booking conditions."
+              "text": "Yes, Delta Airlines is widely known to offer great standard economy experiences in North America, especially for reliability, seatback screens, and Wi-Fi."
             }
           },
           {

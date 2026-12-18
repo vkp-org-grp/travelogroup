@@ -5,10 +5,16 @@ import TextLink from '@/components/TextLink';
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(United Airlines (?:group (?:flights|flight|reservation|fares|travel|bookings)|flight bookings))\b/gi;
 
+const facts = [
+  ['Main Hubs', 'Chicago O’Hare, Denver, Houston, Newark and San Francisco'],
+  ['Alliance', 'Star Alliance'],
+  ['Fleet', 'Boeing 737 aircraft for domestic routes and 787 Dreamliners for longer routes.'],
+];
+
 const benefits = [
-  ['Exclusive Fares', 'Get access to multiple aircraft options and exclusive airfares based on your destination, budget and travel dates.'],
-  ['Coordinated Group Bookings', 'Keep your reservations organized under a single group PNR which allows you to track your whole group booking.'],
-  ['Dedicated Travel Support', 'Receive guidance from a dedicated travel agent at every stage of your booking, from initial enquiry to seat arrangements and airport assistance.'],
+  ['Priority Check-in', 'United Airlines offer dedicated group check-in facilities at selected airports, making your airport experience more organised.'],
+  ['Comfortable Seats', 'Relax in Economy seats designed for everyday travel comfort along with onboard entertainment offering a selection of movies, TV shows and other forms of content of equipped aircrafts.'],
+  ['Other Amenities', 'The airline also features power outlets, USB ports and complimentary beverages for added convenience.'],
 ];
 
 const steps = [
@@ -21,18 +27,19 @@ const steps = [
 const audiences = [
   ['Family & Friends Tour', 'Having a family reunion, holiday or celebration in mind? Let our team coordinate between flight bookings, seating arrangements and airport assistance, easing your whole travel experience.'],
   ['Corporates & Businesses', 'Whether it’s business meetings, company conferences, employee travel or corporate events, we aim to simplify your booking, making your journey much more manageable.'],
-  ['Sports Teams & Athletic Groups', 'Travelling for a sports event involves more than getting players from one city to another. Teams often travel with coaches, trainers and management, making flight coordination important. Our team will provide assistance for tournaments, championships and sports events, taking group schedules and seating requests into consideration.'],
+  ['Sports Teams & Athletic Groups', 'Our team will provide assistance for tournaments, championships and sports events, taking group schedules and seating requests into consideration.'],
   ['Student & Educational Groups', 'We help schools, universities and educational institutions in coordinating their group arrangements required for their academic tours and educational visits.'],
   ['Wedding Groups', 'Destination weddings and large wedding celebrations often come along with multiple booking challenges. We arrange group flight bookings for guests travelling from different cities or countries, making it easier to plan travel around the celebration.'],
-  ['Religious & Community Groups', 'Group travel for religious gatherings, pilgrimages and community programmes demands well-planned flight arrangements. We help religious institutions and organizations in coordinating flight bookings and passenger requirements throughout the process.'],
-  ['Tour Groups & Organizers', 'Managing flight arrangements for an organized tour requires attention to departure schedules, destination connections and the overall group itinerary. We work with tour operators and travel agencies to book group flight options at exclusive fares while providing assistance throughout the process.'],
+  ['Religious & Community Groups', 'We help in coordinating flight bookings for group travelling for religious gatherings, pilgrimages and community programmes.'],
+  ['Tour Groups & Organizers', 'We work with tour operators and travel agencies in managing flight arrangements, while providing assistance throughout the process.'],
   ['Cruise & Vacation Groups', 'From flight bookings to airport assistance, we help vacation planners and cruise groups coordinate flights, seating arrangements and last minute changes making their group travel a well-coordinated experience for their customers.'],
 ];
 
 const faqs = [
-  ['Can I book domestic and international group flights through Travelogroup?', 'Yes. Travelogroup accepts enquiries for both domestic and international group flight bookings for United Airlines. Submit your details such as destination, travel dates and group requirements with our team to receive a group flight booking proposal.'],
-  ['What deposit is required to confirm a group booking?', 'The deposit amount required for a booking depends on the itinerary and applicable booking terms. Before confirming your booking, our agent will provide the exact deposit amount, payment deadlines and schedule.'],
-  ['How far in advance should I book group flights?', 'The advance booking period depends on your travel dates, destination, flight availability and other group booking conditions.'],
+  ['Is United considered a high-end airline?', 'United Airlines comes in a mainstream carrier category, though it offers higher cabin options like Polaris business class and Polaris lounges.'],
+  ['What rank is United Airlines?', 'United Airlines lands in the upper-middle to top tier in terms of scale and loyalty.'],
+  ['How big are United Airlines economy seats?', 'The standard economy seats are around 16–18.4 inches in width and 30–32 inches in pitch, though exact measurements vary as per the aircraft.'],
+  ['Can I upgrade my seat on United Airlines?', 'Yes United Airlines allow cabin upgrades through MileagePlus miles, or by paying cash.'],
   ['Can I review different flight options before confirming my group booking?', 'Yes. Once you share your travel requirements, our team will share a proposal where you can review the available options and finalize the one as per your travel plans.'],
 ];
 
@@ -50,9 +57,6 @@ const terms = (
         <li>Debit card</li>
         <li>Wire transfer</li>
       </ul>
-      <p className="mt-4">
-        The payment amounts and deadlines may differ depending on the airline, itinerary, and group booking terms.
-      </p>
     </div>
 
     <div>
@@ -60,10 +64,6 @@ const terms = (
       <p>
         We provide flexibility in passenger name changes. Just contact our group travel agent before requesting a
         change to confirm any applicable rules.
-      </p>
-      <p>
-        Name changes requested more than 60 days before departure may be permitted without any fee. However, changes
-        requested within 60 days of departure might involve a nominal charge, subject to approval.
       </p>
     </div>
 
@@ -73,17 +73,12 @@ const terms = (
         Sometimes due to uncertainties even a well-coordinated group trip needs to be cancelled. In such cases, our
         team will align with the airline to check the available options and refund eligibility.
       </p>
-      <p>
-        However, refunds will only be considered where permitted, provided the cancellation falls within the
-        applicable 10% group limit and other airline conditions are met.
-      </p>
     </div>
 
     <div>
       <h3>Baggage Allowances</h3>
       <p>
-        Baggage restrictions and allowances may differ as per the route, fare
-        type, cabin, and airline policies. For instance, baggage allowance for <TextLink href="/premium-class/united-airlines-business-class/">United Airlines Business Class</TextLink> flights is more than the passengers travelling in economy. You are advised to check the baggage allowance associated with your
+        Baggage allowance for <TextLink href="/premium-class/united-airlines-business-class/">United Airlines Business Class</TextLink> flights is more than the passengers travelling in economy. Usually in economy 1 checked-in, 1 carry on and 1 personal item is allowed. You are advised to check the baggage allowance associated with your
         itinerary by contacting our travel agent for United Airlines on <a href={site.phoneHref}>{site.phone}</a>.
       </p>
     </div>
@@ -120,7 +115,7 @@ export default function UnitedGroupGuide({ lead, sidebar, guideIntro }) {
     <AirlineGuideLayout
       boldPattern={BOLD}
       guideLabel
-      guideIntro={guideIntro}
+      guideIntro={guideIntro && { ...guideIntro, facts }}
       lead={lead}
       sidebar={sidebar}
       why={{

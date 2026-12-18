@@ -1,40 +1,69 @@
 import AirlineGuideLayout from './AirlineGuideLayout';
 import TextLink from '@/components/TextLink';
+import { site } from '@/data/site';
 
 // Banner (page header) text: replaces the airline-data text for this page.
 const hero = {
   title: 'Delta Airlines Group Flights',
   body: 'With its extensive domestic and international network, Delta Airlines connects major cities across the United States with destinations around the world making it an ideal choice for group travel across multiple destinations.',
-  meta: [
-    ['Main Hubs', 'Atlanta, Detroit, Minneapolis–St. Paul, Salt Lake City and Seattle'],
-    ['Alliance', 'SkyTeam'],
-    ['Fleet', 'Airbus A320 for domestic routes and A330 and A350 for long-haul flights'],
-  ],
 };
 
+// Shown as a list under the intro paragraph.
+const facts = [
+  ['Main Hubs', 'Atlanta, Detroit, Minneapolis–St. Paul, Salt Lake City and Seattle'],
+  ['Alliance', 'SkyTeam'],
+  ['Fleet', 'Airbus A320 for domestic routes and A330 and A350 for long-haul flights'],
+];
+
 const benefits = [
-  ['Group Fare Assistance', 'Get access to exclusive Delta airline fares based on your destination, travel dates and itinerary.'],
   ['Simplified Bookings', 'Manage and keep a track of your whole group booking through a single PNR.'],
-  ['Dedicated Travel Assistance', 'From initial enquiry quotations to confirmation and airport assistance, get personalized assistance from our dedicated group travel agent at each stage of the Delta Airline booking process.'],
-  ['Flexible Seating Arrangements', 'Enjoy flexible passenger name changes and seating options ahead of an initial deposit.'],
+  ['Dedicated Travel Assistance', 'From initial enquiry quotations to confirmation and airport assistance, get personalized assistance from our dedicated group travel agent at each stage.'],
+  ['Maximum Comfort', 'The airline offers inflight entertainment, comfortable economy seats and complimentary beverages, making the journey convenient for group travelers.'],
+];
+
+const steps = [
+  ['1. Submit Your Enquiry', 'Fill out the form with your basic travel details, or you may also contact our travel agent for Delta Airlines on '],
+  ['2. Receive a Call', 'Our group travel agents will contact you within 24 hours to discuss your requirements.'],
+  ['3. Review Your Travel Proposal', 'Receive a proposal outlining the available flight options, fares and other necessary details.'],
+  ['4. Finalize the Booking', 'Review the proposal and select the option that best matches your travel schedule and budget.'],
 ];
 
 const audiences = [
-  ['Corporates & Businesses', 'Businesses arranging group travel for employees, executives, clients or business partners can book Delta Airlines group flights for meetings, conferences, exhibitions and other corporate events. We assist with coordinating flight arrangements around business schedules making their travel hustle-free.'],
+  ['Corporates & Businesses', 'Businesses arranging group travel for employees, executives, clients or business partners can book their group flights for meetings, conferences, exhibitions and other corporate events. We assist with coordinating flight arrangements around business schedules making their travel hustle-free.'],
   ['Student & Educational Groups', 'From academic tours and educational visits to student exchange programmes and university events, we assist schools, universities and other education organizations in coordination throughout the booking process to make their group travel manageable.'],
-  ['Sports Teams & Athletic Groups', 'Whether it’s a sports tournament, championship or an international competition, we provide end to end support for your Delta Airlines group flight bookings. From coordinating flights for players, coaches, and accompanying personnel to last minute passenger changes, we make your team journey well planned and seamless.'],
-  ['Family & Friends Tour', 'Whether it is a family reunion, holiday or celebration, it should always begin with a well-coordinated travel plan. We ease the process by simplifying your Delta Airlines group travel, seating arrangements and providing full airport assistance.'],
+  ['Sports Teams & Athletic Groups', 'Whether it’s a sports tournament, championship or an international competition, we provide end to end support for your group flight bookings. From coordinating flights for players, coaches, and accompanying personnel to last minute passenger changes, we make your team journey well planned and seamless.'],
+  ['Family & Friends Tour', 'Whether it is a family reunion, holiday or celebration, it should always begin with a well-coordinated travel plan. We ease the process by simplifying your seating arrangements and providing full airport assistance.'],
   ['Wedding Groups', 'Destination weddings are fun but coordinating flights of guests traveling through different locations needs considerable time and planning. From the initial enquiry to booking confirmation, we take all of that load keeping travel arrangements organized around the wedding dates.'],
-  ['Religious & Community Groups', 'For pilgrimages, religious conferences, retreats and community gatherings, we assist organizers with Delta group flight arrangements for their members. We coordinate passenger details, explore flight options based on the group’s destination and travel dates, and provide booking support for domestic and international journeys.'],
-  ['Vacation Deals for Delta Airlines', 'Whether you’re arranging a domestic tour or an international travel programme, let our team streamline the process and arrange your Delta group flight options that fit the entire planned itinerary. From exploring suitable vacation deals for Delta Airlines to assisting you throughout the booking process, we keep your group’s air travel aligned with your holiday plans.'],
+  ['Religious & Community Groups', 'For pilgrimages, religious conferences, retreats and community gatherings, we assist organizers to coordinate passenger details, explore flight options based on the group’s destination and travel dates.'],
+  ['Tour & Vacation Groups', 'We help tour operators, travel agencies and vacation groups coordinate group flights, manage itineraries and handle flight arrangements, with dedicated assistance throughout the booking process.'],
 ];
 
 const faqs = [
-  ['Can I book domestic and international Delta group flights through Travelogroup?', 'Yes. Travelogroup accepts enquiries for both domestic and international group flight bookings. Just share your destination, travel dates and group requirements with our team to receive available flight options and a booking proposal.'],
-  ['What deposit is required to confirm a Delta group booking?', 'The deposit amount required for Delta Airlines group bookings depends on the itinerary and applicable booking terms. Before confirming your reservation, our agent will share the exact deposit amount, payment deadlines and schedule.'],
-  ['How far in advance should I book Delta group flights?', 'The advance booking period may differ depending on your travel dates, destination, flight availability and other group booking conditions.'],
+  ['What is included in Delta basic economy?', 'The standard economy seats include, inflight entertainment, free snacks & beverages and carry-on bag and one personal item for free.'],
+  ['Do we get lounge access in economy tickets?', 'No, Delta Airlines do not provide Delta Sky Club access for economy passengers.'],
+  ['What deposit is required to confirm a Delta group booking?', 'The deposit amount depends on the itinerary and applicable booking terms. Before confirming your reservation, our agent will share the exact deposit amount, payment deadlines and schedule.'],
+  ['Is the Delta economy good?', 'Yes, Delta Airlines is widely known to offer great standard economy experiences in North America, especially for reliability, seatback screens, and Wi-Fi.'],
   ['Can I review different flight options before confirming my group booking?', 'Yes. Once your travel requirements have been discussed, our team will share a proposal where you can review the available options and finalize the one that best suits your travel plans.'],
 ];
+
+// "How to book" steps, shown between the benefits and the audience cards
+const howToBook = (
+  <>
+    <h2 className="h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy">Steps to Make A Booking</h2>
+    <div className="mt-8 space-y-6">
+      {steps.map(([title, text], i) => (
+        <div key={title}>
+          <h3>{title}</h3>
+          <p>
+            {text}
+            {i === 0 && <a href={site.phoneHref}>{site.phone}</a>}
+            {i === 0 && '.'}
+          </p>
+        </div>
+      ))}
+    </div>
+  </>
+);
 
 const terms = (
   <>
@@ -50,10 +79,6 @@ const terms = (
         <li>Debit card</li>
         <li>Wire transfer</li>
       </ul>
-      <p className="mt-4">
-        The payment amounts and deadlines may differ depending on the airline, itinerary, and group booking
-        terms.
-      </p>
     </div>
 
     <div>
@@ -85,7 +110,7 @@ const terms = (
     <div>
       <h3>Baggage Allowances</h3>
       <p>
-        Baggage allowances for Delta group bookings may depend on the route, fare type, cabin, and airline policies. Usually, for <TextLink href="/premium-class/delta-airlines-business-class/">Delta Airlines Business Class</TextLink> Flights, baggage allowance is generous as compared to economy. To avoid last minute confusion, check the baggage allowance associated with your specific
+        Usually, for <TextLink href="/premium-class/delta-airlines-business-class/">Delta Airlines Business Class</TextLink> Flights, baggage allowance is generous as compared to economy. To avoid last minute confusion, check the baggage allowance associated with your specific
         itinerary with your group travel agent.
       </p>
     </div>
@@ -98,18 +123,19 @@ export default function DeltaGroupGuide({ lead, sidebar, guideIntro }) {
       lead={lead}
       sidebar={sidebar}
       guideLabel
-      guideIntro={guideIntro}
+      guideIntro={guideIntro && { ...guideIntro, facts }}
       why={{
         heading: 'Why Book Delta Airlines Group Travel With Us?',
         intro:
           'Whether it’s a trip of 10 people or a large organization, arranging group travel requires coordinating across flight schedules, comparing fares and last minute changes. Travelogroup simplifies the process of booking group travel with Delta Airlines through personalized reservation support to ease your entire journey.',
         benefits,
       }}
+      beforeProcess={howToBook}
       audienceHeading="Who Do We Arrange Delta Airlines Group Travel For?"
       audiences={audiences}
       termsHeading="Delta Airlines Group Flights Booking Terms and Conditions"
       terms={terms}
-      faqHeading="Frequently Asked Questions About Delta Airlines Group Bookings"
+      faqHeading="Frequently Asked Questions"
       faqs={faqs}
       closing={{
         actions: true,
