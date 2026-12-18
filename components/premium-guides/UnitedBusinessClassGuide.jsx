@@ -4,6 +4,7 @@ import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
 import TextLink from '@/components/TextLink';
+import { pageImages } from '@/data/pageImages';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -61,6 +62,12 @@ export default function UnitedBusinessClassGuide({ lead, sidebar }) {
               priority check-in and higher baggage allowance. The premium experience makes a significant difference,
               especially for long-haul flights.
             </p>
+            <img
+              {...pageImages['united-airlines-business-class']}
+              loading="lazy"
+              decoding="async"
+              className="my-10 h-auto w-full rounded-2xl shadow-card"
+            />
             <p>
               Unlike economy class, some airlines provide recliner seats that convert into fully flat beds, making it
               much easier and more comfortable to rest during the journey.
@@ -228,5 +235,7 @@ export default function UnitedBusinessClassGuide({ lead, sidebar }) {
   );
 }
 
+// the intro image is placed inside the guide, under the first paragraph
+UnitedBusinessClassGuide.hideIntro = true;
 UnitedBusinessClassGuide.metaDescription =
   'Discover United Airlines Business Class flights benefits, fares, baggage allowance, and upgrades. Book through Travelogroup to get professional guidance.';

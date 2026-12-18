@@ -27,9 +27,9 @@ export const bannerHeadings = {
   'alaska-airlines-business-class': 'Alaska Airlines Business Class Flights',
   'aeromexico-business-class': 'Aeroméxico Airlines Business Class',
   'british-airways-business-class': 'British Airways Business Class',
-  'emirates-business-class': 'Emirates Business Class',
+  'emirates-business-class': 'Emirates Business Class Flights',
   'turkish-airlines-business-class': 'Turkish Airlines Business Class',
-  'air-france-business-class': 'Air France Business Class International Flights',
+  'air-france-business-class': 'Air France Business Class Flights',
   'klm-airlines-business-class': 'KLM Royal Dutch Airlines Business Class',
 
   // Special offers

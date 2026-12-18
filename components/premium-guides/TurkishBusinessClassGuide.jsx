@@ -244,10 +244,6 @@ export default function TurkishBusinessClassGuide({ lead, sidebar }) {
 
 TurkishBusinessClassGuide.hero = hero;
 TurkishBusinessClassGuide.topContent = TopContent;
-TurkishBusinessClassGuide.featuresLabel = 'Why choose Turkish Airlines Business Class';
-TurkishBusinessClassGuide.featuresHeading = 'Turkish Airlines Business Class at a Glance';
-TurkishBusinessClassGuide.featuresNote =
-  'Booking is available on one way fares or on round trip itineraries (whichever is most appropriate to your requirements).';
 TurkishBusinessClassGuide.formTitle = 'Request a Turkish Airlines Business Class Quote';
 TurkishBusinessClassGuide.hideIntro = true;
 TurkishBusinessClassGuide.metaDescription = metaDescription;

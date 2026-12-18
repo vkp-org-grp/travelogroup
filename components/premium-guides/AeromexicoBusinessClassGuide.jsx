@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -50,6 +51,12 @@ export default function AeromexicoBusinessClassGuide({ lead, sidebar }) {
                 destination. Having a comfortable seat, great food and a little extra inflight pampering can make the
                 journey a memorable experience.
               </p>
+              <img
+                {...pageImages['aeromexico-business-class']}
+                loading="lazy"
+                decoding="async"
+                className="my-10 h-auto w-full rounded-2xl shadow-card"
+              />
               <p>
                 This calls for Aeroméxico Business Class cabin i.e. Clase Premier, which offers passengers an extensive
                 range of benefits, from priority airport services to premium meals and more comfortable seating. Being
@@ -185,4 +192,6 @@ export default function AeromexicoBusinessClassGuide({ lead, sidebar }) {
   );
 }
 
+// the intro image is placed inside the guide, under the first paragraph
+AeromexicoBusinessClassGuide.hideIntro = true;
 AeromexicoBusinessClassGuide.metaDescription = metaDescription;

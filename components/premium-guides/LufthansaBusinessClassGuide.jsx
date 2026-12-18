@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
@@ -111,6 +112,12 @@ export default function LufthansaBusinessClassGuide({ lead, sidebar }) {
                 A comfortable flight is all about having the freedom to work, relax, eat good food and arrive at your
                 destination feeling refreshed.
               </p>
+              <img
+                {...pageImages['lufthansa-airlines-business-class']}
+                loading="lazy"
+                decoding="async"
+                className="my-10 h-auto w-full rounded-2xl shadow-card"
+              />
               <p>
                 Through its international cabin services, airport facilities and evolving onboard experience, Lufthansa
                 Business Class brings these elements together. Lufthansa brings premium onboarding and inflight services to
@@ -258,4 +265,6 @@ export default function LufthansaBusinessClassGuide({ lead, sidebar }) {
   );
 }
 
+// the intro image is placed inside the guide, under the first paragraph
+LufthansaBusinessClassGuide.hideIntro = true;
 LufthansaBusinessClassGuide.metaDescription = metaDescription;

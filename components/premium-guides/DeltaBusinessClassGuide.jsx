@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
@@ -59,6 +60,12 @@ export default function DeltaBusinessClassGuide({ lead, sidebar }) {
               network. From lie-flat suites and elevated onboard service to world-class dining, the enhanced amenities
               take your flight journey to another level of convenience.
             </p>
+            <img
+              {...pageImages['delta-airlines-business-class']}
+              loading="lazy"
+              decoding="async"
+              className="my-10 h-auto w-full rounded-2xl shadow-card"
+            />
             <p>
               While Delta One serves as the airline’s flagship Business Class offering on long-haul international and
               select domestic routes, Delta First is primarily available on domestic services and select shorter
@@ -249,5 +256,7 @@ export default function DeltaBusinessClassGuide({ lead, sidebar }) {
   );
 }
 
+// the intro image is placed inside the guide, under the first paragraph
+DeltaBusinessClassGuide.hideIntro = true;
 DeltaBusinessClassGuide.metaDescription =
   'Planning to book Delta Airlines Business Class flights? Explore seating, baggage allowance, upgrade options and booking tips with Travelogroup.';

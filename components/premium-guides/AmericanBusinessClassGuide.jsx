@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
@@ -108,6 +109,12 @@ export default function AmericanBusinessClassGuide({ lead, sidebar }) {
                 offering a range of benefits, including lie-flat seating, elevated dining, priority airport services, and
                 access to premium lounges on qualifying routes.
               </p>
+              <img
+                {...pageImages['american-airlines-business-class']}
+                loading="lazy"
+                decoding="async"
+                className="my-10 h-auto w-full rounded-2xl shadow-card"
+              />
               <p>
                 Designed for travellers who value extra space and want to have an enhanced airport experience, the airline
                 offers different premium cabin experiences depending on the route and aircraft:
@@ -194,5 +201,7 @@ export default function AmericanBusinessClassGuide({ lead, sidebar }) {
   );
 }
 
+// the intro image is placed inside the guide, under the first paragraph
+AmericanBusinessClassGuide.hideIntro = true;
 AmericanBusinessClassGuide.metaDescription =
   'Book your American Airlines business class flights with Travelogroup. Learn about seating options, baggage allowance, upgrades and benefits.';

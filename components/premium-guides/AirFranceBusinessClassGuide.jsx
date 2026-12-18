@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -77,6 +78,12 @@ export default function AirFranceBusinessClassGuide({ lead, sidebar }) {
                 choose Air France Business Class seats, be sure to check the aircraft layout and the services included
                 with your fare.
               </p>
+              <img
+                {...pageImages['air-france-business-class']}
+                loading="lazy"
+                decoding="async"
+                className="my-10 h-auto w-full rounded-2xl shadow-card"
+              />
               <p>
                 The Air France A350 business class cabin is all about long-haul travel with the seat features and
                 configuration varying from aircraft to aircraft. Passengers may also be entitled to lounge access,
@@ -208,6 +215,6 @@ export default function AirFranceBusinessClassGuide({ lead, sidebar }) {
 }
 
 AirFranceBusinessClassGuide.hero = hero;
-AirFranceBusinessClassGuide.featuresLabel = 'Premium Travel';
-AirFranceBusinessClassGuide.introHeading = 'Air France — Business Class';
+// the intro image is placed inside the guide, under the first paragraph
+AirFranceBusinessClassGuide.hideIntro = true;
 AirFranceBusinessClassGuide.metaDescription = metaDescription;

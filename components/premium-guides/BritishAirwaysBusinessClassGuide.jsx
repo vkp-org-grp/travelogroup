@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -56,6 +57,12 @@ export default function BritishAirwaysBusinessClassGuide({ lead, sidebar }) {
                 British Airways combines premium hospitality with comfortable seating and a range of onboard services
                 through its business class, Club World on long-haul flights.
               </p>
+              <img
+                {...pageImages['british-airways-business-class']}
+                loading="lazy"
+                decoding="async"
+                className="my-10 h-auto w-full rounded-2xl shadow-card"
+              />
               <p>
                 As the UK’s flag carrier, British Airways connects passengers to destinations across Europe, North
                 America, Asia, and other parts of the world. Its London Heathrow and London Gatwick hubs also make it
@@ -212,4 +219,6 @@ export default function BritishAirwaysBusinessClassGuide({ lead, sidebar }) {
   );
 }
 
+// the intro image is placed inside the guide, under the first paragraph
+BritishAirwaysBusinessClassGuide.hideIntro = true;
 BritishAirwaysBusinessClassGuide.metaDescription = metaDescription;

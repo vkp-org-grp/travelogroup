@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -46,6 +47,12 @@ export default function EmiratesBusinessClassGuide({ lead, sidebar }) {
                 giving an opulent air experience through spacious seating, gourmet food options, airport lounge access
                 and complimentary chauffeur-drive service as well.
               </p>
+              <img
+                {...pageImages['emirates-business-class']}
+                loading="lazy"
+                decoding="async"
+                className="my-10 h-auto w-full rounded-2xl shadow-card"
+              />
               <p>
                 Operating an extensive network from its Dubai hub, Emirates connects passengers to destinations across
                 Europe, Asia, Africa, the Americas and beyond, making it ideal for long-haul flights.
@@ -192,4 +199,6 @@ export default function EmiratesBusinessClassGuide({ lead, sidebar }) {
   );
 }
 
+// the intro image is placed inside the guide, under the first paragraph
+EmiratesBusinessClassGuide.hideIntro = true;
 EmiratesBusinessClassGuide.metaDescription = metaDescription;

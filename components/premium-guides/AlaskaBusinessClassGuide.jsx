@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 import TextLink from '@/components/TextLink';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
@@ -90,6 +91,12 @@ export default function AlaskaBusinessClassGuide({ lead, sidebar }) {
                 Alaska Airlines brings a touch of premium comfort and service for their passengers, especially on long-haul
                 routes.
               </p>
+              <img
+                {...pageImages['alaska-airlines-business-class']}
+                loading="lazy"
+                decoding="async"
+                className="my-10 h-auto w-full rounded-2xl shadow-card"
+              />
               <p>
                 On its Boeing 787-9 Dreamliners, Alaska takes the experience further with 34 private Business Class suites,
                 having a fully lie-flat seat, a privacy door and direct aisle access. The airline is known for its Pacific
@@ -222,4 +229,6 @@ export default function AlaskaBusinessClassGuide({ lead, sidebar }) {
   );
 }
 
+// the intro image is placed inside the guide, under the first paragraph
+AlaskaBusinessClassGuide.hideIntro = true;
 AlaskaBusinessClassGuide.metaDescription = metaDescription;

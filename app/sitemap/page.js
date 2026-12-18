@@ -6,7 +6,6 @@ import { deals } from '@/data/deals';
 import { blogPosts } from '@/data/blogPosts';
 import { footerLinks } from '@/data/site';
 import { bannerHeadings } from '@/data/bannerHeadings';
-import KlmBusinessClassGuide from '@/components/premium-guides/KlmBusinessClassGuide';
 
 export const metadata = {
   title: { absolute: 'Sitemap | Travelogroup' },
@@ -14,9 +13,7 @@ export const metadata = {
 };
 
 // Each link shows the page's own H1 (the banner heading), or the plain name if a page has none.
-// KLM's guide sets its own H1, which wins over the banner heading on that page.
-const guideTitles = { 'klm-airlines-business-class': KlmBusinessClassGuide.hero?.title };
-const label = (slug, fallback) => guideTitles[slug] || bannerHeadings[slug] || fallback;
+const label = (slug, fallback) => bannerHeadings[slug] || fallback;
 
 const sections = [
   {

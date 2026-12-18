@@ -3,6 +3,7 @@ import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { Reveal } from '@/components/Motion';
 import { site } from '@/data/site';
+import { pageImages } from '@/data/pageImages';
 
 const H2 = 'h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy';
 const BODY =
@@ -13,7 +14,6 @@ const metaDescription =
   'Explore KLM Royal Dutch Airlines Business Class and compare premium cabin options, fares and flight schedule information with Travelogroup.';
 
 const hero = {
-  title: 'Book KLM Royal Dutch Airlines Business Class With Travelogroup',
   body: '',
 };
 
@@ -84,6 +84,12 @@ export default function KlmBusinessClassGuide({ lead, sidebar }) {
                 and priority airport services. On shorter routes the offering may be different, so it’s worth checking
                 the aircraft prior to confirming.
               </p>
+              <img
+                {...pageImages['klm-airlines-business-class']}
+                loading="lazy"
+                decoding="async"
+                className="my-10 h-auto w-full rounded-2xl shadow-card"
+              />
               <p>
                 When looking at KLM business class seats, check out the layout, the level of privacy, the storage and
                 whether the seat can convert to a bed. KLM international services will vary from aircraft to aircraft,
@@ -216,5 +222,6 @@ export default function KlmBusinessClassGuide({ lead, sidebar }) {
 }
 
 KlmBusinessClassGuide.hero = hero;
-KlmBusinessClassGuide.introHeading = 'KLM Business Class';
+// the intro image is placed inside the guide, under the first paragraph
+KlmBusinessClassGuide.hideIntro = true;
 KlmBusinessClassGuide.metaDescription = metaDescription;
