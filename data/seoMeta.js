@@ -84,21 +84,27 @@ const seo = {
   },
   'aeromexico-business-class': {
     title: 'Aeromexico Business Class Flights & Deals - Travelogroup',
+    keywords: 'Aeromexico Business Class Flights Booking & Tickets, Aeromexico Business Class Reservations, Aeromexico Business Class Flight Offers, Aeromexico Business Class Deals, Aeromexico Business Class Seats',
   },
   'british-airways-business-class': {
     title: 'British Airways Business Class Flights | 777 & A380',
+    keywords: 'British Airways Business Class Flights, British Airways business class tickets & Deals, British Airways Corporate Flight Booking, british airways 777 business class, british airways a380 business class',
   },
   'emirates-business-class': {
     title: 'Flight Emirates Business Class - Booking Process',
+    keywords: 'Emirates business Class Flights, Emirates corporate business class, Emirates business class group fares, Emirates business class group ticket reservations',
   },
   'klm-airlines-business-class': {
     title: 'KLM Royal Dutch Airlines Business Class - Tickets & Deals',
+    keywords: 'KLM Royal Dutch Airlines Business Class, klm airlines business class seats, klm business class tickets & Deals, KLM Business Class booking & Flights, klm airways business class',
   },
   'air-france-business-class': {
     title: 'Air France A350 Business Class Flights - Support & Offers',
+    keywords: 'Air France Business Class Flights Booking & Deals, air france airlines business class, air france business class seats, air france a350 business class, Air France corporate business class booking',
   },
   'turkish-airlines-business-class': {
     title: 'Turkish Airlines Business Class Flights - Review & Offers',
+    keywords: 'turkish airlines business class, Turkish Airlines Business Class Flights & Deals, Turkish Airlines premium flight tickets, Turkish Airlines A350 Business Class, turkish airlines business class booking',
   },
   'delta-airlines-business-class': {
     title: 'Delta Air Lines Business Class Flights & Tickets',
@@ -106,7 +112,7 @@ const seo = {
   },
   'alaska-airlines-business-class': {
     title: 'Alaska Airlines Business Class Flights & First Class Seats',
-    keywords: 'Alaska Airlines Business Class Flights, alaska airlines first class seats, Alaska Airlines Business Class Booking, Alaska Airlines Business Class group flight discounts, Alaska Airlines Corporate Flight Booking, Alaska Airlines Business Class booking for corporate travel',
+    keywords: 'Alaska Airlines Business Class Flights, alaska airlines first class seats, Alaska Airlines Business Class Booking, Alaska Airlines Business Class group flight discounts, Alaska Airlines Corporate Flight Booking',
   },
 
   // ---- Special offers (deals) ----
@@ -152,7 +158,7 @@ const seo = {
   },
   'tokyo-group-deals': {
     title: 'Tokyo Group Flights Booking & Tours Packages',
-    keywords: 'Tokyo Group Deals, Tokyo Group Trip, Tokyo Group Flights Booking, Tokyo Group Travel Packages, Tokyo Group tickets, Group Tours in Tokyo, Tokyo Trip Packages, Tokyo Multi-Day Tour Packages',
+    keywords: 'Tokyo Group Deals, Tokyo Group Trip, Tokyo Group Flights Booking, Tokyo Group Travel Packages, Group Tours in Tokyo',
   },
   'independence-day-flight-deals': {
     title: 'Independence Day Flight Deals - Ticket & Offers',
@@ -160,25 +166,31 @@ const seo = {
   },
   'labour-day-flight-deals': {
     title: 'Cheap Flights Labor Day Weekend - Flights & Group Trips',
+    keywords: 'labor day weekend travel, Labour Day group flights, Labor Day weekend flight deals, Labour Day Vacation Packages, Labor Day airfare discounts',
   },
   'columbus-day-flight-deals': {
     title: 'Columbus Day Group Flight Deals - Booking & Packages',
+    keywords: 'Columbus Day group flight deals, Cheap Columbus Day Flights, Columbus Day airfare deals, Columbus Day Vacations Tours, Group airline tickets for Columbus Day',
   },
   'large-exhibitions-deals': {
     title: 'Exhibition Group Flight Booking - Trade Show Travel Deals',
+    keywords: 'Exhibition Group Flight Deals, Exhibition Group Travel, Trade Show Group Booking, Corporate Exhibition Travel, Exhibitor group flight booking',
   },
   'sports-group-deals': {
     title: 'Sports Team Group Flight Booking - Airfare Tickets',
-    keywords: 'Sports Team Group Flight Booking, Sports Event Travel Deals, Special sports travel flight offers, Sports Group Flight Deals, Group Flights for Sports Clubs, Group flights for Sport events',
+    keywords: 'Sports Team Group Flight Booking, Sports Event Travel Deals, Special sports travel flight offers, Sports Group Flight Deals, Group Flights for Sports Clubs',
   },
   'upgraded-cabin-deals': {
     title: 'Group Cabin Upgrade Deals - Travelogroup',
+    keywords: 'Group Cabin Upgrade Deals, Group flight upgrade offers, Group premium cabin fares, Premium cabin group travel deals, Group Cabin Fare Discounts',
   },
   'veterans-day-flight-deals': {
     title: 'Veterans Day Group Flights Deals & Discount Offers',
+    keywords: 'Veterans Day group flights, Veterans Day Flight Deals, Cheap Flights for Veterans Day, Veterans Day group travel deals, Veterans Day Group Airfare',
   },
   'thanksgiving-day-flights': {
     title: 'Thanksgiving Day Group Flights - Tours Packages',
+    keywords: 'thanksgiving day group flights, thanksgiving day group travel & Tours, Thanksgiving Group Trips, Thanksgiving bulk flight booking, Cheap Thanksgiving Flights',
   },
 };
 

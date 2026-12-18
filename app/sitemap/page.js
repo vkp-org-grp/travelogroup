@@ -5,15 +5,18 @@ import { businessClass } from '@/data/businessClass';
 import { deals } from '@/data/deals';
 import { blogPosts } from '@/data/blogPosts';
 import { footerLinks } from '@/data/site';
-import { getSeoMeta } from '@/data/seoMeta';
+import { bannerHeadings } from '@/data/bannerHeadings';
+import KlmBusinessClassGuide from '@/components/premium-guides/KlmBusinessClassGuide';
 
 export const metadata = {
   title: { absolute: 'Sitemap | Travelogroup' },
   description: 'Browse every page of Travelogroup in one place: group bookings, premium class flights, special deals, blog articles and company pages.',
 };
 
-// Use the page title from seoMeta when the page has one, otherwise the plain name.
-const label = (slug, fallback) => getSeoMeta(slug).title?.absolute || fallback;
+// Each link shows the page's own H1 (the banner heading), or the plain name if a page has none.
+// KLM's guide sets its own H1, which wins over the banner heading on that page.
+const guideTitles = { 'klm-airlines-business-class': KlmBusinessClassGuide.hero?.title };
+const label = (slug, fallback) => guideTitles[slug] || bannerHeadings[slug] || fallback;
 
 const sections = [
   {

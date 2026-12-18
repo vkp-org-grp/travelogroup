@@ -8,6 +8,7 @@ import PageSchema from '@/components/PageSchema';
 export const metadata = {
   title: { absolute: 'Special Deals Flights | Travelogroup' },
   description: 'Discover group flight deals and special offers on domestic and international travel. Explore available fares and plan your next journey with Travelogroup.',
+  keywords: 'group flight deals, Affordable Group Flight Deals, group flight discounts, book cheap airline tickets',
 };
 
 export default function DealsIndex() {

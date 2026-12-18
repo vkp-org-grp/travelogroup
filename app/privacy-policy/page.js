@@ -4,6 +4,7 @@ import { site } from '@/data/site';
 export const metadata = {
   title: 'Privacy Policy',
   description: 'How Travelogroup collects, uses and protects the personal information you share when requesting a group travel quote.',
+  keywords: 'travelogroup privacy policy, privacy policy travelogroup, travelogroup data protection, travelogroup user privacy',
 };
 
 export default function Privacy() {

@@ -8,6 +8,7 @@ import PageSchema from '@/components/PageSchema';
 export const metadata = {
   title: { absolute: 'About Us - Travelogroup | Call 1-888-608-7453' },
   description: 'Learn about Travelogroup, a reputed travel agency. Explore our flight booking services and group travel solutions to make your group travel easier.',
+  keywords: 'travelogroup, about travelogroup, travelogroup group flight booking, travel agency flight reservation',
 };
 
 export default function About() {

@@ -4,6 +4,7 @@ import { site } from '@/data/site';
 export const metadata = {
   title: 'Refund Policy',
   description: 'Read the Travelogroup refund policy for group air ticket bookings, including cancellations, changes and refund timelines.',
+  keywords: 'travelogroup refund policy, refund policy travelogroup, flight ticket refund policy, group booking refund policy',
 };
 
 export default function Refund() {

@@ -8,6 +8,7 @@ import PageSchema from '@/components/PageSchema';
 export const metadata = {
   title: { absolute: 'Blog — Group Travel Guides & Airline Tips | Travelogroup' },
   description: 'Explore travel tips, flight booking guides, airline updates and destination insights to plan smarter journeys with Travelogroup.',
+  keywords: 'travelogroup blog, group travel guides, group flight booking tips, best time to book airline tickets',
 };
 
 function formatDate(d) {

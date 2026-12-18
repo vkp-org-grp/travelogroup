@@ -9,6 +9,7 @@ import PageSchema from '@/components/PageSchema';
 export const metadata = {
   title: { absolute: 'Group Flight Booking — All Airline Partners | Travelogroup' },
   description: 'Need flights for your group travel? Explore group flight booking options for family trips, corporate travel, weddings and events with Travelogroup.',
+  keywords: 'group booking, group flight booking, airline group fares, group rates for flights',
 };
 
 export default function GroupBookingIndex() {

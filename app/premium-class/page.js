@@ -9,6 +9,7 @@ import PageSchema from '@/components/PageSchema';
 export const metadata = {
   title: { absolute: 'Premium & Business Class Booking | Travelogroup' },
   description: 'Planning your next group travel in Business Class? Explore premium cabin options, priority services and get group booking assistance with Travelogroup.',
+  keywords: 'premium class booking, business class group booking, Business Class booking for corporate travel, premium cabin group travel deals',
 };
 
 export default function PremiumClassIndex() {

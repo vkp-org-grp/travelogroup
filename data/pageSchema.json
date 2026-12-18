@@ -582,7 +582,7 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I book domestic and international United Airlines group flights through Travelogroup?",
+            "name": "Can I book domestic and international group flights through Travelogroup?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. Travelogroup accepts enquiries for both domestic and international group flight bookings for United Airlines. Submit your details such as destination, travel dates and group requirements with our team to receive a group flight booking proposal."
@@ -590,15 +590,15 @@
           },
           {
             "@type": "Question",
-            "name": "What deposit is required to confirm a United Airlines group booking?",
+            "name": "What deposit is required to confirm a group booking?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The deposit amount required for a United Airlines group booking depends on the itinerary and applicable booking terms. Before confirming your booking, our agent will provide the exact deposit amount, payment deadlines and schedule."
+              "text": "The deposit amount required for a booking depends on the itinerary and applicable booking terms. Before confirming your booking, our agent will provide the exact deposit amount, payment deadlines and schedule."
             }
           },
           {
             "@type": "Question",
-            "name": "How far in advance should I book United Airlines group flights?",
+            "name": "How far in advance should I book group flights?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The advance booking period depends on your travel dates, destination, flight availability and other group booking conditions."

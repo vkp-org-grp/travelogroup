@@ -21,6 +21,7 @@ export async function generateMetadata(props) {
   return {
     title: post.seoTitle,
     description: post.seoDescription,
+    keywords: post.seoKeywords,
     openGraph: {
       type: 'article',
       url: './',
