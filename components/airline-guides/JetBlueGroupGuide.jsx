@@ -1,4 +1,5 @@
 import AirlineGuideLayout from './AirlineGuideLayout';
+import { site } from '@/data/site';
 
 // Phrases shown in bold wherever they appear in the body text.
 const BOLD = /\b(JetBlue Airlines (?:group travel|group flights|flight booking)|JetBlue group flight arrangements)\b/gi;
@@ -7,18 +8,27 @@ const BOLD = /\b(JetBlue Airlines (?:group travel|group flights|flight booking)|
 const hero = {
   title: 'Jet Blue Airways Group Flights',
   body: 'With a wide network, Jet Blue Airways connects key destinations across the United States with several cities across Caribbean, Latin America and Europe. With a strong presence in major domestic cities and growing international connectivity, the airline offers travellers various options for planning group journeys across the world.',
-  meta: [
-    ['Main Hubs & Focus Cities', 'New York (JFK), Boston, Fort Lauderdale, Orlando, Los Angeles and San Juan.'],
-    ['Alliance', 'Not a member of any major global airline alliance.'],
-    ['Fleet', 'Airbus A320 and A321 aircraft, including A321neo and A321LR variants for selected longer-haul routes.'],
-  ],
 };
 
+// Shown as a list under the intro paragraph.
+const facts = [
+  ['Main Hubs & Focus Cities', 'New York (JFK), Boston, Fort Lauderdale, Orlando, Los Angeles and San Juan.'],
+  ['Alliance', 'Not a member of any major global airline alliance.'],
+  ['Fleet', 'Airbus A320 and A321 aircraft, including A321neo and A321LR variants for selected longer-haul routes.'],
+];
+
 const benefits = [
-  ['Negotiated Flight Fares', 'Get access to negotiated flight fares for JetBlue Airlines group travel based on your destination, travel dates, and itinerary.'],
-  ['Organised Reservations', 'Keep passenger information and booking details coordinated through a streamlined reservation process.'],
-  ['Personalised Booking Support', 'Get dedicated assistance throughout the process, from the initial enquiry and fare quotation to reservation confirmation.'],
-  ['Seating Flexibility', 'Get benefit from flexible seating arrangements and convenient passenger detail updates, subject to airline terms and conditions.'],
+  [null, 'Enjoy comfortable seating along with inflight entertainments across various cabin options, to keep yourself occupied throughout the journey.'],
+  [null, 'Passengers can stay connected through free-wifi available on selected airlines.'],
+  [null, 'Usually, JetBlue Airways also provides complimentary snacks & beverages even during domestic flights.'],
+  [null, 'JetBlue also assigns a block of seats together for family friends travelling together.'],
+];
+
+const steps = [
+  ['1. Submit Your Enquiry', 'Fill out the form with your basic travel details, or you may also contact our travel agent to book Jetblue Airlines on '],
+  ['2. Receive a Call', 'Our group travel agents will contact you within 24 hours to discuss your requirements.'],
+  ['3. Review Your Travel Proposal', 'Receive a proposal outlining the available flight options, fares and other necessary details.'],
+  ['4. Finalize the Booking', 'Review the proposal and select the option that best matches your travel schedule and budget.'],
 ];
 
 const audiences = [
@@ -33,12 +43,31 @@ const audiences = [
 ];
 
 const faqs = [
-  ['Can I book domestic and international JetBlue Airline group flights through Travelogroup?', 'Yes. You can book both domestic and international group flights. Just share your destinations, dates, and travel requirements to explore available flight options.'],
-  ['How much deposit is required for a JetBlue Airlines group booking?', 'The deposit amount depends on the itinerary and applicable reservation conditions. Our agent will explain the amount and payment schedule before confirmation.'],
-  ['Can passenger names be changed after booking?', 'Yes, we allow flexibility in passenger details; however, it is subject to the airline’s applicable rules, fees, and deadlines. Connect to our agent to understand the available options.'],
+  ['Can I book domestic and international group flights through Travelogroup?', 'Yes. You can book both domestic and international group flights. Just share your destinations, dates, and travel requirements to explore available flight options.'],
   ['How early should I enquire about group flights?', 'Usually early planning is advised to give you more time to compare fares, and explore flight options. The ideal timeline depends on your destination and travel dates.'],
   ['Can I compare flight options before confirming?', 'Yes. You can explore multiple flight options and fare proposals before selecting the itinerary that suits your group.'],
+  ['Does my JetBlue flight include a meal?', 'Meal inclusions depend on the route and cabin class. Usually on standard economy and short-haul flights meals are not provided.'],
+  ['Is JetBlue a good airline?', 'JetBlue is generally considered a good air travel experience for the money, especially in economy and business class.'],
 ];
+
+// "How to book" steps, shown between the benefits and the policies
+const howToBook = (
+  <>
+    <h2 className="h-display text-[clamp(1.8rem,3.4vw,2.6rem)] text-navy">How to Book Group Flights</h2>
+    <div className="mt-8 space-y-6">
+      {steps.map(([title, text], i) => (
+        <div key={title}>
+          <h3>{title}</h3>
+          <p>
+            {text}
+            {i === 0 && <a href={site.phoneHref}>{site.phone}</a>}
+            {i === 0 && '.'}
+          </p>
+        </div>
+      ))}
+    </div>
+  </>
+);
 
 const terms = (
   <>
@@ -67,12 +96,8 @@ const terms = (
     <div>
       <h3>Flight Cancellations</h3>
       <p>
-        Cancellation requests can be made through our team members; however, requests are subject to airline terms
-        and conditions.
-      </p>
-      <p>Our team can help coordinate such requests with the airline.</p>
-      <p>
-        Refunds may be available for cancellations within the permitted 10% group limit, subject to airline
+        Cancellation requests can be made through our team members, however requests are subject to airline terms and
+        conditions. Refunds may be available for cancellations within the permitted 10% group limit, subject to airline
         conditions.
       </p>
     </div>
@@ -80,14 +105,11 @@ const terms = (
     <div>
       <h3>Baggage Allowances</h3>
       <p>
-        We provide guidance on JetBlue Airlines baggage restrictions and allowances to ensure an uninterrupted flight
-        boarding.
+        Usually 1 cabin baggage, 1 checked baggage (50lbs) and 1 personal item is complimentary. Baggage allowance is one
+        of the key differences, with JetBlue Airways Business Class flights offering passengers more baggage capacity than
+        Economy Class.
       </p>
-      <p>
-        Check-in baggage and carry-on allowances for <strong>JetBlue Airlines group flights</strong> depend on the fare, route and
-        airline policies.
-      </p>
-      <p>Review the baggage inclusions associated with your selected itinerary in advance.</p>
+      <p>Exact check-in baggage and carry-on allowances depend on the fare, route and airline policies.</p>
     </div>
   </>
 );
@@ -99,19 +121,18 @@ export default function JetBlueGroupGuide({ lead, sidebar, guideIntro }) {
       sidebar={sidebar}
       boldPattern={BOLD}
       guideLabel
-      guideIntro={guideIntro}
+      guideIntro={guideIntro && { ...guideIntro, facts }}
       why={{
-        heading: 'JetBlue Airlines Group Bookings, Made Easier with Travelogroup',
-        intro:
-          'Planning a group trip requires juggling between multiple travel schedules, comparing flight fares and managing passenger requirements. Having the right booking guidance can not only simplify the whole process but also keep your entire journey well organized. That’s where Travelogroup comes to streamline the Jet Blue Airways flight booking by providing:',
+        heading: 'JetBlue Airlines Group Reservations, Made Easier with Travelogroup',
         benefits,
       }}
+      beforeProcess={howToBook}
       termsFirst
-      termsHeading="JetBlue Airlines Group Travel: Booking Policies"
+      termsHeading="Group Travel: Booking Policies"
       terms={terms}
       audienceHeading="Group Travel for Business, Leisure & Everything Between"
       audiences={audiences}
-      faqHeading="Frequently Asked Questions About JetBlue Airlines Group Booking"
+      faqHeading="Frequently Asked Questions About Group Booking"
       faqs={faqs}
       closing={{
         actions: true,

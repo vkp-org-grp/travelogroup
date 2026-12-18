@@ -695,7 +695,7 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Are American Airlines group fares cheaper than individual flight tickets?",
+            "name": "Are group fares cheaper than individual flight tickets?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Group fares may have different pricing and booking conditions compared with individual tickets. Travelogroup lets you explore the most competitive group fare options based on your passenger count, destination and travel dates."
@@ -703,31 +703,31 @@
           },
           {
             "@type": "Question",
-            "name": "Can I request a name change on an American Airlines group booking?",
+            "name": "How can I request a name change on group booking?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Travelogroup allows passenger name change requests for American Airlines group bookings. Contact our travel agent for American Airlines on +1-888-608-7453 with the details to get assistance with the process."
+              "text": "Contact our travel agent for American Airlines on +1-888-608-7453 with the details to get assistance with the process."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I cancel my American Airlines group booking made through Travelogroup?",
+            "name": "How many people can I book in one reservation?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, you can request cancellation of your American Airlines group booking through Travelogroup. Our team will coordinate with the airline to update you regarding the refund, if applicable."
+              "text": "For a group booking 10 or more passengers are required to be traveling on the same dates, destination and aircraft."
             }
           },
           {
             "@type": "Question",
-            "name": "Is the deposit for an American Airlines group booking refundable?",
+            "name": "Is American Airlines a good airline?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The initial deposit received to confirm your American Airlines group travel through Travelogroup is non-refundable and is subject to the applicable booking terms and conditions."
+              "text": "American Airlines is considered a decent airline, for direct quotes and competitive fares."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I include connecting flights in my American Airlines group itinerary?",
+            "name": "Can I include connecting flights in my group itinerary?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. You can share your route preferences while submitting your enquiry. Our team will find suitable itinerary options based on flight availability and your group’s travel requirements."
@@ -1034,26 +1034,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I book domestic and international JetBlue Airline group flights through Travelogroup?",
+            "name": "Can I book domestic and international group flights through Travelogroup?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. You can book both domestic and international group flights. Just share your destinations, dates, and travel requirements to explore available flight options."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much deposit is required for a JetBlue Airlines group booking?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The deposit amount depends on the itinerary and applicable reservation conditions. Our agent will explain the amount and payment schedule before confirmation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can passenger names be changed after booking?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, we allow flexibility in passenger details; however, it is subject to the airline’s applicable rules, fees, and deadlines. Connect to our agent to understand the available options."
             }
           },
           {
@@ -1070,6 +1054,22 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. You can explore multiple flight options and fare proposals before selecting the itinerary that suits your group."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does my JetBlue flight include a meal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Meal inclusions depend on the route and cabin class. Usually on standard economy and short-haul flights meals are not provided."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is JetBlue a good airline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "JetBlue is generally considered a good air travel experience for the money, especially in economy and business class."
             }
           }
         ]
