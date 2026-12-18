@@ -205,16 +205,6 @@ export default function VeteransDayGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Ready to get your Veterans Day group flights?</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Make your journey far easier to coordinate with a quote based on your group’s requirements. Whether you’re
-              planning a family visit, a commemorative trip or travelling with your colleagues, Travelogroup can help you
-              to compare the available options.
-            </p>
-            <h3 className="mt-6 font-display text-xl font-extrabold text-navy">Book Your Flight Now!</h3>
-            <p className="mt-3 text-[16px] leading-relaxed text-navy/70">
-              Submit your group travel enquiry with the departure and arrival cities, dates and number of passengers.
-              Please review the quote, the airline rules and the payment deadlines prior to confirming.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

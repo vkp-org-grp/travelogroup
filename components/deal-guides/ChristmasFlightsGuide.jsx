@@ -191,11 +191,6 @@ export default function ChristmasFlightsGuide({ lead, sidebar, guideIntro }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Make Your Christmas Travel Plans with Travelogroup</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Whether you’re flying to a family gathering, planning a festive break, or arranging travel for a larger
-              group, start with your destination, dates, and passenger details. Travelogroup can help you explore
-              Christmas 2026 flight options based on your enquiry.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

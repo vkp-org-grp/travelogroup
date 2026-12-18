@@ -9,7 +9,7 @@ import AirportField from '@/components/AirportField';
 import PhoneField from '@/components/PhoneField';
 import ThankYouModal from '@/components/ThankYouModal';
 import useSpamTrap from '@/components/useSpamTrap';
-import { isValidEmail, isValidPassengerCount, MIN_PASSENGERS } from '@/lib/validators';
+import { isValidEmail, isValidPassengerCount, cleanPassengers, MIN_PASSENGERS } from '@/lib/validators';
 
 const TABS = [
   { id: 'round', label: 'Round Trip', Icon: PlaneLanding },
@@ -17,7 +17,7 @@ const TABS = [
   { id: 'multi', label: 'Multi-City', Icon: Route },
 ];
 
-const emptyForm = { from: '', to: '', depart: '', ret: '', passengers: MIN_PASSENGERS, cabin: 'Economy', email: '', phone: '' };
+const emptyForm = { from: '', to: '', depart: '', ret: '', passengers: '', cabin: 'Economy', email: '', phone: '' };
 const emptyLeg = { from: '', to: '', date: '' };
 const MAX_LEGS = 5;
 
@@ -40,6 +40,8 @@ export default function SearchWidget({ compact = false, title }) {
   const [refNo, setRefNo] = useState(null);
   const [trap, spamFields] = useSpamTrap();
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
+  const setPassengers = (e) => setForm({ ...form, passengers: cleanPassengers(e.target.value) });
+  const blockNonDigits = (e) => { if (['-', '+', '.', 'e', 'E'].includes(e.key)) e.preventDefault(); };
 
   const closeModal = () => {
     setSent(false);
@@ -90,7 +92,7 @@ export default function SearchWidget({ compact = false, title }) {
       return;
     }
     if (!isValidPassengerCount(form.passengers)) {
-      setError(`Please enter at least ${MIN_PASSENGERS} passengers.`);
+      setError(`Please enter the number of passengers (minimum ${MIN_PASSENGERS}).`);
       return;
     }
 
@@ -241,9 +243,8 @@ export default function SearchWidget({ compact = false, title }) {
                     min={MIN_PASSENGERS}
                     required
                     className="field"
-                    placeholder={`At least ${MIN_PASSENGERS} required`}
                     value={form.passengers}
-                    onChange={set('passengers')}
+                    onChange={setPassengers} onKeyDown={blockNonDigits}
                   />
                 </div>
               </div>
@@ -323,9 +324,8 @@ export default function SearchWidget({ compact = false, title }) {
                   min={MIN_PASSENGERS}
                   required
                   className="field"
-                  placeholder={`At least ${MIN_PASSENGERS} required`}
                   value={form.passengers}
-                  onChange={set('passengers')}
+                  onChange={setPassengers} onKeyDown={blockNonDigits}
                 />
               </div>
             </motion.div>

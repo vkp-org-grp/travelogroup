@@ -253,18 +253,6 @@ export default function CorporateFlightGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Ready to Book Cheap Flights for Corporate Travel?</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">A well-thought-through business trip starts with the booking.</p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Travelogroup can assist with the review of flight options for employee travel, corporate meetings and business
-              events. Just share your route, dates and number of passengers and you’re on your way.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Whether you’re booking flights for one department or for a number of teams, book cheap flights for corporate
-              travel by talking your requirements through with our booking team.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Get in touch with Travelogroup to request a corporate group flight quote.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

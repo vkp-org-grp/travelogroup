@@ -190,11 +190,6 @@ export default function LabourDayGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Make Your Group Journey Easier</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Group planning takes a long time when you’ve got different budgets and different schedules. Travelogroup can
-              look at the vacation flights and the booking options. You can compare the weekend airfare and the Labour Day
-              airfare discounts against the full itinerary.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

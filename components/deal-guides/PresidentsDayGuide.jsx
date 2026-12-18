@@ -202,16 +202,6 @@ export default function PresidentsDayGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Plan Your Presidents Day Weekend Trip</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              A good break starts with realistic dates and a budget. Have a look at the various Presidents Day weekend
-              break packages and check the prices out before you make any commitment. For a city break or a family break,
-              Travelogroup can help you to look at your flight options.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Just give us your point of departure, point of arrival, dates and number of passengers. Check the quote and
-              the terms out before you sign. Select the flight that is right for your group, your schedule and your
-              budget.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

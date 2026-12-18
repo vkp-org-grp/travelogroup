@@ -106,10 +106,6 @@ export default function BritishAirwaysGroupGuide({ lead, sidebar, guideIntro }) 
       closing={{
         actions: true,
         heading: 'Bring Your Group Together with British Airways',
-        paragraphs: [
-          'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
-          'Submit your group travel enquiry today and let our team help coordinate your group’s journey from quote to departure.',
-        ],
       }}
     />
   );

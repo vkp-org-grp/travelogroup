@@ -1,5 +1,7 @@
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
+import Link from '@/components/SlashLink';
+import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 
 // Banner (page header) text: replaces the airline-data text for this page.
@@ -217,14 +219,15 @@ export default function LufthansaGroupGuide({ lead, sidebar, guideIntro }) {
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <h2 className={H2}>Request a Lufthansa Group Flight Quote</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              If your group is travelling for a conference, university visit, family occasion, or holiday, Travelogroup
-              can help you request Lufthansa flight options for 10 or more passengers.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Share your travel dates, route, and passenger count to get started. Your itinerary and fare will depend on
-              the available flights and booking conditions.
-            </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

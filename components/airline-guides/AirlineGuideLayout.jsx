@@ -75,15 +75,10 @@ export default function AirlineGuideLayout({
   );
 
   const closingSection = (
-    <section className={`${processAfterAudience || processAfterTerms ? 'bg-paper' : 'bg-white'} py-20`}>
+    <section className="bg-white py-20">
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <h2 className={H2}>{closing.heading}</h2>
-            {closing.paragraphs.map((text, i) => (
-              <p key={text} className={`${i ? 'mt-4' : 'mt-5'} text-[16px] leading-relaxed text-navy/70`}>
-                {b(text)}
-              </p>
-            ))}
             {closing.actions && (
               <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
                 <Link href="/contact/" className="btn-gold py-4 text-base">

@@ -228,10 +228,6 @@ export default function IndependenceDayGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Request Your Independence Day Group Flight Quote</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Just provide Travelogroup with your departure city, destination, preferred dates and number of passengers.
-              If your group is arriving from multiple cities or has specific arrival times, include those in your query.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

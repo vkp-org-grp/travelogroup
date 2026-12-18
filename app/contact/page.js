@@ -9,7 +9,7 @@ import PhoneField from '@/components/PhoneField';
 import ThankYouModal from '@/components/ThankYouModal';
 import useSpamTrap from '@/components/useSpamTrap';
 import { site } from '@/data/site';
-import { isValidEmail, isValidPassengerCount, MIN_PASSENGERS } from '@/lib/validators';
+import { isValidEmail, isValidPassengerCount, cleanPassengers, MIN_PASSENGERS } from '@/lib/validators';
 
 const emptyForm = { first: '', last: '', email: '', phone: '', passengers: '', message: '' };
 
@@ -22,6 +22,8 @@ export default function Contact() {
   const [refNo, setRefNo] = useState(null);
   const [trap, spamFields] = useSpamTrap();
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
+  const setPassengers = (e) => setForm({ ...form, passengers: cleanPassengers(e.target.value) });
+  const blockNonDigits = (e) => { if (['-', '+', '.', 'e', 'E'].includes(e.key)) e.preventDefault(); };
 
   const closeModal = () => {
     setSent(false);
@@ -43,7 +45,7 @@ export default function Contact() {
       return;
     }
     if (!isValidPassengerCount(form.passengers)) {
-      setError(`Please enter at least ${MIN_PASSENGERS} passengers.`);
+      setError(`Please enter the number of passengers (minimum ${MIN_PASSENGERS}).`);
       return;
     }
 
@@ -143,7 +145,7 @@ export default function Contact() {
                   <PhoneField id="phone" label="Phone" required value={form.phone} onChange={(val) => set('phone')({ target: { value: val } })} />
                   <div className="sm:col-span-2">
                     <label className="field-label" htmlFor="passengers">Group size</label>
-                    <input id="passengers" type="number" min={MIN_PASSENGERS} required className="field" placeholder={`At least ${MIN_PASSENGERS} required`} value={form.passengers} onChange={set('passengers')} />
+                    <input id="passengers" type="number" min={MIN_PASSENGERS} required className="field" value={form.passengers} onChange={setPassengers} onKeyDown={blockNonDigits} />
                   </div>
                   <div className="sm:col-span-2">
                     <label className="field-label" htmlFor="message">Where are you flying, and when?</label>

@@ -254,16 +254,6 @@ export default function ReligiousGroupsGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Arrange Flights for Your Religious Group</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Your congregation has a reason for travelling. Flight arrangements should align with that purpose.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Just let us know where you are going and when the event is. Travelogroup can assist with your group flight
-              enquiry. We’ll go through the available booking options.
-            </p>
-            <p className="mt-6 text-sm font-semibold text-navy">
-              Travelogroup | Group Flight Assistance for Religious Travel
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

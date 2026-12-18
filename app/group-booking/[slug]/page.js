@@ -1,5 +1,4 @@
 import { notFound } from 'next/navigation';
-import { Users } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import GroupTravelGuide from '@/components/GroupTravelGuide';
 import DeltaGroupGuide from '@/components/airline-guides/DeltaGroupGuide';
@@ -81,7 +80,7 @@ export default async function AirlinePage(props) {
   const quickFacts = CustomGuide?.quickFacts;
   const cta = CustomGuide?.cta;
 
-  // Guides with a facts block show it first; the others show only the group size card.
+  // Guides with a facts block show it first; the others start straight with the guide.
   const leadBlock = quickFacts ? (
     <>
       <p className="eyebrow">Why book {a.short} as a group</p>
@@ -95,19 +94,7 @@ export default async function AirlinePage(props) {
         ))}
       </dl>
     </>
-  ) : (
-    <div className="rounded-2xl border border-navy/8 bg-paper p-6">
-      <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-navy/45">
-        <Users size={13} />
-        Minimum group size
-      </p>
-      <p className="mt-2 font-display text-2xl font-extrabold">{site.minGroupSize}+ passengers</p>
-      <p className="mt-2 text-sm text-navy/55">
-        Below {site.minGroupSize} travelers, an individual fare on {a.short} is usually cheaper — the desk
-        will tell you honestly if that applies to your trip.
-      </p>
-    </div>
-  );
+  ) : null;
   const formBlock = <SearchWidget compact title={`Get ${/^(?!uni)[aeiou]/i.test(a.short) ? 'an' : 'a'} ${a.short} group quote`} />
 
   const pageTitle = hero?.title ?? `${a.name} group flights`;

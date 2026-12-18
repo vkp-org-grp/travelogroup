@@ -1,7 +1,8 @@
 import GuideSplit from '@/components/GuideSplit';
-import { Anchor, Briefcase, CalendarDays, Compass, GraduationCap, Heart, HeartHandshake, Trophy, Users } from 'lucide-react';
+import { Anchor, Briefcase, CalendarDays, Compass, GraduationCap, Heart, HeartHandshake, Trophy, Users, Phone } from 'lucide-react';
 import { site } from '@/data/site';
 import { Reveal } from '@/components/Motion';
+import Link from '@/components/SlashLink';
 
 const audiences = [
   {
@@ -230,15 +231,15 @@ export default function GroupTravelGuide({ airlineName, lead, sidebar }) {
             <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">
               Planning travel for {site.minGroupSize} or more people?
             </h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Whatever the purpose of your trip, our goal is to make group airfare easier to manage. Tell us your
-              passenger count, travel dates, departure city, destination, and other requirements, and our group
-              travel team will work with you to explore available options.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Submit your group travel request today and let our team help coordinate your group&apos;s journey from
-              quote to departure.
-            </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

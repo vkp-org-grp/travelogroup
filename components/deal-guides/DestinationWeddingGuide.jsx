@@ -267,18 +267,6 @@ export default function DestinationWeddingGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Plan Your Destination Wedding Travel</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Your wedding will be a day when family and friends come together. Their journey too deserves some
-              thoughtful planning.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Just let us know where you’re going, your travel dates and departure cities. How many passengers are you
-              expecting? Do you have a return requirement?
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Travelogroup can help you to look at suitable group flight options. We’ll be with you right through your
-              wedding travel enquiry.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

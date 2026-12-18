@@ -214,16 +214,6 @@ export default function CabinUpgradeGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Plan Your Group Cabin Upgrade</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Set your priorities before you go comparing Group Cabin Upgrade Deals, Group flight upgrade offers and
-              Premium cabin group travel deals. Travelogroup can check the route options.
-            </p>
-            <h3 className="mt-6 font-display text-xl font-extrabold text-navy">Start Booking Today!</h3>
-            <p className="mt-3 text-[16px] leading-relaxed text-navy/70">
-              Share your route, dates, number of passengers and preferred cabin. Enquire about upgraded cabin options for
-              groups (Group Premium Cabin Fares), Group Cabin Fare Discounts and Business Cabin Flight Offers. Check
-              eligibility and terms.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

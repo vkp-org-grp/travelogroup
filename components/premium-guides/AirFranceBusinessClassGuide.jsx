@@ -191,17 +191,6 @@ export default function AirFranceBusinessClassGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Ready to fly Air France Business Class?</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Make your group journey a bit more comfortable with Air France Business Class. Whether you’re arranging a
-              corporate visit, a family holiday or an international event, Travelogroup can help you look at the options
-              available.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Submit your Air France corporate business class booking enquiry with your route, dates and passenger
-              details. Enquire about Air France Business Class flight bookings &amp; deals, Air France business class
-              discounted fares and arrangements for booking for 10 passengers. Large groups should check all the
-              conditions prior to ticketing.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

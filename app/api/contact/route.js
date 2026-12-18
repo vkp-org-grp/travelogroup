@@ -22,7 +22,7 @@ export async function POST(request) {
     return NextResponse.json({ error: 'Invalid phone number' }, { status: 400 });
   }
   if (!isValidPassengerCount(passengers)) {
-    return NextResponse.json({ error: `Minimum ${MIN_PASSENGERS} passengers required` }, { status: 400 });
+    return NextResponse.json({ error: `Please enter a valid number of passengers (minimum ${MIN_PASSENGERS})` }, { status: 400 });
   }
 
   const limited = checkRateLimit(request);

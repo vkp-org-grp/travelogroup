@@ -1,5 +1,7 @@
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
+import Link from '@/components/SlashLink';
+import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 
 // Banner (page header) text: replaces the airline-data text for this page.
@@ -240,11 +242,15 @@ export default function ItaGroupGuide({ lead, sidebar, guideIntro }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Plan Your ITA Airways Group Travel</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Whether your group is travelling to Rome for sightseeing, Milan for a business event or Italy for a family
-              celebration, Travelogroup can help with your group flight enquiry. Share your departure city, destination,
-              dates and passenger count to get started with your travel arrangements.
-            </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

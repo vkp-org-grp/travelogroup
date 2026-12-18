@@ -1,5 +1,7 @@
 import GuideSplit from '@/components/GuideSplit';
 import { Reveal } from '@/components/Motion';
+import Link from '@/components/SlashLink';
+import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
 
 // Banner (page header) text: replaces the airline-data text for this page.
@@ -203,26 +205,15 @@ export default function AirFranceGroupGuide({ lead, sidebar, guideIntro }) {
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <h2 className={H2}>Arrange Your Air France Group Journey with Travelogroup</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              From corporate events and educational tours to family celebrations and international holidays, arranging
-              flights for several passengers requires proper planning.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Travelogroup helps customers explore group flight arrangements and understand the conditions attached to
-              their quotations. For an Air France group booking, share your route, travel dates and passenger count so
-              the team can review your requirements.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Call{' '}
-              <a href={site.phoneHref} className="font-semibold text-navy underline">
-                {site.phone}
-              </a>{' '}
-              or visit{' '}
-              <a href="/" className="font-semibold text-navy underline">
-                travelogroup.com
-              </a>{' '}
-              to submit your group travel enquiry.
-            </p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/contact/" className="btn-gold py-4 text-base">
+                Submit an Enquiry
+              </Link>
+              <a href={site.phoneHref} className="btn-navy py-4 text-base">
+                <Phone size={17} strokeWidth={2.5} />
+                Call {site.phone}
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>

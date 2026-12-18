@@ -199,15 +199,6 @@ export default function KlmBusinessClassGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Ready to Fly KLM Royal Dutch Airlines Business Class?</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Choose KLM Royal Dutch Airlines Business Class for luxury travel. For family, corporate and luxury travel, you can compare the KLM premium
-              cabin options and make your reservations.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Submit your enquiry with your route, dates and passenger details. We can have a look at KLM business class
-              tickets and deals, advise on any special offers and help you to get your booking sorted. Just check your
-              flight schedule and ticket conditions first.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

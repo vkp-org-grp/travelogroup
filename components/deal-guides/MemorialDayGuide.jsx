@@ -233,14 +233,6 @@ export default function MemorialDayGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Make Your Group Journey Easier</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Working with a group travel specialist will make it far easier to look at the flights that are available
-              and to understand the booking process.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Travelogroup can have a look at your route, your dates and your passenger requirements. Inquire about
-              Memorial Day weekend flight deals for your route of choice.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

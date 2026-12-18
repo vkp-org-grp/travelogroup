@@ -137,10 +137,6 @@ export default function UnitedGroupGuide({ lead, sidebar, guideIntro }) {
       closing={{
         actions: true,
         heading: 'Group Travel? Let’s Fly United Airlines',
-        paragraphs: [
-          'Planning flights for a group doesn’t have to be complicated. Let Travelogroup bring you closer to your destination.',
-          'Submit your group travel enquiry today and let our team help coordinate your group’s journey from quote to departure.',
-        ],
       }}
     />
   );

@@ -112,10 +112,6 @@ export default function AlaskaGroupGuide({ lead, sidebar, guideIntro }) {
       closing={{
         actions: true,
         heading: 'Ready to Take Off with Alaska Airlines?',
-        paragraphs: [
-          'Planning flights for a group doesn’t have to be complicated. Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer to your destination.',
-          'Submit your group travel enquiry today and let our team help coordinate your group’s journey from quote to departure.',
-        ],
       }}
     />
   );

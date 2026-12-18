@@ -202,11 +202,6 @@ export default function MartinLutherKingGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Plan Your Martin Luther King Weekend Trip</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Group travel enquiries are normally for 10 or more passengers, though of course the airline minimums and
-              group conditions will vary. If your party is smaller than that, you can still get in touch to find out what
-              options may be suitable for you.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

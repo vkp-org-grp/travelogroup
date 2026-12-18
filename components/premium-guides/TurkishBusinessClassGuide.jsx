@@ -226,14 +226,6 @@ export default function TurkishBusinessClassGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Ready to explore Turkish Airlines Business Class flights and deals?</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              A comfortable journey begins with finding the right flight for your requirements.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Travelogroup can help you to explore the various Turkish Airlines Business Class options available on
-              different routes and dates. Just give them your departure city, destination and preferred dates and they’ll
-              get you started.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

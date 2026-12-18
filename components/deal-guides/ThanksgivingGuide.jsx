@@ -191,11 +191,6 @@ export default function ThanksgivingGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Plan Your Thanksgiving Group Trip</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              A smooth holiday starts with realistic dates and organised passenger details. Explore Thanksgiving Day group
-              flights, compare Thanksgiving Group Trips and ask about Thanksgiving Day group travel &amp; Tours options
-              before making a commitment. Travelogroup can help you review available flight choices for your group.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

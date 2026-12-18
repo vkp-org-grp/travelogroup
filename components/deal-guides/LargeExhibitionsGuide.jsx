@@ -206,10 +206,6 @@ export default function LargeExhibitionsGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Ready to book large exhibition deals?</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              <TextLink href="/contact/">Speak to a group specialist</TextLink> to check the flight options and get a quote on your itinerary. Fares and
-              availability are subject to airline confirmation.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

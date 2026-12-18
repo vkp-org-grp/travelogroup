@@ -169,15 +169,6 @@ export default function AeromexicoBusinessClassGuide({ lead, sidebar }) {
         <div className="wrap max-w-[700px] text-center">
           <Reveal>
             <h2 className={H2}>Let’s Plan Your Journey with Aeroméxico Business Class</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Make every part of your group travel journey more comfortable with Aeroméxico Airlines Business Class Deals.
-              Be it a family holiday, a corporate trip or an international group tour, let Travelogroup bring you closer
-              to your destination.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Submit your Business Class travel enquiry today and let our team help coordinate your group’s journey from
-              quote to departure.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

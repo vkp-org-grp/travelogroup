@@ -205,9 +205,6 @@ export default function BlackFridayGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Experience easy booking with Travelogroup</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Share your route, your dates and your passenger count to compare the group options and booking conditions.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

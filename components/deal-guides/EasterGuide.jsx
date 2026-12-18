@@ -244,13 +244,6 @@ export default function EasterGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Make Your Easter Group Journey Easier</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Organising a proper tour takes time. Travelogroup can assist you with your Easter weekend tours and flights.
-              With vacation tours, you can check whether the hotels, transfers and activities are included.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-navy/70">
-              Compare Easter weekend travel deals on the basis of total cost, timing and what the group actually needs.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry

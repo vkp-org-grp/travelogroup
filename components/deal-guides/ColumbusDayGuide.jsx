@@ -251,12 +251,6 @@ export default function ColumbusDayGuide({ lead, sidebar }) {
           <Reveal>
             <p className="eyebrow">Get started</p>
             <h2 className={`${H2} mt-4`}>Make Your Group Journey Easier</h2>
-            <p className="mt-5 text-[16px] leading-relaxed text-navy/70">
-              Travelogroup can help with queries relating to airfares for the Columbus Day weekend and will of course be
-              able to provide you with a comparison of the various schedules available. If you’re traveling with family
-              or with work colleagues, please provide us with the correct details so that the quotation we issue is in
-              accordance with your actual requirements.
-            </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact/" className="btn-gold py-4 text-base">
                 Submit an Enquiry
