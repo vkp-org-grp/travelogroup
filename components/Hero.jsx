@@ -49,7 +49,7 @@ function SlideImage({ name, alt, first }) {
         srcSet={mobile}
         alt={alt}
         loading="eager"
-        fetchpriority={first ? 'high' : 'auto'}
+        fetchPriority={first ? 'high' : 'auto'}
         className="absolute inset-0 h-full w-full object-cover"
       />
     </picture>

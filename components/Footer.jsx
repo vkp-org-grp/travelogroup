@@ -79,6 +79,11 @@ export default function Footer() {
                 Special deals
               </Link>
             </li>
+            <li>
+              <Link href="/sitemap" className="text-sm text-white/85 transition-colors hover:text-white">
+                Sitemap
+              </Link>
+            </li>
           </ul>
         </div>
 

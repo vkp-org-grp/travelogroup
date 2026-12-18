@@ -7,7 +7,8 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "next lint",
-    "test:site": "node scripts/check-site.mjs"
+    "test:site": "node scripts/check-site.mjs",
+    "test:dev": "node scripts/check-dev.mjs"
   },
   "dependencies": {
     "framer-motion": "^11.3.19",

@@ -16,6 +16,7 @@ const validPaths = new Set([
   '/privacy-policy/',
   '/refund-policy/',
   '/terms-condition/',
+  '/sitemap/',
   ...airlines.map((a) => `/group-booking/${a.slug}/`),
   ...businessClass.map((b) => `/premium-class/${b.slug}/`),
   ...deals.map((d) => `/deals/${d.slug}/`),
