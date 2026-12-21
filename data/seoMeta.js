@@ -70,37 +70,37 @@ const seo = {
   },
 
   'aeromexico-airlines-group-booking': {
-    title: 'Aeromexico Group Booking & Reservations',
+    title: 'Aeromexico Group Booking & Travel Deals - Travelogroup',
     keywords: 'Aeromexico Airlines Group Booking, Aeromexico group travel reservations, Aeromexico corporate group travel, Aeromexico bulk flight booking',
   },
 
   'finnair-group-travel-booking': {
-    title: 'Finnair Group Travel Booking & Reservations',
+    title: 'Finnair Group Booking & Flight Status',
     keywords: 'Finnair Airlines Group Booking, Finnair group ticket booking, Finnair group travel reservations, Finnair corporate group travel, Finnair vacation packages',
   },
 
   'avianca-airlines-group-booking': {
-    title: 'Avianca Airlines Group Booking & Reservations',
+    title: 'Avianca Airlines Group Booking - Flight Status - Travelogroup',
     keywords: 'Avianca Airlines Group Booking, Avianca international group travel, Avianca corporate group flights, Avianca Airlines vacation packages, Avianca flights for business groups',
   },
 
   'allegiant-airlines-group-travel': {
-    title: 'Allegiant Airlines Group Booking & Reservations',
+    title: 'Allegiant Airlines Group Flights Booking - Travelogroup',
     keywords: 'Allegiant Airlines Group Booking, Allegiant Group Flight Deals, Allegiant flight booking for group vacations, Allegiant flights for large groups',
   },
 
   'air-china-group-travel': {
-    title: 'Air China Group Booking & Reservations',
+    title: 'Air China Group Flight Booking - Travelogroup',
     keywords: 'Air China Group Flight Booking, Air China corporate group flight deals, Air China business group travel, Air China group booking for business meetings',
   },
 
   'brussels-airlines-group-travel': {
-    title: 'Brussels Airlines Group Booking & Reservations',
+    title: 'Brussels Airlines Group Booking - Online Ticket Booking',
     keywords: 'Brussels Airlines group booking, brussels airlines group flights & deals, Brussels Airlines corporate flight reservations, Brussels Airlines business travel groups',
   },
 
   'qantas-group-travel': {
-    title: 'Qantas Group Booking & Reservations',
+    title: 'Qantas Group Bookings & Travel Reservation - Travelogroup',
     keywords: 'Qantas group booking, Qantas Group Travel Booking, Qantas corporate travel arrangements, Qantas business group travel, qantas airlines flight status',
   },
 
@@ -146,14 +146,14 @@ const seo = {
     keywords: 'el al israel airlines business class, EL AL Business Class Group Flights, EL AL business class flight deals & tickets, EL AL premium class flights',
   },
   'china-southern-airlines-business-class': {
-    title: 'China Southern Airlines Business Class for International Travel',
+    title: 'China Southern Airlines Business Class - Travelogroup',
   },
   'air-canada-business-class': {
-    title: 'Air Canada Airlines Business Class for Premium Travel',
+    title: 'Air Canada Airlines Business Class - Travelogroup',
     keywords: 'air canada airlines business class, Air Canada premium cabin, air canada international business class, air canada business class flights, Air Canada Corporate Business Travel',
   },
   'copa-airlines-business-class': {
-    title: 'Copa Airlines Business Class for a Better Journey',
+    title: 'Copa Airlines Business Class - Travelogroup',
     keywords: 'copa airlines business class, copa airlines business class seats, Copa Airlines Group Business Class Deals, Copa Airlines corporate business class',
   },
   'delta-airlines-business-class': {
