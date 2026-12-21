@@ -81,6 +81,8 @@ export default async function DealPage(props) {
   const hero = CustomGuide?.hero;
   const intro = CustomGuide?.whoWeHelp;
   const cta = CustomGuide?.cta;
+  // a guide can drop the details block entirely (instead of falling back to the default "How it works" text)
+  const hideDetails = CustomGuide?.hideDetails;
 
   const pageTitle = hero?.title ?? d.name;
   const pageBody = hero?.body ?? d.summary;
@@ -133,7 +135,7 @@ export default async function DealPage(props) {
                 )}
                 {intro.note && <p className="mt-6 max-w-[64ch] text-[16px] leading-relaxed text-navy/70">{intro.note}</p>}
               </>
-            ) : (
+            ) : hideDetails ? null : (
               <>
                 <p className="eyebrow">The details</p>
                 <h2 className="h-display mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)]">How it works</h2>
@@ -141,7 +143,7 @@ export default async function DealPage(props) {
               </>
             )}
 
-            {!intro && (
+            {!intro && !hideDetails && (
               <>
                 <h3 className="mt-10 font-display text-lg font-bold">Booking tips</h3>
                 <ul className="mt-5 space-y-4">
@@ -156,7 +158,7 @@ export default async function DealPage(props) {
                 </ul>
               </>
             )}
-            {heading && !CustomGuide?.hasTitleHeading && <MovedIntro heading={linkText(pageTitle, hero?.titleLinks)} body={linkText(pageBody, hero?.links)} image={inlineImage ? undefined : image} />}
+            {heading && !CustomGuide?.hasTitleHeading && <div className={hideDetails ? '[&>div]:!mt-0' : undefined}><MovedIntro heading={linkText(pageTitle, hero?.titleLinks)} body={linkText(pageBody, hero?.links)} image={inlineImage ? undefined : image} /></div>}
     </>
   );
   const formBlock = <SearchWidget compact title={`Get ${/^[aeiou]/i.test(d.name) ? 'an' : 'a'} ${d.name} group quote`} />;

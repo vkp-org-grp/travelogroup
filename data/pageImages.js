@@ -211,6 +211,12 @@ export const pageImages = {
     width: 2100,
     height: 1080,
   },
+  'el-al-airlines-business-class': {
+    src: '/images/el-al-israel-airlines-business-class.webp',
+    alt: 'A midnight-navy leather EL AL Israel Airlines business class flatbed suite lit by a brass sconce overlooking twilight clouds.',
+    width: 2100,
+    height: 1080,
+  },
   'ita-airways-group-booking': {
     src: '/images/ita-airways-group-booking-sunset-jet.webp',
     alt: 'Commercial passenger aircraft taxiing on the runway at golden sunset for ITA Airways group travel',
@@ -220,6 +226,60 @@ export const pageImages = {
   'lufthansa-group-booking': {
     src: '/images/lufthansa-group-booking-airport-travelers.webp',
     alt: 'Group of corporate and leisure travelers walking with luggage through an airport terminal for a Lufthansa group flight',
+    width: 2100,
+    height: 1080,
+  },
+  'aeromexico-airlines-group-booking': {
+    src: '/images/aeromexico-airlines-group-booking.webp',
+    alt: 'A white twin-engine jet soaring above fluffy clouds under a blue sky for Aeromexico Airlines group booking and corporate travel.',
+    width: 2100,
+    height: 1080,
+  },
+  'finnair-group-travel-booking': {
+    src: '/images/finnair-airlines-group-booking.webp',
+    alt: 'An aerial view of a white widebody jet on the tarmac with yellow guide lines ready for Finnair Airlines group booking flights.',
+    width: 2100,
+    height: 1080,
+  },
+  'avianca-airlines-group-booking': {
+    src: '/images/avianca-airlines-group-booking.webp',
+    alt: 'A sunlit white aircraft with aluminum boarding stairs on the apron prepared for Avianca Airlines group booking and travel.',
+    width: 2100,
+    height: 1080,
+  },
+  'allegiant-airlines-group-travel': {
+    src: '/images/allegiant-airlines-group-booking.webp',
+    alt: 'A group of business travelers ascending boarding stairs into a white jet for Allegiant Airlines group booking and corporate trips.',
+    width: 2100,
+    height: 1080,
+  },
+  'brussels-airlines-group-travel': {
+    src: '/images/brussels-airlines-group-booking.webp',
+    alt: 'A smiling flight attendant closes an overhead bin inside a bright cabin for Brussels Airlines group booking and corporate trips.',
+    width: 2100,
+    height: 1080,
+  },
+  'air-china-group-travel': {
+    src: '/images/air-china-group-flight-booking.webp',
+    alt: 'Quilted emerald-green seats with cognac leather headrests and ivory pillows arranged for Air China group flight booking travelers.',
+    width: 2100,
+    height: 1080,
+  },
+  'qantas-group-travel': {
+    src: '/images/qantas-group-booking.webp',
+    alt: 'A symmetrical cabin aisle lined with deep plum and cognac leather seats ready for Qantas group booking and business travel.',
+    width: 2100,
+    height: 1080,
+  },
+  'air-canada-business-class': {
+    src: '/images/air-canada-airlines-business-class.webp',
+    alt: 'A sunlit Air Canada business class suite with a quilted ivory leather seat, fluted walnut walls, and champagne in the premium cabin.',
+    width: 2100,
+    height: 1080,
+  },
+  'copa-airlines-business-class': {
+    src: '/images/copa-airlines-business-class.webp',
+    alt: 'An executive relaxes with espresso in sunlit cognac leather Copa Airlines business class seats beside a closed laptop.',
     width: 2100,
     height: 1080,
   },

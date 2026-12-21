@@ -16,6 +16,13 @@ import LufthansaGroupGuide from '@/components/airline-guides/LufthansaGroupGuide
 import ItaGroupGuide from '@/components/airline-guides/ItaGroupGuide';
 import AirFranceGroupGuide from '@/components/airline-guides/AirFranceGroupGuide';
 import BritishAirwaysGroupGuide from '@/components/airline-guides/BritishAirwaysGroupGuide';
+import AeromexicoGroupGuide from '@/components/airline-guides/AeromexicoGroupGuide';
+import AviancaGroupGuide from '@/components/airline-guides/AviancaGroupGuide';
+import AllegiantGroupGuide from '@/components/airline-guides/AllegiantGroupGuide';
+import AirChinaGroupGuide from '@/components/airline-guides/AirChinaGroupGuide';
+import BrusselsGroupGuide from '@/components/airline-guides/BrusselsGroupGuide';
+import QantasGroupGuide from '@/components/airline-guides/QantasGroupGuide';
+import FinnairGroupGuide from '@/components/airline-guides/FinnairGroupGuide';
 import JapanGroupGuide from '@/components/airline-guides/JapanGroupGuide';
 import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';
@@ -39,6 +46,13 @@ const customGuides = {
   'el-al-airlines-group-booking': ElAlGroupGuide,
   'swiss-airlines-group-booking': SwissGroupGuide,
   'copa-airlines-group-travel': CopaGroupGuide,
+  'aeromexico-airlines-group-booking': AeromexicoGroupGuide,
+  'finnair-group-travel-booking': FinnairGroupGuide,
+  'qantas-group-travel': QantasGroupGuide,
+  'brussels-airlines-group-travel': BrusselsGroupGuide,
+  'air-china-group-travel': AirChinaGroupGuide,
+  'allegiant-airlines-group-travel': AllegiantGroupGuide,
+  'avianca-airlines-group-booking': AviancaGroupGuide,
   'emirates-group-travel-booking': EmiratesGroupGuide,
   'british-airways-group-travel': BritishAirwaysGroupGuide,
   'japan-airlines-group-booking': JapanGroupGuide,
@@ -108,7 +122,7 @@ export default async function AirlinePage(props) {
     <>
       <PageSchema path={`/group-booking/${a.slug}/`} />
       <PageHero
-        eyebrow="Group booking"
+        eyebrow={CustomGuide?.heroLabel ?? "Group booking"}
         title={heading ?? pageTitle}
         breadcrumb={breadcrumb}
         body={heading ? '' : pageBody}

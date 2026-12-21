@@ -11,19 +11,6 @@ const hero = {
   body: 'Explore Veterans Day Group Flights with Travelogroup. Compare group fares, flexible routes and the ease of booking.',
 };
 
-// Replaces the "The details / How it works" block under the banner.
-const whoWeHelp = {
-  label: 'Veterans Day Group Flights',
-  heading: 'Group travel features',
-  list: [
-    'Group itinerary options for organised parties',
-    'Route and schedule comparisons',
-    'Help reviewing baggage rules, payment deadlines and ticket conditions',
-    'Enquiries for group airfare deals around Veterans Day',
-    'Support for eligible Military group flights, subject to airline rules',
-  ],
-};
-
 const metaDescription =
   'Look at Veterans Day flights and group airfare deals around Veterans Day. Compare routes, schedules and group booking options with Travelogroup.';
 
@@ -222,5 +209,6 @@ export default function VeteransDayGuide({ lead, sidebar }) {
 }
 
 VeteransDayGuide.hero = hero;
-VeteransDayGuide.whoWeHelp = whoWeHelp;
+// no details block under the banner (the page starts straight with the title and intro)
+VeteransDayGuide.hideDetails = true;
 VeteransDayGuide.metaDescription = metaDescription;

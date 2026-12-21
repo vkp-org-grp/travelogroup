@@ -155,6 +155,60 @@ export const businessClass = [
     ],
     img: '/images/turkish-airlines-a350-business-class.jpg',
   },
+  {
+    slug: 'el-al-airlines-business-class',
+    airlineSlug: 'el-al-airlines-group-booking',
+    name: 'EL AL Israel Airlines',
+    cabin: 'El Al Business Class',
+    highlight: 'Lie-flat suites, premium dining and King David Lounge access on long-haul flights from Tel Aviv',
+    features: [
+      'King David Lounge access at Ben Gurion Airport in Tel Aviv',
+      'Fully flat beds in a 1-2-1 layout with direct aisle access on the Boeing 787 Dreamliner',
+      'Israeli-inspired dining with a selection of Israeli wines',
+      'Dedicated check-in counters and priority airport services',
+    ],
+    img: '/images/el-al-airlines-group-flights-departure.webp',
+  },
+  {
+    slug: 'china-southern-airlines-business-class',
+    name: 'China Southern Airlines',
+    cabin: 'China Southern Business Class',
+    highlight: 'Lie-flat seating on selected A350 and Boeing 787 aircraft for international travel',
+    features: [
+      'Lie-flat seats on selected Boeing 787 and Airbus A350 aircraft',
+      'Personal entertainment screens and adjustable reading lights',
+      'Dedicated check-in, priority boarding and lounge access for eligible tickets',
+      'Two checked bags of 32 kg each on published international business fares',
+    ],
+    img: '/images/1517479149777-5f3b1511d5ad.jpg',
+  },
+  {
+    slug: 'air-canada-business-class',
+    name: 'Air Canada',
+    cabin: 'Air Canada Business Class',
+    highlight: 'Signature Class Executive Suites with fully flat beds on selected long-haul routes',
+    features: [
+      'Fully flat Executive Suites on the A330, Boeing 777 and Boeing 787',
+      'Dedicated check-in, priority boarding and priority baggage handling',
+      'Access to selected Air Canada lounges before departure',
+      'Three checked bags of 32 kg each on general Business Class fares',
+    ],
+    img: '/images/1517479149777-5f3b1511d5ad.jpg',
+  },
+  {
+    slug: 'copa-airlines-business-class',
+    airlineSlug: 'copa-airlines-group-travel',
+    name: 'Copa Airlines',
+    cabin: 'Copa Airlines Business Class',
+    highlight: 'Dreams Business Class with fully flat beds on selected Boeing 737 MAX 9 aircraft',
+    features: [
+      'Fully flat Dreams seats on selected Boeing 737 MAX 9 aircraft',
+      'Priority check-in and boarding at Tocumen International Airport and beyond',
+      'Access to selected Copa Club lounges for eligible passengers',
+      'Two checked bags of 32 kg each on Business Class fares',
+    ],
+    img: '/images/1517479149777-5f3b1511d5ad.jpg',
+  },
 ];
 
 export function getBusinessClass(slug) {

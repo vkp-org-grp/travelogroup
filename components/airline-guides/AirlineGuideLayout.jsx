@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import Link from '@/components/SlashLink';
 import { Phone } from 'lucide-react';
 import { site } from '@/data/site';
@@ -35,6 +36,8 @@ export default function AirlineGuideLayout({
   audienceIntro,
   beforeProcess,
   afterProcess,
+  afterAudience,
+  afterTerms,
   guideLabel = false,
   guideIntro,
   lead,
@@ -131,11 +134,18 @@ export default function AirlineGuideLayout({
               )}
 
               <Reveal className={lead ? 'mt-10' : undefined}>
-                {guideLabel && <p className="eyebrow">Group travel guide</p>}
+                {guideLabel && <p className="eyebrow">{guideLabel === true ? 'Group travel guide' : guideLabel}</p>}
                 {guideIntro && (
                   <div className="mb-10">
                     <h2 className={`${H2} mt-4`}>{guideIntro.heading}</h2>
-                    <p className="mt-6">{b(guideIntro.body)}</p>
+                    {(Array.isArray(guideIntro.body) ? guideIntro.body : [guideIntro.body]).map((text, i) => (
+                      <Fragment key={text}>
+                        <p className={i === 0 ? 'mt-6' : guideIntro.imageAfterFirst && i === 1 ? 'mt-10' : 'mt-4'}>{b(text)}</p>
+                        {i === 0 && guideIntro.imageAfterFirst && guideIntro.image && (
+                          <img {...guideIntro.image} loading="lazy" decoding="async" className="mt-10 h-auto w-full rounded-2xl shadow-card" />
+                        )}
+                      </Fragment>
+                    ))}
                     {guideIntro.facts && (
                       <ul className="mt-4">
                         {guideIntro.facts.map(([label, value]) => (
@@ -145,7 +155,7 @@ export default function AirlineGuideLayout({
                         ))}
                       </ul>
                     )}
-                    {guideIntro.image && (
+                    {guideIntro.image && !guideIntro.imageAfterFirst && (
                       // same 40px gap above and below (the wrapper's mb-10)
                       <img {...guideIntro.image} loading="lazy" decoding="async" className="mt-10 h-auto w-full rounded-2xl shadow-card" />
                     )}
@@ -158,19 +168,21 @@ export default function AirlineGuideLayout({
                     {b(text)}
                   </p>
                 ))}
-                <ul className={why.checklist ? 'mt-4 !list-none !pl-0' : 'mt-4'}>
-                  {(why.benefits ?? []).map(([t, text]) => (
-                    <li key={text}>
-                      {why.checklist && <span aria-hidden="true">{why.checklist === true ? '✅' : why.checklist} </span>}
-                      {t && (
-                        <>
-                          <strong>{t}:</strong>{' '}
-                        </>
-                      )}
-                      {b(text)}
-                    </li>
-                  ))}
-                </ul>
+                {(why.benefits ?? []).length > 0 && (
+                  <ul className={why.checklist ? 'mt-4 !list-none !pl-0' : 'mt-4'}>
+                    {(why.benefits ?? []).map(([t, text]) => (
+                      <li key={text}>
+                        {why.checklist && <span aria-hidden="true">{why.checklist === true ? '✅' : why.checklist} </span>}
+                        {t && (
+                          <>
+                            <strong>{t}:</strong>{' '}
+                          </>
+                        )}
+                        {b(text)}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </Reveal>
 
               {beforeProcess && <Reveal className="mt-10">{beforeProcess}</Reveal>}
@@ -179,12 +191,16 @@ export default function AirlineGuideLayout({
               {termsFirst ? (
                 <>
                   <div className="mt-10">{termsBlock}</div>
+                  {afterTerms && <Reveal className="mt-10">{afterTerms}</Reveal>}
                   <div className="mt-10">{audienceBlock}</div>
+                  {afterAudience && <Reveal className="mt-10">{afterAudience}</Reveal>}
                 </>
               ) : (
                 <>
                   <div className="mt-10">{audienceBlock}</div>
+                  {afterAudience && <Reveal className="mt-10">{afterAudience}</Reveal>}
                   <div className="mt-10">{termsBlock}</div>
+                  {afterTerms && <Reveal className="mt-10">{afterTerms}</Reveal>}
                 </>
               )}
             </div>
@@ -234,7 +250,7 @@ export default function AirlineGuideLayout({
           )}
 
           <Reveal className={title ? 'mt-10' : undefined}>
-            {!title && guideLabel && <p className="eyebrow">Group travel guide</p>}
+            {!title && guideLabel && <p className="eyebrow">{guideLabel === true ? 'Group travel guide' : guideLabel}</p>}
             <h2 className={guideLabel && !title ? `${H2} mt-4` : H2}>{why.heading}</h2>
             {why.intro && <p className="mt-6">{b(why.intro)}</p>}
             {why.paragraphs?.map((text) => (

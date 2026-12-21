@@ -4127,5 +4127,1192 @@
         ]
       }
     ]
+  },
+  "/premium-class/el-al-airlines-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/el-al-airlines-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/el-al-airlines-business-class/",
+        "name": "El Al Israel Airlines Business Class - First Class Tickets",
+        "headline": "El Al Israel Airlines Business Class",
+        "description": "Travel with EL AL Business Class and enjoy comfortable seating, premium dining, lounge access and priority airport services on your next journey.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/el-al-airlines-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/el-al-airlines-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/el-al-airlines-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/el-al-airlines-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "El Al Israel Airlines Business Class",
+            "item": "https://travelogroup.com/premium-class/el-al-airlines-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/el-al-airlines-business-class/#service",
+        "name": "El Al Israel Airlines Business Class Booking",
+        "serviceType": "El Al Business Class Flight Booking",
+        "description": "Travel with EL AL Business Class and enjoy comfortable seating, premium dining, lounge access and priority airport services on your next journey.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/el-al-airlines-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/el-al-airlines-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/el-al-airlines-business-class/",
+        "name": "El Al Israel Airlines Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is business class like on El Al?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Al business class ranges from lie-flat seats on Boeing 787 Dreamliners for long-haul flights to wide reclining seats for shorter routes, paired with exquisite dining luxury amenities and premium services onboard."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What’s the difference between premium and business class on El Al?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Al Business Class offers lie-flat seats and airport lounge access, while Premium Class offers wider reclining seats with extra legroom."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does EL AL business class lie flat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seating depends on the aircraft—El Al has fully lie-flat seats on its Boeing 787 Dreamliners and retrofitted Boeing 777s, while narrow-body aircrafts usually have recliner seats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is El Al considered a good airline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Al is widely known for its unmatched security and connectivity to Israel and modern long-haul jets, making it a great option for flyers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I bid for an upgrade on El Al?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, El Al Airlines allows upgrades by placing a bid up to 6 hours before your scheduled departure time."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/china-southern-airlines-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/",
+        "name": "China Southern Airlines Business Class for International Travel",
+        "headline": "China Southern Airlines Business Class",
+        "description": "Explore China Southern Airlines Business Class flights, cabin facilities and A350 seating. Get help comparing premium flight options with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "China Southern Airlines Business Class",
+            "item": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/#service",
+        "name": "China Southern Airlines Business Class Booking",
+        "serviceType": "China Southern Business Class Flight Booking",
+        "description": "Explore China Southern Airlines Business Class flights, cabin facilities and A350 seating. Get help comparing premium flight options with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/china-southern-airlines-business-class/",
+        "name": "China Southern Airlines Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "1. How do I book China Southern Airlines Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Get in touch with Travelogroup with your destination and travel dates and our team will be able to help you look at the premium flight options available."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2. Does China Southern Business Class have flat beds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The selected Boeing 787 and Airbus A350 aircraft do have seats that recline all the way to a fully flat bed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "3. What is the seating configuration in China Southern A350 Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The published A350-900 configuration has 28 business class seats (43\" seat pitch, 23\" seat width)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "4. How much checked baggage can business class passengers take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The allowance is route and fare dependent. The published domestic allowance is 30kg, general international business fares allow two checked pieces of up to 32kg each."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/air-canada-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/air-canada-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/air-canada-business-class/",
+        "name": "Air Canada Airlines Business Class for Premium Travel",
+        "headline": "Air Canada Business Class",
+        "description": "Explore Air Canada Business Class flights, Signature Class seating and premium cabin facilities. Get assistance with international and corporate bookings.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/air-canada-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/air-canada-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/air-canada-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/air-canada-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Air Canada Business Class",
+            "item": "https://travelogroup.com/premium-class/air-canada-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/air-canada-business-class/#service",
+        "name": "Air Canada Business Class Booking",
+        "serviceType": "Air Canada Business Class Flight Booking",
+        "description": "Explore Air Canada Business Class flights, Signature Class seating and premium cabin facilities. Get assistance with international and corporate bookings.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/air-canada-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/air-canada-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/air-canada-business-class/",
+        "name": "Air Canada Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "1. Does Air Canada Business Class have flat beds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Signature Class offers fully flat Executive Suites on a number of the international aircraft (A330, 777 and 787)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2. Does Air Canada Business Class include lounge access?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Eligible passengers have access to selected Air Canada lounges (depending on their ticket and departure airport)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "3. Can I upgrade my economy ticket?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Eligible passengers can apply via AC Bid Upgrade. Some fare types and group bookings are excluded."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "4. What is the checked baggage allowance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "General Business Class has three checked bags at 32kg each. Route conditions apply."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "5. How do I go about booking Air Canada Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Contact Travelogroup on +1-888-608-7453 or simply email them with your preferred travel dates and destination."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/premium-class/copa-airlines-business-class/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/premium-class/copa-airlines-business-class/#webpage",
+        "url": "https://travelogroup.com/premium-class/copa-airlines-business-class/",
+        "name": "Copa Airlines Business Class for a Better Journey",
+        "headline": "Copa Airlines Business Class",
+        "description": "Find Copa Airlines Business Class, Dream Cabin seating, and premium travel options. Get assistance with international reservations and corporate bookings.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/premium-class/copa-airlines-business-class/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/premium-class/copa-airlines-business-class/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/premium-class/copa-airlines-business-class/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/premium-class/copa-airlines-business-class/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Premium Class",
+            "item": "https://travelogroup.com/premium-class/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Copa Airlines Business Class",
+            "item": "https://travelogroup.com/premium-class/copa-airlines-business-class/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/premium-class/copa-airlines-business-class/#service",
+        "name": "Copa Airlines Business Class Booking",
+        "serviceType": "Copa Airlines Business Class Flight Booking",
+        "description": "Find Copa Airlines Business Class, Dream Cabin seating, and premium travel options. Get assistance with international reservations and corporate bookings.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/premium-class/copa-airlines-business-class/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/premium-class/copa-airlines-business-class/#faq",
+        "url": "https://travelogroup.com/premium-class/copa-airlines-business-class/",
+        "name": "Copa Airlines Business Class Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "1. Does Copa Airlines have fully flat Business Class seats?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. On selected Boeing 737 MAX 9 aircraft, the Dreams Business Class has fully flat seats. On other aircraft the seats are reclining."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2. Does Copa Airlines Business Class include lounge access?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Eligible passengers can access certain Copa Club lounges. Access is subject to the ticket and applicable conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "3. Can I upgrade my economy ticket to Copa Airlines Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Eligible passengers can request an upgrade through several options, including an upgrade offer or an instant upgrade. Availability is subject to flight."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "4. Does Copa offer extra baggage in Business Class?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Business Class generally includes two checked bags (up to 32kg each) and a carry-on. Check the fare conditions of the fare you’ve purchased."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "5. How do I go about arranging a Copa Airlines corporate booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Get in touch with Travelogroup with your passenger numbers, routes and travel dates. Their team can then go on to discuss the fares and booking options available."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/aeromexico-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/",
+        "name": "Aeromexico Group Booking & Reservations",
+        "headline": "Aeromexico Airlines Group Flights",
+        "description": "Find out about Aeromexico Group Booking & Reservations for business, family and group travel. Compare fares, routes and booking support by airline with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Aeromexico Group Booking",
+            "item": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/#service",
+        "name": "Aeromexico Group Booking",
+        "serviceType": "Aeromexico Group Flight Booking",
+        "description": "Find out about Aeromexico Group Booking & Reservations for business, family and group travel. Compare fares, routes and booking support by airline with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/aeromexico-airlines-group-booking/",
+        "name": "Aeromexico Airlines Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "1. How do I make an Aeromexico Airlines Group booking via Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Just let us know your route, dates and number of passengers. A specialist will then be able to look at your group travel bookings and the options available."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2. Can I have Special Aeromexico group fares?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Ask for a flight quote on your itinerary. Fares are dependent on availability, route and booking conditions; no guarantees on savings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "3. How do I check the status of an Aeromexico Airlines flight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check the Aeromexico website or app for the latest flight information and any changes to the schedule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "4. Can businesses arrange Aeromexico bulk flight bookings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Businesses can put in the dates, the destinations and the number of passengers. Corporate group travel availability is subject to airline terms. Check Airlines flight fares and flight status via the official website."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/finnair-group-travel-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/finnair-group-travel-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/finnair-group-travel-booking/",
+        "name": "Finnair Group Travel Booking & Reservations",
+        "headline": "Finnair Airlines Group Travel: Book or Reserve Group Tickets Easily with Travelogroup",
+        "description": "Plan group trips via Finnair Group Flights Booking. Co-ordinated bookings, clear fare options and dedicated support for 10 or more.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/finnair-group-travel-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/finnair-group-travel-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/finnair-group-travel-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/finnair-group-travel-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Finnair Group Booking",
+            "item": "https://travelogroup.com/group-booking/finnair-group-travel-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/finnair-group-travel-booking/#service",
+        "name": "Finnair Group Booking",
+        "serviceType": "Finnair Group Flight Booking",
+        "description": "Plan group trips via Finnair Group Flights Booking. Co-ordinated bookings, clear fare options and dedicated support for 10 or more.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/finnair-group-travel-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/finnair-group-travel-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/finnair-group-travel-booking/",
+        "name": "Finnair Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I have both domestic and international Finnair group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can enquire about eligible domestic connections and international itineraries operated by Finnair and its partners. Just let us know your route, dates and group size and our team will look at the options and be able to assist you with your group flights."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are cheap Finnair group flights always available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Cheap group flights, fare offers and ticket deals are all subject to route, dates, demand and airline approval. We can check the available flight rates for your proposed itinerary."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I check Finnair Airlines flight status?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For booking details, eligible passengers can also manage to book online. Check Finnair’s flight status once more prior to heading to the airport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I have Finnair corporate group travel for a company event?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Please send us your passenger numbers, destination, dates and schedule. We can then check corporate group travel requirements and provide you with a quote."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/avianca-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/",
+        "name": "Avianca Airlines Group Booking & Reservations",
+        "headline": "Avianca Airlines Group Travel: Book and Reserve Group Tickets Easily with Travelogroup",
+        "description": "Plan group trips with Avianca Airlines Group Travel, with coordinated flight options and booking support available for 10 or more passengers.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Avianca Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/#service",
+        "name": "Avianca Airlines Group Booking",
+        "serviceType": "Avianca Airlines Group Flight Booking",
+        "description": "Plan group trips with Avianca Airlines Group Travel, with coordinated flight options and booking support available for 10 or more passengers.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/avianca-airlines-group-booking/",
+        "name": "Avianca Airlines Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I have domestic and international group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Enquire about eligible domestic and international itineraries. Provide us with your route, dates and number of passengers for a group booking proposal and Avianca international group travel options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are fare offers or ticket discounts guaranteed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Offers and discounts are subject to availability, route, dates and airline approval. Ask our team to look at the current options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I check Avianca Airlines flight status?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the airline’s official channels for updates. The booking details may be available via Avianca Airlines’ Manage Booking. Re-check before you head to the airport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I arrange Avianca for business groups?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Let us know where you’re going, your dates, number of passengers and the company requirements. We can look at the corporate group flights."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/allegiant-airlines-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/",
+        "name": "Allegiant Airlines Group Booking & Reservations",
+        "headline": "Allegiant Airlines Group Flights Made Simple for Every Journey",
+        "description": "Plan group trips via Allegiant Airlines Group Booking, with coordinated travel support and flight options available for holidays, business trips and more.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Allegiant Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/#service",
+        "name": "Allegiant Airlines Group Booking",
+        "serviceType": "Allegiant Airlines Group Flight Booking",
+        "description": "Plan group trips via Allegiant Airlines Group Booking, with coordinated travel support and flight options available for holidays, business trips and more.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/allegiant-airlines-group-travel/",
+        "name": "Allegiant Airlines Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I get Allegiant group flights for our holiday trips?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enquire about holiday and holiday package trips on routes operated by Allegiant. Just give us your dates and number of passengers for a group booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are Allegiant Group flight deals guaranteed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Group flight deals are subject to route, dates and availability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I check Allegiant Air flight status?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use official channels for updates. Always check flight status prior to travelling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can schools or companies organise group travel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Schools can enquire about school trips, a business group can enquire about business travel etc. The options available will of course depend on route availability."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/air-china-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/air-china-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/air-china-group-travel/",
+        "name": "Air China Group Booking & Reservations",
+        "headline": "Bring Your Group Together with Seamless Air China Travel",
+        "description": "Book group travel with Air China Group flight booking support and find out about Air China Airlines business class options.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/air-china-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/air-china-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/air-china-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/air-china-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Air China Group Booking",
+            "item": "https://travelogroup.com/group-booking/air-china-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/air-china-group-travel/#service",
+        "name": "Air China Group Booking",
+        "serviceType": "Air China Group Flight Booking",
+        "description": "Book group travel with Air China Group flight booking support and find out about Air China Airlines business class options.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/air-china-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/air-china-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/air-china-group-travel/",
+        "name": "Air China Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I get both domestic and international group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Let us know your point of departure, point of arrival, dates and number of passengers and our team will look at the routes available and put together a proposal for your group."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do you need to know in order to take group travel enquiries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Give us the travel dates, route, number of passengers and a contact email or telephone number. If the dates are flexible, then please provide some alternatives so that we can compare the various schedules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I organise group travel for company events?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Businesses can share event details, destinations and preferred times. We can look at options for colleagues travelling together, subject to route availability and airline terms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I have a look at the itinerary prior to us confirming it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can have a look at the proposed timetable, fare conditions, payment deadlines and passenger requirements prior to making your decision as to whether or not to go ahead. You must confirm all the details in writing."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/brussels-airlines-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/",
+        "name": "Brussels Airlines Group Booking & Reservations",
+        "headline": "Make Every Group Journey Memorable with Brussels Airlines",
+        "description": "Book Brussels Airlines flights as a group with group booking arrangements, some useful booking advice and, of course, the option to book business class.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Brussels Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/#service",
+        "name": "Brussels Airlines Group Booking",
+        "serviceType": "Brussels Airlines Group Flight Booking",
+        "description": "Book Brussels Airlines flights as a group with group booking arrangements, some useful booking advice and, of course, the option to book business class.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/brussels-airlines-group-travel/",
+        "name": "Brussels Airlines Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I just ask about group flights both domestic and international?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Let us know your point of departure, point of arrival, dates and number of passengers and our team will look at the routes available and put together a proposal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I go about booking tickets for a large group?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Just let us know your itinerary and number of passengers and our team will be able to go through the ticketing requirements and what comes next."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I book Brussels Airlines for a company event?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Businesses can discuss Brussels Airlines options for meetings, conferences and for employee travel (subject to availability)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I get some help with my itinerary?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Get in touch with our team for travel reservations and booking assistance. You’ll be able to review the proposed itinerary and terms prior to confirmation."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/qantas-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/qantas-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/qantas-group-travel/",
+        "name": "Qantas Group Booking & Reservations",
+        "headline": "Qantas Group Booking for Your Next Journey",
+        "description": "Arrange Qantas group bookings for business meetings, educational trips and family travel. Get help with your group bookings via Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/qantas-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/qantas-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/qantas-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/qantas-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Qantas Group Bookings",
+            "item": "https://travelogroup.com/group-booking/qantas-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/qantas-group-travel/#service",
+        "name": "Qantas Group Bookings",
+        "serviceType": "Qantas Group Bookings",
+        "description": "Arrange Qantas group bookings for business meetings, educational trips and family travel. Get help with your group bookings via Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/qantas-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/qantas-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/qantas-group-travel/",
+        "name": "Qantas Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I make a Qantas group booking for 10 or more passengers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Contact Travelogroup to enquire about group fares and available reservation options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Qantas group travel be arranged for business meetings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Corporate teams can enquire about coordinated flights for meetings, conferences and business visits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I check Qantas flight status?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can check flight status via flight number or route details through the Qantas flight status service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can an educational group request Qantas group fares?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Schools and universities can ask about appropriate arrangements for educational visits and overseas programmes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What details do we need in order to do passenger bookings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You will generally need passenger names, travel dates, destination and other required booking information."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

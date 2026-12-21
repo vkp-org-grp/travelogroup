@@ -12,6 +12,10 @@ import EmiratesBusinessClassGuide from '@/components/premium-guides/EmiratesBusi
 import KlmBusinessClassGuide from '@/components/premium-guides/KlmBusinessClassGuide';
 import AirFranceBusinessClassGuide from '@/components/premium-guides/AirFranceBusinessClassGuide';
 import TurkishBusinessClassGuide from '@/components/premium-guides/TurkishBusinessClassGuide';
+import ElAlBusinessClassGuide from '@/components/premium-guides/ElAlBusinessClassGuide';
+import ChinaSouthernBusinessClassGuide from '@/components/premium-guides/ChinaSouthernBusinessClassGuide';
+import AirCanadaBusinessClassGuide from '@/components/premium-guides/AirCanadaBusinessClassGuide';
+import CopaBusinessClassGuide from '@/components/premium-guides/CopaBusinessClassGuide';
 import SearchWidget from '@/components/SearchWidget';
 import { Reveal } from '@/components/Motion';
 import { businessClass, getBusinessClass } from '@/data/businessClass';
@@ -35,6 +39,10 @@ const customGuides = {
   'klm-airlines-business-class': KlmBusinessClassGuide,
   'air-france-business-class': AirFranceBusinessClassGuide,
   'turkish-airlines-business-class': TurkishBusinessClassGuide,
+  'copa-airlines-business-class': CopaBusinessClassGuide,
+  'air-canada-business-class': AirCanadaBusinessClassGuide,
+  'china-southern-airlines-business-class': ChinaSouthernBusinessClassGuide,
+  'el-al-airlines-business-class': ElAlBusinessClassGuide,
 };
 
 export function generateStaticParams() {

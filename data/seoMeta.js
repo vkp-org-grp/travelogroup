@@ -69,6 +69,41 @@ const seo = {
     keywords: 'Japan Airlines Group Travel, Japan Airlines Group Flights, Japan Airlines Group reservations',
   },
 
+  'aeromexico-airlines-group-booking': {
+    title: 'Aeromexico Group Booking & Reservations',
+    keywords: 'Aeromexico Airlines Group Booking, Aeromexico group travel reservations, Aeromexico corporate group travel, Aeromexico bulk flight booking',
+  },
+
+  'finnair-group-travel-booking': {
+    title: 'Finnair Group Travel Booking & Reservations',
+    keywords: 'Finnair Airlines Group Booking, Finnair group ticket booking, Finnair group travel reservations, Finnair corporate group travel, Finnair vacation packages',
+  },
+
+  'avianca-airlines-group-booking': {
+    title: 'Avianca Airlines Group Booking & Reservations',
+    keywords: 'Avianca Airlines Group Booking, Avianca international group travel, Avianca corporate group flights, Avianca Airlines vacation packages, Avianca flights for business groups',
+  },
+
+  'allegiant-airlines-group-travel': {
+    title: 'Allegiant Airlines Group Booking & Reservations',
+    keywords: 'Allegiant Airlines Group Booking, Allegiant Group Flight Deals, Allegiant flight booking for group vacations, Allegiant flights for large groups',
+  },
+
+  'air-china-group-travel': {
+    title: 'Air China Group Booking & Reservations',
+    keywords: 'Air China Group Flight Booking, Air China corporate group flight deals, Air China business group travel, Air China group booking for business meetings',
+  },
+
+  'brussels-airlines-group-travel': {
+    title: 'Brussels Airlines Group Booking & Reservations',
+    keywords: 'Brussels Airlines group booking, brussels airlines group flights & deals, Brussels Airlines corporate flight reservations, Brussels Airlines business travel groups',
+  },
+
+  'qantas-group-travel': {
+    title: 'Qantas Group Booking & Reservations',
+    keywords: 'Qantas group booking, Qantas Group Travel Booking, Qantas corporate travel arrangements, Qantas business group travel, qantas airlines flight status',
+  },
+
   // ---- Premium class ----
   'united-airlines-business-class': {
     title: 'United Airlines Business Class International Flights | Travelogroup',
@@ -105,6 +140,21 @@ const seo = {
   'turkish-airlines-business-class': {
     title: 'Turkish Airlines Business Class Flights - Review & Offers',
     keywords: 'turkish airlines business class, Turkish Airlines Business Class Flights & Deals, Turkish Airlines premium flight tickets, Turkish Airlines A350 Business Class, turkish airlines business class booking',
+  },
+  'el-al-airlines-business-class': {
+    title: 'El Al Israel Airlines Business Class - First Class Tickets',
+    keywords: 'el al israel airlines business class, EL AL Business Class Group Flights, EL AL business class flight deals & tickets, EL AL premium class flights',
+  },
+  'china-southern-airlines-business-class': {
+    title: 'China Southern Airlines Business Class for International Travel',
+  },
+  'air-canada-business-class': {
+    title: 'Air Canada Airlines Business Class for Premium Travel',
+    keywords: 'air canada airlines business class, Air Canada premium cabin, air canada international business class, air canada business class flights, Air Canada Corporate Business Travel',
+  },
+  'copa-airlines-business-class': {
+    title: 'Copa Airlines Business Class for a Better Journey',
+    keywords: 'copa airlines business class, copa airlines business class seats, Copa Airlines Group Business Class Deals, Copa Airlines corporate business class',
   },
   'delta-airlines-business-class': {
     title: 'Delta Air Lines Business Class Flights & Tickets',

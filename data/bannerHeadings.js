@@ -17,6 +17,13 @@ export const bannerHeadings = {
   'copa-airlines-group-travel': 'Copa Airlines Group Booking',
   'ita-airways-group-booking': 'ITA Airways Group Booking',
   'air-france-group-booking': 'Air France Group Booking',
+  'aeromexico-airlines-group-booking': 'Aeromexico Group Booking',
+  'finnair-group-travel-booking': 'Finnair Group Booking',
+  'avianca-airlines-group-booking': 'Avianca Airlines Group Booking',
+  'allegiant-airlines-group-travel': 'Allegiant Airlines Group Booking',
+  'air-china-group-travel': 'Air China Group Booking',
+  'brussels-airlines-group-travel': 'Brussels Airlines Group Booking',
+  'qantas-group-travel': 'Qantas Group Bookings',
   'japan-airlines-group-booking': 'Japan Airlines Group Booking',
 
   // Premium class
@@ -30,6 +37,10 @@ export const bannerHeadings = {
   'emirates-business-class': 'Emirates Business Class Flights',
   'turkish-airlines-business-class': 'Turkish Airlines Business Class',
   'air-france-business-class': 'Air France Business Class Flights',
+  'el-al-airlines-business-class': 'El Al Israel Airlines Business Class',
+  'china-southern-airlines-business-class': 'China Southern Airlines Business Class',
+  'air-canada-business-class': 'Air Canada Business Class',
+  'copa-airlines-business-class': 'Copa Airlines Business Class',
   'klm-airlines-business-class': 'KLM Royal Dutch Airlines Business Class',
 
   // Special offers

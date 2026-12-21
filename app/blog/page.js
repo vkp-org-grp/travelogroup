@@ -26,7 +26,7 @@ export default function BlogIndex() {
         <div className="wrap">
           <Reveal>
             <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-              {posts.map((p) => (
+              {posts.map((p, i) => (
                 <Link key={p.slug} href={`/blog/${p.slug}`} className="group card flex flex-col">
                   <div className="relative h-64 overflow-hidden">
                     <Image
@@ -34,6 +34,7 @@ export default function BlogIndex() {
                       alt={p.imageAlt}
                       fill
                       unoptimized
+                      loading={i < 3 ? 'eager' : undefined}
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                     />
