@@ -283,4 +283,28 @@ export const pageImages = {
     width: 2100,
     height: 1080,
   },
+  'china-southern-group-travel': {
+    src: '/images/china-southern-airlines-group-booking.webp',
+    alt: 'Rows of burgundy fabric seats with cognac leather headrests along sunlit windows for China Southern Airlines group booking flights.',
+    width: 2100,
+    height: 1080,
+  },
+  'latam-airlines-group-booking': {
+    src: '/images/latam-airlines-group-booking.webp',
+    alt: 'Passengers settling into slate-blue cabin seats with blue pillows for LATAM Airlines group booking and corporate group travel.',
+    width: 2100,
+    height: 1080,
+  },
+  'westjet-group-travel': {
+    src: '/images/westjet-airlines-group-booking.webp',
+    alt: 'Deep navy recliner seats with white headrest covers and footrests beside sunlit windows for WestJet Airlines group booking trips.',
+    width: 2100,
+    height: 1080,
+  },
+  'air-canada-group-booking': {
+    src: '/images/air-canada-group-booking.webp',
+    alt: 'Clean blue aircraft seats with light-grey headrests lined beside bright windows for Air Canada group booking and team travel.',
+    width: 2100,
+    height: 1080,
+  },
 };

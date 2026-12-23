@@ -24,6 +24,10 @@ export const bannerHeadings = {
   'air-china-group-travel': 'Air China Group Booking',
   'brussels-airlines-group-travel': 'Brussels Airlines Group Booking',
   'qantas-group-travel': 'Qantas Group Bookings',
+  'china-southern-group-travel': 'China Southern Airlines Group Booking',
+  'latam-airlines-group-booking': 'Latam Airlines Group Booking',
+  'westjet-group-travel': 'Westjet Airlines Group Booking',
+  'air-canada-group-booking': 'Air Canada Group Booking',
   'japan-airlines-group-booking': 'Japan Airlines Group Booking',
 
   // Premium class

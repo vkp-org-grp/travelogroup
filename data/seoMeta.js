@@ -104,6 +104,26 @@ const seo = {
     keywords: 'Qantas group booking, Qantas Group Travel Booking, Qantas corporate travel arrangements, Qantas business group travel, qantas airlines flight status',
   },
 
+  'china-southern-group-travel': {
+    title: 'China Southern Airlines Group Booking - Travelogroup',
+    keywords: 'china southern airlines group booking, china southern airlines flight status & deals, China Southern corporate group booking, China Southern business group travel',
+  },
+
+  'latam-airlines-group-booking': {
+    title: 'Latam Airlines Group Booking - Travelogroup',
+    keywords: 'Latam Airlines Group Booking, Latam Business Group Travel, Latam Airlines Corporate Group Booking, Latam Corporate Bulk Flight Tickets',
+  },
+
+  'westjet-group-travel': {
+    title: 'Westjet Airlines Group Booking Flight Deals - Travelogroup',
+    keywords: 'Westjet Airlines Group Booking, Westjet Corporate Group Booking, Westjet Business Group Travel, Westjet Airlines Flight Deals, Westjet Airlines Flight Status',
+  },
+
+  'air-canada-group-booking': {
+    title: 'Air Canada Group Booking & Flight Status - Travelogroup',
+    keywords: 'Air Canada group booking, Air Canada group travel booking, Air Canada corporate group booking, Air Canada business group travel, air canada airlines reservations',
+  },
+
   // ---- Premium class ----
   'united-airlines-business-class': {
     title: 'United Airlines Business Class International Flights | Travelogroup',

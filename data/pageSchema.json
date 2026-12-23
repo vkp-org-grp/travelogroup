@@ -5314,5 +5314,457 @@
         ]
       }
     ]
+  },
+  "/group-booking/china-southern-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/china-southern-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/china-southern-group-travel/",
+        "name": "China Southern Airlines Group Booking - Travelogroup",
+        "headline": "China Southern Airlines Group Flights",
+        "description": "Make China Southern group flight booking with ease through Travelogroup. Explore flight options, group booking details and travel arrangements for your next group journey.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/china-southern-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/china-southern-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/china-southern-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/china-southern-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "China Southern Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/china-southern-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/china-southern-group-travel/#service",
+        "name": "China Southern Airlines Group Booking",
+        "serviceType": "China Southern Airlines Group Booking",
+        "description": "Make China Southern group flight booking with ease through Travelogroup. Explore flight options, group booking details and travel arrangements for your next group journey.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/china-southern-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/china-southern-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/china-southern-group-travel/",
+        "name": "China Southern Airlines Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is it better to book flights as a group or individually?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If the group has 10 or more passengers, it is better to make a group booking to manage your travel efficiently and get special airfares. For a short group, individual booking is an ideal option."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is China Southern Airlines a good airline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, China Southern Airline is considered a solid, budget-friendly full-service airline. For those who care about affordable airfares and global connections then the airline is a good choice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What kind of seats are there in China Southern Airlines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Economy cabins are equipped with standard slimline or cushioned reclining seats while for higher cabins seats differ as per the aircraft and route."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I track my booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travelogroup provides a single PNR to track your whole group booking and keep it organized."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the deposit amount needed to pay to confirm booking through Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit amount and total payment depends on the destination, airlines, cabin and other booking conditions. Our team will convey all the details before confirming the booking."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/latam-airlines-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/latam-airlines-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/latam-airlines-group-booking/",
+        "name": "Latam Airlines Group Booking - Travelogroup",
+        "headline": "LATAM Airlines Group Flights",
+        "description": "Plan LATAM group flight booking with Travelogroup. Explore booking options, group travel benefits and professional guidance for a smooth journey together.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/latam-airlines-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/latam-airlines-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/latam-airlines-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/latam-airlines-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Latam Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/latam-airlines-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/latam-airlines-group-booking/#service",
+        "name": "Latam Airlines Group Booking",
+        "serviceType": "Latam Airlines Group Booking",
+        "description": "Plan LATAM group flight booking with Travelogroup. Explore booking options, group travel benefits and professional guidance for a smooth journey together.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/latam-airlines-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/latam-airlines-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/latam-airlines-group-booking/",
+        "name": "LATAM Airlines Reservations Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the LATAM Airlines economy good?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, LATAM economy class has a reputation of being solid, practical, and one of the more reliable options in South America."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does LATAM give food on international flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, LATAM Airlines provides complimentary food and drinks on international flights, however, the exact menu and service depends on flight duration, aircraft, and your cabin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How safe are LATAM flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LATAM flights are generally considered safe as they follow international aviation safety standards and maintain IATA Operational Safety Audit registration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How early should I enquire about LATAM Airlines group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We advise travelers to enquire well in advance at least 6 months prior, particularly during busy seasons so that you get more time to review available flight options."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compare flight options before confirming my group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can review the available flight options and fares given in your travel proposal before deciding which option works best for your group."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/westjet-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/westjet-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/westjet-group-travel/",
+        "name": "Westjet Airlines Group Booking Flight Deals - Travelogroup",
+        "headline": "Westjet Airlines Group Flights",
+        "description": "Plan your WestJet Airlines group booking with Travelogroup. Explore flight options, special group fares and booking assistance for your next trip.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/westjet-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/westjet-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/westjet-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/westjet-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Westjet Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/westjet-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/westjet-group-travel/#service",
+        "name": "Westjet Airlines Group Booking",
+        "serviceType": "Westjet Airlines Group Booking",
+        "description": "Plan your WestJet Airlines group booking with Travelogroup. Explore flight options, special group fares and booking assistance for your next trip.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/westjet-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/westjet-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/westjet-group-travel/",
+        "name": "WestJet Airlines Group Flights Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does WestJet do group bookings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, WestJet allows group bookings for 10 or more passengers travelling together on the same flight, destination and dates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does WestJet offer free drinks on flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Generally non-alcoholic drinks are complimentary on WestJet flights, while alcohol is included in higher cabins or long-haul international routes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does WestJet have free Wi-Fi on their flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, WestJet provides free high-speed Wi-Fi, but only on select flights and cabins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do WestJet planes have TV screens?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most other WestJet aircraft do not have seatback screens. However, WestJet’s Boeing 787-9 Dreamliner planes have built-in seatback TV screens across all cabins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does WestJet Premium Economy give you lounge access?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, a WestJet Premium Economy ticket does not automatically include airport lounge access."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/air-canada-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/air-canada-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/air-canada-group-booking/",
+        "name": "Air Canada Group Booking & Flight Status - Travelogroup",
+        "headline": "Air Canada Group Flights",
+        "description": "Travelling with a large group? Plan Air Canada group booking through Travelogroup to get professional guidance and special airfares",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/air-canada-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/air-canada-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/air-canada-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/air-canada-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Air Canada Group Booking",
+            "item": "https://travelogroup.com/group-booking/air-canada-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/air-canada-group-booking/#service",
+        "name": "Air Canada Group Booking",
+        "serviceType": "Air Canada Group Booking",
+        "description": "Travelling with a large group? Plan Air Canada group booking through Travelogroup to get professional guidance and special airfares",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/air-canada-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/air-canada-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/air-canada-group-booking/",
+        "name": "Air Canada Airlines Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Air Canada do group bookings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Air Canada have group booking option for 10 or more passengers flying together on the same date, flight, and destination."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What travel group is Air Canada part of?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Air Canada is the founding member of Star Alliance which was established in 1997."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Air Canada a good or bad airline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Air Canada is generally considered a solid option given its global connectivity. It has also been named a top North American carrier several times."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the top 3 airlines in Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually Air Canada, WestJet and Porter Airlines are considered the top 3 airlines in Canada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I check and track my Air Canada group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Travelogroup keeps your group travel organized through a single PNR which allows you to track your booking."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

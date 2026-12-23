@@ -22,6 +22,10 @@ import AllegiantGroupGuide from '@/components/airline-guides/AllegiantGroupGuide
 import AirChinaGroupGuide from '@/components/airline-guides/AirChinaGroupGuide';
 import BrusselsGroupGuide from '@/components/airline-guides/BrusselsGroupGuide';
 import QantasGroupGuide from '@/components/airline-guides/QantasGroupGuide';
+import ChinaSouthernGroupGuide from '@/components/airline-guides/ChinaSouthernGroupGuide';
+import LatamGroupGuide from '@/components/airline-guides/LatamGroupGuide';
+import WestJetGroupGuide from '@/components/airline-guides/WestJetGroupGuide';
+import AirCanadaGroupGuide from '@/components/airline-guides/AirCanadaGroupGuide';
 import FinnairGroupGuide from '@/components/airline-guides/FinnairGroupGuide';
 import JapanGroupGuide from '@/components/airline-guides/JapanGroupGuide';
 import SearchWidget from '@/components/SearchWidget';
@@ -48,6 +52,10 @@ const customGuides = {
   'copa-airlines-group-travel': CopaGroupGuide,
   'aeromexico-airlines-group-booking': AeromexicoGroupGuide,
   'finnair-group-travel-booking': FinnairGroupGuide,
+  'air-canada-group-booking': AirCanadaGroupGuide,
+  'westjet-group-travel': WestJetGroupGuide,
+  'latam-airlines-group-booking': LatamGroupGuide,
+  'china-southern-group-travel': ChinaSouthernGroupGuide,
   'qantas-group-travel': QantasGroupGuide,
   'brussels-airlines-group-travel': BrusselsGroupGuide,
   'air-china-group-travel': AirChinaGroupGuide,

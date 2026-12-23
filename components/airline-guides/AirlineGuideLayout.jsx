@@ -147,7 +147,7 @@ export default function AirlineGuideLayout({
                       </Fragment>
                     ))}
                     {guideIntro.facts && (
-                      <ul className="mt-4">
+                      <ul className={guideIntro.imageAfterFirst && guideIntro.image && !Array.isArray(guideIntro.body) ? "mt-10" : "mt-4"}>
                         {guideIntro.facts.map(([label, value]) => (
                           <li key={label}>
                             <strong>{label}:</strong> {value}
