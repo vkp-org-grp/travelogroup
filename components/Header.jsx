@@ -109,7 +109,7 @@ export default function Header() {
                     transition={{ duration: 0.18 }}
                     className="absolute left-1/2 top-full w-[560px] -translate-x-1/2 pt-3"
                   >
-                    <div className="grid grid-cols-2 gap-x-6 gap-y-1 rounded-2xl border border-navy/8 bg-white p-5 shadow-card">
+                    <div className="grid max-h-[calc(100vh-130px)] grid-cols-2 gap-x-6 gap-y-1 overflow-y-auto overscroll-contain rounded-2xl border border-navy/8 bg-white p-5 shadow-card">
                       {menu.items.map((item) => (
                         <Link
                           key={item.href}
