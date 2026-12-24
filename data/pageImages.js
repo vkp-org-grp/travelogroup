@@ -307,4 +307,28 @@ export const pageImages = {
     width: 2100,
     height: 1080,
   },
+  'klm-group-booking': {
+    src: '/images/klm-royal-dutch-airlines-group-booking.webp',
+    alt: 'A white aircraft with boarding stairs parked at dusk beneath soft sunset clouds for KLM Royal Dutch Airlines group booking.',
+    width: 2100,
+    height: 1080,
+  },
+  'all-nippon-airways-group-booking': {
+    src: '/images/all-nippon-airways-group-booking.webp',
+    alt: 'A white jet parked at the tarmac gate before snow-capped mountains for All Nippon Airways group booking and business flights.',
+    width: 2100,
+    height: 1080,
+  },
+  'air-new-zealand-group-booking': {
+    src: '/images/air-new-zealand-group-flight-booking.webp',
+    alt: 'A long aircraft aisle lined with deep teal seats and warm brown trim for Air New Zealand group flight booking and group travel.',
+    width: 2100,
+    height: 1080,
+  },
+  'ryanair-airlines-group-travel': {
+    src: '/images/ryanair-group-booking.webp',
+    alt: 'A modern cabin aisle lined with teal and copper seats beneath warm ceiling lights for Ryanair group booking and team travel.',
+    width: 2100,
+    height: 1080,
+  },
 };

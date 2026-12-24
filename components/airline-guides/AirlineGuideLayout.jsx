@@ -36,6 +36,7 @@ export default function AirlineGuideLayout({
   audienceIntro,
   beforeProcess,
   afterProcess,
+  afterIntro,
   afterAudience,
   afterTerms,
   guideLabel = false,
@@ -161,6 +162,7 @@ export default function AirlineGuideLayout({
                     )}
                   </div>
                 )}
+                {afterIntro && <div className="mb-10">{afterIntro}</div>}
                 <h2 className={guideLabel && !guideIntro ? `${H2} mt-4` : H2}>{why.heading}</h2>
                 {why.intro && <p className="mt-6">{b(why.intro)}</p>}
                 {why.paragraphs?.map((text) => (

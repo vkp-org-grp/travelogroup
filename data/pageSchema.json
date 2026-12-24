@@ -5766,5 +5766,449 @@
         ]
       }
     ]
+  },
+  "/group-booking/klm-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/klm-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/klm-group-booking/",
+        "name": "KLM Group Booking & Travel – 10 or More Travelers",
+        "headline": "KLM Group Flights for Your Next Journey",
+        "description": "Arrange KLM group flights for corporate teams, students, families and sports groups. Get assistance with group fares and reservations through Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/klm-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/klm-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/klm-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/klm-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "KLM Group Booking",
+            "item": "https://travelogroup.com/group-booking/klm-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/klm-group-booking/#service",
+        "name": "KLM Group Booking",
+        "serviceType": "KLM Group Booking",
+        "description": "Arrange KLM group flights for corporate teams, students, families and sports groups. Get assistance with group fares and reservations through Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/klm-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/klm-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/klm-group-booking/",
+        "name": "KLM Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "1. What’s the number of passengers required for a KLM group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "KLM’s group travel service is generally for 10 or more passengers travelling together on at least one flight. Eligibility is subject to route and operating carrier."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2. How can I request a KLM group flight quotation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Just let Travelogroup have your departure city, destination, travel dates and number of passengers and they’ll be able to look at the options and provide you with a quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "3. Can passenger names be changed after a KLM group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Name changes may be allowed prior to the issue of the ticket under certain conditions. The relevant rules should be checked against the booking agreement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "4. Are KLM group fares available on all routes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not in any way necessarily. It will depend on the route, the operating airline and the relevant group booking conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "5. How do I check the status of my KLM Dutch Airlines flight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can check the most up to date flight information via KLM’s official flight status service using your flight number or route. Check again shortly before you head to the airport as schedules are subject to change."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/all-nippon-airways-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/",
+        "name": "All Nippon Airways Group Booking & Flight Deals - Travelogroup",
+        "headline": "All Nippon Airways Business Class Group Flights",
+        "description": "All Nippon Airways Business Class group bookings for your company or for international business travellers. Compare fares with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "All Nippon Airways Group Booking",
+            "item": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/#service",
+        "name": "All Nippon Airways Group Booking",
+        "serviceType": "All Nippon Airways Group Booking",
+        "description": "All Nippon Airways Business Class group bookings for your company or for international business travellers. Compare fares with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/all-nippon-airways-group-booking/",
+        "name": "All Nippon Airways Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I get ANA Business Class for 10 or more?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Contact Travelogroup to enquire about group availability and appropriate fares."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ANA offer Business Class on the Boeing 787?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Selected 787s have Business Class with cabin facilities varying by configuration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What affects All Nippon Airways Business Class flight deals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Route, travel dates, group size and availability of Business Class will all impact the fare."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much is the Business Class Cost for a group?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no fixed price. The final fare depends on your itinerary and available seats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can our group request seats together?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can share your seating preferences, but final assignments depend on availability and airline conditions."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/air-new-zealand-group-booking/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/#webpage",
+        "url": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/",
+        "name": "Air New Zealand Group Flight Booking - Travel Offers",
+        "headline": "Air New Zealand Group Flights",
+        "description": "Arrange Air New Zealand group flights for business teams, families and international trips. Get group booking assistance and flight quotes from Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Air New Zealand Group Flight Booking",
+            "item": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/#service",
+        "name": "Air New Zealand Group Flight Booking",
+        "serviceType": "Air New Zealand Group Flight Booking",
+        "description": "Arrange Air New Zealand group flights for business teams, families and international trips. Get group booking assistance and flight quotes from Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/#faq",
+        "url": "https://travelogroup.com/group-booking/air-new-zealand-group-booking/",
+        "name": "Air New Zealand Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I book both domestic and international Air New Zealand group flights via Travelogroup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can enquire about both domestic and international group trips. Just let us know your route and dates and our team will look at the requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What’s the deposit required for an Air New Zealand group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The deposit will be dependent on the itinerary and the airline’s conditions. The booking team will be able to advise you on the amount and the payment deadline prior to confirmation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should I book group flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It’s worth enquiring early, especially in the case of peak travel periods and larger groups. Availability and booking deadlines will of course vary depending on the journey you have selected."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I look at various flight options prior to booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can discuss available schedules, routes and fare options with our booking team before proceeding with your reservation."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/group-booking/ryanair-airlines-group-travel/": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/#webpage",
+        "url": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/",
+        "name": "Ryanair Group Booking & Flight Status - Travelogroup",
+        "headline": "Make Your Next Group Journey with Ryanair",
+        "description": "Plan Ryanair group flights for business teams, students and families. Discuss routes, passenger requirements and reservations with Travelogroup.",
+        "isPartOf": {
+          "@id": "https://travelogroup.com/#website"
+        },
+        "about": {
+          "@id": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/#service"
+        },
+        "mainEntity": {
+          "@id": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/#service"
+        },
+        "breadcrumb": {
+          "@id": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/#breadcrumb"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://travelogroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Group Booking",
+            "item": "https://travelogroup.com/group-booking/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Ryanair Airlines Group Booking",
+            "item": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/#service",
+        "name": "Ryanair Airlines Group Booking",
+        "serviceType": "Ryanair Airlines Group Booking",
+        "description": "Plan Ryanair group flights for business teams, students and families. Discuss routes, passenger requirements and reservations with Travelogroup.",
+        "provider": {
+          "@id": "https://travelogroup.com/#organization"
+        },
+        "url": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/#faq",
+        "url": "https://travelogroup.com/group-booking/ryanair-airlines-group-travel/",
+        "name": "Ryanair Group Travel Frequently Asked Questions",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I book Ryanair flights for a group?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Travelogroup will take group enquiries for groups of 10 or more. Ryanair’s own group service kicks in at 15."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I go about finding group booking Ryanair flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Give us your route, your travel dates and the number of passengers. Our team can then go over the various booking options and deals that are available for your trip."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can companies arrange a Ryanair corporate group booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Companies can ask about group bookings for conferences, exhibitions, client visits and staff travel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I check Ryanair Airlines flight status?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The official Ryanair website and mobile app will provide you with flight information, including departure and arrival times. You can use these to check the status of your flight."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When do I need to provide passenger names?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For the Ryanair group service, passenger names must be provided at least 7 days prior to the outbound departure date."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

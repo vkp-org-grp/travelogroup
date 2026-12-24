@@ -28,6 +28,10 @@ export const bannerHeadings = {
   'latam-airlines-group-booking': 'Latam Airlines Group Booking',
   'westjet-group-travel': 'Westjet Airlines Group Booking',
   'air-canada-group-booking': 'Air Canada Group Booking',
+  'klm-group-booking': 'KLM Group Booking',
+  'all-nippon-airways-group-booking': 'All Nippon Airways Group Booking',
+  'air-new-zealand-group-booking': 'Air New Zealand Group Flight Booking',
+  'ryanair-airlines-group-travel': 'Ryanair Airlines Group Booking',
   'japan-airlines-group-booking': 'Japan Airlines Group Booking',
 
   // Premium class

@@ -124,6 +124,26 @@ const seo = {
     keywords: 'Air Canada group booking, Air Canada group travel booking, Air Canada corporate group booking, Air Canada business group travel, air canada airlines reservations',
   },
 
+  'klm-group-booking': {
+    title: 'KLM Group Booking & Travel – 10 or More Travelers',
+    keywords: 'KLM Royal Dutch Airlines Group Booking, KLM Airlines Group Travel, KLM Airlines Group flights, klm dutch airlines flight status',
+  },
+
+  'all-nippon-airways-group-booking': {
+    title: 'All Nippon Airways Group Booking & Flight Deals - Travelogroup',
+    keywords: 'All Nippon Airways Group Booking, all nippon airways flights deals, All Nippon corporate flight reservations, All Nippon Airways bulk ticket booking',
+  },
+
+  'air-new-zealand-group-booking': {
+    title: 'Air New Zealand Group Flight Booking - Travel Offers',
+    keywords: 'Air New Zealand group flight booking, Air New Zealand Group Travel, Air New Zealand corporate flight reservations, Air New Zealand business group reservations',
+  },
+
+  'ryanair-airlines-group-travel': {
+    title: 'Ryanair Group Booking & Flight Status - Travelogroup',
+    keywords: 'Ryanair Group Booking, Ryanair Group Travel & Deals, Ryanair corporate group booking, Ryanair business group flights, ryanair airlines flight status',
+  },
+
   // ---- Premium class ----
   'united-airlines-business-class': {
     title: 'United Airlines Business Class International Flights | Travelogroup',
